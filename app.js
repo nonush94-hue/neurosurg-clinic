@@ -195,7 +195,7 @@ var TPL={
 function T(){return TPL[S['d.tpl']]||TPL.compl}
 function visM(){return M.filter(function(m){return T()[m[3]]})}
 function visR(){return ROT.filter(function(r){return T()[r[3]]})}
-function showTab(id){if(id==='dec')return !!S['d.tipo']&&S['d.tipo']!=='pre';return T().hide.indexOf(id)<0}
+function showTab(id){if(id==='let')return S['d.tipo']==='dim';if(id==='dec')return !!S['d.tipo']&&S['d.tipo']!=='pre';return T().hide.indexOf(id)<0}
 var GR=[['0','0'],['1','1+'],['2','2+'],['3','3+'],['4','4+']];
 var GRTERM={'0':'assenti','1':'ipoevocabili','3':'vivaci','4':'vivaci con clono'};
 var SCALE=[['asia','ASIA (A–E)'],['nihss','NIHSS'],['kps','Karnofsky KPS'],['mrs','mRS (0–6)']];
@@ -208,7 +208,7 @@ var PANELS=[
  {id:'cat',label:'Patologia',re:/^x\./},{id:'dec',label:'Decorso',re:/^o\./},
  {id:'cos',label:'Coscienza',re:/^c\./},{id:'nc',label:'Nervi cranici',re:/^nc\./},
  {id:'mot',label:'Motorio',re:/^(m|f)\./},{id:'rif',label:'Riflessi',re:/^r\./},{id:'sens',label:'Sensibilità e marcia',re:/^s\./},
- {id:'seg',label:'Segni e scale',re:/^g\./},{id:'con',label:'Conclusioni',re:/^z\./},{id:'rep',label:'Report'},{id:'glo',label:'Glossario'}
+ {id:'seg',label:'Segni e scale',re:/^g\./},{id:'con',label:'Conclusioni',re:/^z\./},{id:'let',label:'Lettera',re:/^l\./},{id:'rep',label:'Testi'},{id:'glo',label:'Glossario'}
 ];
 
 /* ---------- pannelli della visita ---------- */
@@ -271,13 +271,13 @@ sens:function(){return head('sens','Sensibilità, coordinazione e marcia','Sinto
  '<div class="stack">'+
  field('Sensibilità tattile/dolorifica',seg('s.sens',[['Conservata','Conservata','ok'],['Ipoestesia','Ipoestesia','alt'],['Anestesia','Anestesia','alt'],['Iperestesia','Iperestesia','alt']]))+
  field('Sintomi sensitivi associati',seg('s.sint',SINT,true))+
- '<div class="grid">'+field('Distribuzione',inp('s.dist','es. territorio L5 sx, distale > prossimale','Distribuzione'))+field('Livello sensitivo',inp('s.liv','es. T10','Livello sensitivo'))+'</div>'+
+ '<div class="grid">'+field('Distribuzione',inp('s.dist','es. a carico dell\'arco plantare destro','Distribuzione'))+field('Livello sensitivo',inp('s.liv','es. T10','Livello sensitivo'))+'</div>'+
  '<div class="grid">'+field('Sensibilità sellare',seg('s.sella',[['Conservata','Conservata','ok'],['Ipoestesia','Ipoestesia','alt'],['Anestesia','Anestesia','alt']]))+
  field('Propriocezione / vibratoria',seg('s.prop',[['Conservata','Conservata','ok'],['Ridotta','Ridotta','alt']]))+'</div>'+
  '<div class="grid">'+field('Prove di coordinazione',seg('s.coord',[['Corrette','Corrette','ok'],['Dismetria','Dismetria','alt']]))+
  field('Romberg',seg('s.romb',[['Negativo','Negativo','ok'],['Positivo','Positivo','alt']]))+'</div>'+
  '<h3>Marcia</h3>'+
- field('Deambulazione',seg('s.marcia',[['Autonoma','Autonoma','ok'],['Con ausilio','Con ausilio','alt'],['Non possibile','Non possibile','alt']]))+
+ field('Deambulazione',seg('s.marcia',[['Autonoma','Autonoma','ok'],['Con ausilio','Con ausilio','alt'],['Non possibile','Non possibile','alt'],['Non valutabile','Non valutabile','']]))+
  field('Punte e talloni',seg('s.punte',[['Possibile','Possibile','ok'],['Non possibile','Non possibile','alt']]))+
  field('Caratteristiche',seg('s.tipo',GAIT,true))+'</div>';},
 
@@ -300,14 +300,31 @@ con:function(){return head('con','Conclusioni','Confronto con l\'esame precedent
  field('Indicazioni',area('z.ind','es. rivalutazione ogni 4 ore, TC di controllo','Indicazioni'))+
  field('Firma',inp('z.firma','','Firma'))+'</div>';},
 
-rep:function(){return head('rep','Report','Generato dai dati inseriti: solo le voci compilate. Puoi modificare il testo prima di copiarlo.')+
- '<div class="rep"><div class="acts"><button class="btn fill" type="button" id="regen">Aggiorna dai dati</button></div>'+
- '<p class="note" id="repnote" hidden>Testo modificato a mano: viene salvato così. "Aggiorna dai dati" lo rigenera e perde le modifiche.</p>'+
- '<h3>Testo per cartella</h3><textarea id="rep1" style="min-height:300px" aria-label="Testo per cartella"></textarea>'+
- '<div class="acts"><button class="btn" type="button" data-copy="rep1">Copia testo</button></div>'+
- '<h3>Referto strutturato</h3><textarea id="rep2" style="min-height:340px" aria-label="Referto strutturato"></textarea>'+
- '<div class="acts"><button class="btn" type="button" data-copy="rep2">Copia referto</button></div>'+
- '<p class="note">Rileggi sempre il testo prima di inserirlo in cartella: il report riporta solo ciò che hai inserito. Non contiene nome e cognome del paziente.</p></div>';},
+let:function(){var F=P&&P.sesso==='F';
+ return head('let','Lettera di dimissione','Scegli le indicazioni da includere e completa i dettagli: la lettera si scrive qui sotto, con l\'esame obiettivo della visita.')+
+ '<div class="stack"><div class="grid">'+field('Data del ricovero',inp('l.ric','','Data del ricovero','date'))+'</div>'+
+ field('Note sul decorso (si aggiungono a intervento e complicanze della scheda Decorso)',area('l.decn','es. Mobilizzata in prima giornata con progressivo miglioramento della sintomatologia','Note sul decorso'))+
+ field('Terapia alla dimissione',area('l.ter','Se vuoto viene usata la "Terapia impostata" della scheda Terapia','Terapia alla dimissione'))+
+ '<h3>Indicazioni</h3>'+field('Da includere',seg('l.on',LETON,true))+
+ '<div class="grid">'+field('Riposo: giorni',inp('l.rip.g','30','Giorni di riposo','number','inputmode="numeric"'))+
+ field('Riposo: evitare movimenti estremi',seg('l.rip.t',[['busto','Del busto'],['collo','Di capo e collo']]))+'</div>'+
+ '<div class="grid">'+field('Medicazione: ogni quanti giorni',inp('l.med.g','3','Giorni tra le medicazioni','number','inputmode="numeric"'))+
+ field('Rimozione punti: data',inp('l.punti.d','','Data rimozione punti','date'))+'</div>'+
+ field('Rimozione punti: dove',seg('l.punti.dove',[['cur','Curante o altro medico'],['bel','Bellaria, Pad. Tinozzi, Amb. 2']]))+
+ field('EEG e visita neurologica',seg('l.eeg.m',[['prog','Da programmare'],['fiss','Appuntamento fissato']]))+
+ '<div class="grid">'+field('EEG: tra circa (se da programmare)',inp('l.eeg.tra','es. 3 mesi','EEG tra'))+field('EEG: data (se fissato)',inp('l.eeg.d','','Data EEG','date'))+'</div>'+
+ '<div class="grid">'+field('Ora EEG',inp('l.eeg.h1','','Ora EEG','time'))+field('Ora visita neurologica',inp('l.eeg.h2','','Ora visita neurologica','time'))+'</div>'+
+ '<div class="grid">'+field('Farmaco da rivalutare',inp('l.eeg.f',((S['t.aed']||[]).filter(function(x){return x!=='Altro'})[0]||'es. levetiracetam'),'Farmaco'))+
+ field('Dosaggio ematico una settimana prima',seg('l.eeg.dos',['Sì']))+'</div>'+
+ field('Imaging di controllo',seg('l.img.e',['TC encefalo','RM encefalo con mdc','TC encefalo con mdc','RM rachide cervicale','RM rachide lombare','TC rachide','Rx rachide in ortostatismo']))+
+ '<div class="grid">'+field('Imaging: tra',inp('l.img.tra','es. 3 mesi','Imaging tra'))+field('Già richiesto (verrà '+(F?'contattata':'contattato')+' dalla Neuroradiologia)',seg('l.img.r',['Sì']))+'</div>'+
+ field('Altre indicazioni (una per riga)',area('l.altro','','Altre indicazioni'))+'</div>'+
+ txBlock('let','Testo della lettera',420)+
+ '<p class="note">Il testo usa nome e sesso dell\'anagrafica (la Sig.ra / il Sig.). Le voci non compilate restano con i puntini da completare.</p>';},
+
+rep:function(){return head('rep','Testi per la cartella','Anamnesi ed esame obiettivo scritti dai dati inseriti, in forma discorsiva. Puoi correggerli prima di copiarli.')+
+ '<div class="rep">'+txBlock('an','Anamnesi',260)+txBlock('eo','Esame obiettivo neurologico',260)+txBlock('str','Referto strutturato (tutte le voci)',320)+
+ '<p class="note">Rileggi sempre il testo prima di inserirlo in cartella: riporta solo ciò che hai inserito. Il sesso indicato in anagrafica decide "il Paziente" / "la Paziente".</p></div>';},
 
 glo:function(){return head('glo','Glossario','-paresi = deficit parziale (MRC 1–4/5) · -plegia = deficit completo (0/5).')+
  '<div class="field" style="margin-bottom:8px"><input type="text" id="gsearch" placeholder="Cerca un termine (es. emiparesi, disestesia, Hoffmann)" aria-label="Cerca nel glossario"></div><div id="gout" class="g-wrap"></div>';}
@@ -517,6 +534,177 @@ function reports(){
 }
 function withVisit(v,fn){var s0=S,p0=P;S=v.data;P=patOf(v.pid)||{};try{return fn()}finally{S=s0;P=p0}}
 
+/* ---------- testi discorsivi: anamnesi, esame obiettivo, lettera di dimissione ---------- */
+var LETON=[['riposo','Riposo'],['fisio','Fisioterapia'],['med','Medicazione'],['punti','Rimozione punti'],['eeg','EEG e visita neurologica'],['img','Imaging di controllo'],['isto','Istologico in attesa']];
+var GEN={an:function(){return anamText()},eo:function(){return eoText()},let:function(){return letterText()},str:function(){return reports()[1]}};
+function txBlock(k,title,h){return '<h3>'+title+'</h3><textarea id="tx-'+k+'" data-tx="'+k+'" style="min-height:'+h+'px" placeholder="Nessun dato: compila le schede della visita." aria-label="'+esc(title)+'"></textarea>'+
+  '<div class="acts"><button class="btn" type="button" data-copy="tx-'+k+'">Copia</button><button class="btn quiet" type="button" data-regen="'+k+'" hidden>Modificato a mano · rigenera dai dati</button></div>'}
+function txtOf(v,k){return v.txt&&v.txt[k]!=null?v.txt[k]:withVisit(v,GEN[k])}
+function andJ(a){return a.length>1?a.slice(0,-1).join(', ')+' e '+a[a.length-1]:a[0]||''}
+function isF(){return !!P&&P.sesso==='F'}
+function fem(w){return isF()?w.replace(/^(\S*?)o\b/,'$1a').replace(/(\S+)ore\b/,'$1rice'):w}   // orientato → orientata, fumatore → fumatrice
+function sent(s){s=trimDot(s);return s?cap(s)+'.':''}
+var LIMB={ul:['arto superiore','arti superiori'],ll:['arto inferiore','arti inferiori']};
+var FORZA={'4':['una lieve riduzione della forza ',' (4/5)'],'3':['una riduzione della forza ',' mantenuta contro gravità (3/5)'],
+ '2':['una riduzione della forza ',' non mantenuta contro gravità (2/5)'],'1':['una severa riduzione della forza ',', con solo accenno di contrazione (1/5)'],'0':['una plegia ',' (0/5)']};
+var RN={bic:['bicipitale','bicipitali'],sr:['stiloradiale','stiloradiali'],tric:['tricipitale','tricipitali'],rot:['rotuleo','rotulei'],ach:['achilleo','achillei']};
+var RT={'0':['abolito','aboliti'],'1':['ipoevocabile','ipoevocabili'],'2':['normoevocabile','normoevocabili'],'3':['vivace','vivaci'],'4':['vivace con clono','vivaci con clono']};
+function limbOf(r,s){return s?'dell\''+LIMB[r][0]+' '+(s==='dx'?'destro':'sinistro'):'degli '+LIMB[r][1]}
+function forzaText(){
+  var norm=[],def=[],regs=T().ul?['ul','ll']:['ll'],seen=0;
+  regs.forEach(function(r){var rows=visM().filter(function(m){return m[3]===r}),sd={};
+    ['dx','sx'].forEach(function(s){var g=rows.map(function(m){return S['f.'+m[0]+'.'+s]}),e=g.filter(function(x){return x!==undefined});
+      if(!e.length)return;seen++;
+      var low=rows.filter(function(m,i){return g[i]!==undefined&&+g[i]<5});
+      sd[s]={key:g.join(','),ok:!low.length,uni:low.length===e.length&&e.every(function(x){return x===e[0]})?e[0]:null,
+        list:low.map(function(m){return m[4]+' '+S['f.'+m[0]+'.'+s]+'/5'})}});
+    function d(x,s){return x.uni!==null?FORZA[x.uni][0]+'a carico '+limbOf(r,s)+FORZA[x.uni][1]:'una riduzione della forza a carico '+limbOf(r,s)+' ('+x.list.join(', ')+')'}
+    if(sd.dx&&sd.sx&&sd.dx.ok&&sd.sx.ok)norm.push(limbOf(r));
+    else if(sd.dx&&sd.sx&&sd.dx.key===sd.sx.key)def.push(d(sd.dx,null));
+    else ['dx','sx'].forEach(function(s){if(!sd[s])return;if(sd[s].ok)norm.push(limbOf(r,s));else def.push(d(sd[s],s))})});
+  if(!seen)return '';
+  var ant=(S['m.antalg']||[]).length?' su base antalgica':'';
+  if(!def.length)return norm.length===regs.length?(T().ul?'Forza conservata ai quattro arti.':'Forza conservata agli arti inferiori.'):'Conservata la forza a carico '+andJ(norm)+'.';
+  return (norm.length?'Conservata la forza a carico '+andJ(norm)+', mentre si osserva ':'Si osserva ')+andJ(def)+ant+'.';
+}
+function rotText(){
+  var it=[];visR().forEach(function(r){var d=S['r.'+r[0]+'.dx'],s=S['r.'+r[0]+'.sx'];
+    if(d!==undefined&&d===s)it.push({n:RN[r[0]][1],g:d,pl:1});
+    else{if(d!==undefined)it.push({n:RN[r[0]][0]+' destro',g:d});if(s!==undefined)it.push({n:RN[r[0]][0]+' sinistro',g:s})}});
+  if(!it.length)return '';
+  if(it.length===visR().length&&it.every(function(x){return x.pl&&x.g===it[0].g}))
+    return 'ROT '+RT[it[0].g][1]+' e simmetrici'+(T().ul?' ai quattro arti':' agli arti inferiori')+'.';
+  var gs=[],by={};it.forEach(function(x){if(!by[x.g]){by[x.g]=[];gs.push(x.g)}by[x.g].push(x)});
+  return 'ROT '+gs.map(function(g){var l=by[g];return andJ(l.map(function(x){return x.n}))+' '+RT[g][l.length>1||l[0].pl?1:0]}).join('; ')+'.';
+}
+function signText(name,base,W){var d=S[base+'.dx'],s=S[base+'.sx'];if(!d&&!s)return '';
+  if(d===s)return name+' '+W[d]+' bilateralmente';
+  return name+' '+[d?W[d]+' a destra':'',s?W[s]+' a sinistra':''].filter(Boolean).join(' e ')}
+function eoText(){
+  var v=function(k){return S[k]},o=[],F=isF();
+  if(showTab('cos')){var st=[],vig=v('c.vig');
+    if(vig==='Vigile')st.push('ben '+fem('sveglio'));else if(vig==='Coma')st.push('in stato di coma');else if(vig)st.push(fem(lc(vig)));
+    if(v('c.ori'))st.push(v('c.ori')==='Orientato nei tre parametri'?fem('orientato'):fem(lc(v('c.ori'))));
+    if(v('c.coop'))st.push(lc(v('c.coop')));
+    if(st.length)o.push((F?'La Paziente':'Il Paziente')+' si presenta '+andJ(st)+'.');
+    var g=gcsTot(S);if(g!==''&&g!==15)o.push('GCS '+g+' (E'+v('c.e')+' V'+v('c.v')+' M'+v('c.m')+').')}
+  var pup='';
+  if(showTab('nc')){var alt=[],ex=0;
+    NC.forEach(function(r){var d=v('nc.'+r[0]+'.dx'),s=v('nc.'+r[0]+'.sx'),n=v('nc.'+r[0]+'.n');if(!d&&!s)return;
+      var da=d==='Alterato',sa=s==='Alterato';
+      if(r[0]==='p'){pup=da||sa||n?'Pupille: '+(n||'alterate '+sideWord(da,sa))+'.':'Pupille iso-iso.';return}ex++;
+      if(da||sa||n)alt.push('un deficit del '+(r[1].replace('NC ','')+' nervo cranico')+' ('+r[3].toLowerCase()+')'+(sideWord(da,sa)?' '+sideWord(da,sa):'')+(n?': '+trimDot(n):''))});
+    if(alt.length)o.push('Si osserva '+andJ(alt)+'.');else if(ex)o.push('Non si osservano deficit del distretto cranico.')}
+  if(showTab('cos')){var li=v('c.ling');if(li)o.push(li==='Fluente'?'Fasia conservata.':cap(li)+'.');
+    if(v('c.dis')==='Presente')o.push('Disartria.');if(v('c.neg')==='Presente')o.push('Neglect.');if(v('c.nota'))o.push(sent(v('c.nota')))}
+  if(pup)o.push(pup);
+  if(v('m.tono')&&v('m.tono')!=='Normale')o.push(cap(v('m.tono'))+'.');
+  if(v('m.trof')==='Ipotrofia')o.push('Ipotrofia muscolare.');
+  var fz=forzaText();if(fz)o.push(fz);
+  var mg=[['m.m1','I'],['m.m2','II']].filter(function(r){return (r[0]!=='m.m1'||T().m1)&&v(r[0])});
+  if(mg.length){var sl=mg.filter(function(r){return v(r[0])!=='Mantenuto'});
+    if(!sl.length)o.push('Mingazzini '+mg.map(function(r){return r[1]}).join(' e ')+(mg.length>1?' mantenuti.':' mantenuto.'));
+    else sl.forEach(function(r){o.push(cap(v(r[0]))+' al Mingazzini '+r[1]+'.')})}
+  var se=v('s.sens'),di=v('s.dist')?' '+trimDot(v('s.dist')):'';
+  if(se==='Conservata')o.push('La sensibilità è conservata.');
+  else if(se)o.push('Si osserva un\''+lc(se)+di+'.');
+  var si=(v('s.sint')||[]).map(lc);if(si.length)o.push((F?'La Paziente':'Il Paziente')+' riferisce '+andJ(si)+(se==='Conservata'?di:'')+'.');
+  if(v('s.liv'))o.push('Livello sensitivo '+v('s.liv')+'.');
+  if(v('s.sella'))o.push(v('s.sella')==='Conservata'?'Sensibilità della regione sellare conservata.':'Riferita '+lc(v('s.sella'))+' della regione sellare.');
+  if(v('s.prop'))o.push('Sensibilità propriocettiva '+lc(v('s.prop'))+'.');
+  var rt=rotText();if(rt)o.push(rt);
+  var py=[signText('Babinski','r.bab',{Flessorio:'negativo',Estensorio:'positivo',Indifferente:'indifferente'}),
+    T().hof?signText('Hoffmann','r.hof',{Negativo:'negativo',Positivo:'positivo'}):'',
+    signText('clono','r.clo',{Assente:'assente',Presente:'presente'})].filter(Boolean);
+  if(py.length)o.push(cap(py.join(', '))+'.');
+  if(v('s.coord'))o.push(v('s.coord')==='Corrette'?'Prove di coordinazione corrette.':'Dismetria alle prove di coordinazione.');
+  if(v('s.romb'))o.push('Romberg '+lc(v('s.romb'))+'.');
+  if(v('g.men'))o.push(v('g.men')==='Assenti'?'Non segni meningei.':'Segni meningei presenti.');
+  build().ten.forEach(function(t){o.push(cap(t)+'.')});
+  var SF={'riferiti controllati':'Sfinteri riferiti controllati.','con urgenza minzionale':'Riferita urgenza minzionale.','con ritenzione urinaria':'Ritenzione urinaria.','con incontinenza':'Riferita incontinenza sfinterica.'};
+  if(v('g.sf'))o.push(SF[v('g.sf')]||'Sfinteri '+v('g.sf')+'.');
+  if(v('g.ton'))o.push('Tono sfinterico anale '+lc(v('g.ton'))+'.');
+  if(v('g.rach'))o.push('Rachide: '+trimDot(v('g.rach'))+'.');
+  var ma=v('s.marcia');
+  if(ma||(v('s.tipo')||[]).length){var m=ma==='Autonoma'?'Marcia autonoma':ma==='Con ausilio'?'Marcia possibile con ausilio':ma?'Marcia '+lc(ma):'Marcia';
+    if(v('s.punte')&&ma!=='Non possibile'&&ma!=='Non valutabile')m+=v('s.punte')==='Possibile'?', possibile sulle punte e sui talloni':', non possibile sulle punte e sui talloni';
+    var tp=(v('s.tipo')||[]).map(lc);if(tp.length)m+=ma?', andatura '+tp.join(', '):' '+tp.join(', ');o.push(m+'.')}
+  if(v('g.fer'))o.push('Ferita chirurgica: '+trimDot(v('g.fer'))+'.');
+  var sc=SCALE.filter(function(s){return v('g.sc.'+s[0])}).map(function(s){return s[1].replace(/ \(.*\)/,'')+' '+v('g.sc.'+s[0])});
+  if(sc.length)o.push(sc.join(', ')+'.');
+  return o.join(' ');
+}
+var FUMO={'Non fumatore':'non fumatore','Ex fumatore':'ex fumatore','Fumatore attivo':'fumatore'};
+var ALCOL={'Astemio':'astemio','Occasionale':'consumo occasionale di alcolici','Abituale':'consumo abituale di alcolici','Abuso':'abuso di alcolici'};
+function anamText(){
+  var v=function(k){return S[k]},F=isF(),Pz=F?'La Paziente':'Il Paziente',age=ageAt(P&&P.nascita,v('d.date')),out=[];
+  var h=[];if(isFinite(age))h.push('Paziente di '+age+' anni');if(v('a.lav'))h.push(trimDot(lcw(v('a.lav'))));
+  var ab=[];if(v('a.fumo'))ab.push(fem(FUMO[v('a.fumo')]||lc(v('a.fumo'))));if(v('a.alcol'))ab.push(v('a.alcol')==='Astemio'?fem('astemio'):ALCOL[v('a.alcol')]);
+  if(v('a.aut'))ab.push(fem(lc(v('a.aut')))+' nelle attività della vita quotidiana');
+  if(h.length||ab.length)out.push(sent(h.join(', ')+(h.length&&ab.length?'; ':'')+ab.join(', ')));
+  var apr=(v('a.com')||[]).map(lcw);if(v('a.apr'))apr.push(trimDot(lcw(v('a.apr'))));
+  if(apr.length)out.push('Anamnesi patologica remota: '+apr.join(', ')+'.');
+  if(v('a.fam'))out.push('Anamnesi familiare: '+trimDot(lcw(v('a.fam')))+'.');
+  if(v('a.all'))out.push('Allergie: '+trimDot(lcw(v('a.all')))+'.');
+  var an=[];if(v('a.peso'))an.push('peso '+numIt(v('a.peso'))+' kg');if(v('a.alt'))an.push('altezza '+v('a.alt')+' cm');
+  var bmi=calcVal(FIELD['a.bmi'],S,P);if(bmi!=='')an.push('BMI '+numIt(bmi));if(v('a.asa'))an.push('ASA '+v('a.asa'));
+  if(an.length)out.push(sent(an.join(', ')));
+  var tp=[],L=function(k){return (v(k)||[]).map(lcw).join(', ')};
+  if(L('t.aa'))tp.push('antiaggregante ('+L('t.aa')+')');if(L('t.ac'))tp.push('anticoagulante ('+L('t.ac')+')');
+  if(v('t.ster')&&v('t.ster')!=='No')tp.push('corticosteroidea ('+lc(v('t.ster'))+(v('t.sterd')?' '+v('t.sterd'):'')+')');
+  if(L('t.aed'))tp.push('antiepilettica ('+L('t.aed')+')');if(L('t.an'))tp.push('analgesica ('+L('t.an')+')');
+  if(tp.length)out.push('In terapia '+andJ(tp)+'.');
+  if(v('t.sosp'))out.push(sent(v('t.sosp')));
+  if(v('t.dom'))out.push('Terapia domiciliare: '+trimDot(v('t.dom'))+'.');
+  var pp=[],sx=v('q.sx'),sint=(v('q.sint')||[]).map(lc),inc=v('q.esordio')==='Riscontro incidentale';
+  if(sx||sint.length){var f=Pz+' riferisce '+(sx?lcw(trimDot(sx)):andJ(sint));
+    if(v('q.durata'))f+=' da '+trimDot(v('q.durata'));
+    if(v('q.lato'))f+=v('q.lato')==='Bilaterale'?', bilateralmente':v('q.lato')==='Destro'?', prevalente a destra':', prevalente a sinistra';
+    if(v('q.esordio')&&!inc)f+=', a esordio '+lc(v('q.esordio'));
+    if(v('q.decorso'))f+=', con andamento '+lc(v('q.decorso'));
+    pp.push(f+'.');if(sx&&sint.length)pp.push('Riferisce inoltre '+andJ(sint)+'.')}
+  if(inc)pp.push('Riscontro incidentale.');
+  if(v('q.nota'))pp.push(sent(v('q.nota')));
+  var t=out.join(' ');
+  if(pp.length)t+=(t?'\n\n':'')+'Anamnesi patologica prossima: '+pp.join(' ');
+  return t;
+}
+function letterText(){
+  var v=function(k){return S[k]},F=isF(),c=CAT[v('d.cat')],age=ageAt(P&&P.nascita,v('d.date')),out=[],X='……';
+  var sig=(F?'la Sig.ra':'il Sig.')+(P&&P.cognome?' '+P.cognome:''),cont=F?'verrà contattata':'verrà contattato',dx=v('d.dx')||(c?c.l:'');
+  out.push(cap(sig)+(isFinite(age)?', di '+age+' anni,':'')+' è stat'+(F?'a':'o')+' ricoverat'+(F?'a':'o')+' presso la nostra U.O.'+(v('l.ric')?' in data '+dateIt(v('l.ric')):'')+(dx?' per '+lcw(trimDot(dx)):'')+'.');
+  var dec=[];
+  if(v('o.proc')||v('o.dint'))dec.push((v('o.dint')?'In data '+dateIt(v('o.dint'))+' è stat':'È stat')+(F?'a sottoposta':'o sottoposto')+' a intervento'+(v('o.proc')?' di '+lcw(trimDot(v('o.proc'))):'')+'.');
+  var cp=(v('o.comp')||[]).filter(function(x){return x!=='Nessuna'});
+  if(cp.length)dec.push('Il decorso post-operatorio è stato complicato da '+andJ(cp.map(lc))+'.');
+  else if((v('o.comp')||[]).length)dec.push('Il decorso post-operatorio è stato regolare.');
+  if(v('o.reop')==='Sì')dec.push('Reintervento'+(v('o.reopn')?' per '+lcw(trimDot(v('o.reopn'))):'')+'.');
+  if(v('l.decn'))dec.push(sent(v('l.decn')));
+  if(dec.length)out.push(dec.join(' '));
+  var eo=eoText();if(eo)out.push('Esame obiettivo neurologico alla dimissione:\n'+eo);
+  var ter=v('l.ter')||v('t.imp');if(ter)out.push('Terapia alla dimissione:\n'+trimDot(ter));
+  var on=v('l.on')||[],b=[];
+  if(on.indexOf('riposo')>-1)b.push('osservare un periodo di riposo di '+(v('l.rip.g')||'30')+' giorni con graduale ripresa delle attività quotidiane e senza sforzi fisici'+
+    ({busto:' evitando movimenti estremi con il busto',collo:' evitando movimenti estremi del capo e del collo'}[v('l.rip.t')]||''));
+  if(on.indexOf('fisio')>-1)b.push('prosecuzione del programma fisioterapico');
+  if(on.indexOf('med')>-1)b.push('medicare la ferita ogni '+(v('l.med.g')||'3')+' giorni con disinfettante e cerotti, mantenerla coperta e asciutta fino a desutura');
+  if(on.indexOf('punti')>-1)b.push('rimozione dei punti possibile il '+(v('l.punti.d')?dateIt(v('l.punti.d')):X)+
+    (v('l.punti.dove')==='bel'?' presso l\'Ospedale Bellaria, Pad. Tinozzi, piano 1, Amb. 2':' dal Curante o altro personale medico'));
+  if(on.indexOf('eeg')>-1){var e=v('l.eeg.m')==='fiss'?
+      'in data '+(v('l.eeg.d')?dateIt(v('l.eeg.d')):X)+' presso l\'Ospedale Bellaria esecuzione di elettroencefalogramma (alle ore '+(v('l.eeg.h1')||X)+', Pad. G, piano 1, Amb. 12) e valutazione neurologica (alle ore '+(v('l.eeg.h2')||X)+', Pad. F, piano -1, Amb. IRCCS)':
+      'esecuzione di elettroencefalogramma e valutazione neurologica tra circa '+(v('l.eeg.tra')||X)+' ('+cont+' per la comunicazione dell\'appuntamento)';
+    var fa=v('l.eeg.f')||(v('t.aed')||[]).filter(function(x){return x!=='Altro'}).map(lc)[0];
+    if(fa)e+=' per la rivalutazione della terapia con '+lcw(fa);
+    if(v('l.eeg.dos')==='Sì')e+='; eseguire dosaggio ematico del farmaco circa una settimana prima (con impegnativa del Curante)';
+    b.push(e)}
+  if(on.indexOf('img')>-1)b.push('esecuzione di '+(v('l.img.e')||X)+' di controllo tra '+(v('l.img.tra')||X)+
+    (v('l.img.r')==='Sì'?' (già richiesta, '+cont+' dalla Neuroradiologia per la comunicazione dell\'appuntamento)':'')+' e successiva valutazione neurochirurgica');
+  if(on.indexOf('isto')>-1)b.push('l\'esito dell\'esame istologico definitivo non è ancora stato prodotto: non appena disponibile '+(F?'le':'gli')+' verrà comunicato e sarà allegato alla cartella clinica, di cui si consiglia di chiedere copia');
+  String(v('l.altro')||'').split('\n').forEach(function(l){l=trimDot(l.replace(/^\s*[-*•]\s*/,''));if(l)b.push(lcw(l))});
+  out.push('In data odierna si dimette '+sig+(b.length?' con le seguenti indicazioni:\n'+b.map(function(x,i){return '- '+x+(i===b.length-1?'.':';')}).join('\n'):'.'));
+  return out.join('\n\n');
+}
+
 /* ---------- suggerimento termine ---------- */
 function syndrome(){
   var aff=[];
@@ -564,15 +752,16 @@ function applyTpl(){
 }
 function show(id){
   PANELS.forEach(function(p){$('t-'+p.id).setAttribute('aria-selected',p.id===id);$('p-'+p.id).hidden=p.id!==id});
-  if(id==='rep')fillReport();
+  if(id==='rep'||id==='let')fillTexts();
   if(V)LASTTAB[V.id]=id;
   var t=$('t-'+id);if(t&&t.scrollIntoView)t.scrollIntoView({block:'nearest',inline:'center'});
   window.scrollTo(0,0);
 }
-function fillReport(){
-  if(!V.repEdit){var r=reports();$('rep1').value=r[0];$('rep2').value=r[1]}
-  else{$('rep1').value=V.rep1||'';$('rep2').value=V.rep2||''}
-  $('repnote').hidden=!V.repEdit;
+/* testi: generati dai dati finché non vengono modificati a mano (V.txt[k]) */
+function fillTexts(){if(!V)return;
+  Object.keys(GEN).forEach(function(k){var el=$('tx-'+k);if(!el||document.activeElement===el)return;
+    var ed=V.txt&&V.txt[k]!=null;el.value=ed?V.txt[k]:GEN[k]();
+    var b=document.querySelector('[data-regen="'+k+'"]');if(b)b.hidden=!ed});
 }
 function updateDots(){
   PANELS.forEach(function(p){if(!p.re)return;var on=Object.keys(S).some(function(k){return p.re.test(k)&&S[k]!==''&&!(Array.isArray(S[k])&&!S[k].length)});
@@ -583,7 +772,7 @@ function updateSyn(){
   el.hidden=!s;if(s)el.innerHTML='Termine suggerito dai valori inseriti: <b>'+esc(s)+'</b>. Verifica sempre con il quadro clinico (es. deficit su base antalgica).';
 }
 function updateCalc(){document.querySelectorAll('[data-calc]').forEach(function(el){var r=calcVal(FIELD[el.dataset.calc],S,P);el.textContent=r===''?'–':r})}
-function changed(){saveV();updateDots();updateSyn();updateCalc()}
+function changed(){saveV();updateDots();updateSyn();updateCalc();fillTexts()}
 function drawGlossary(q){
   q=(q||'').toLowerCase();var rows=G.filter(function(r){return !q||(r[0]+' '+r[1]+' '+r[2]).toLowerCase().indexOf(q)>-1});
   if(!rows.length){$('gout').innerHTML='<p class="desc">Nessun termine trovato.</p>';return}
@@ -744,7 +933,7 @@ function exportXlsx(anon){
     DB.pat.slice().sort(function(a,b){return String(a.code).localeCompare(String(b.code))}).map(function(p){
       return [p.code,p.cognome||'',p.nome||'',p.nascita?{d:p.nascita}:'',p.sesso||'',p.cartella||'',p.note||'',visitsOf(p.id).length]}))});
   var vc=baseCols(true).concat([{h:'Lato dominante',k:'d.dom'}],specCols(NX.QUAD),specCols(NX.ANAM),specCols(NX.TER),specCols(NX.DEC),examCols(),
-    [{h:'Testo per cartella',fn:function(s,v){return v.repEdit?v.rep1:reports()[0]}}]);
+    [{h:'Anamnesi (testo)',fn:function(s,v){return txtOf(v,'an')}},{h:'Esame obiettivo (testo)',fn:function(s,v){return txtOf(v,'eo')}}]);
   sheets.push({name:'Visite',rows:[vc.map(function(c){return c.h})].concat(vs.map(function(v){return rowOfV(vc,v)}))});
   NX.CAT.forEach(function(c){var cv=vs.filter(function(v){return v.data['d.cat']===c.id});if(!cv.length)return;
     var cc=baseCols(false).concat(specCols(c.f));
@@ -808,14 +997,14 @@ document.addEventListener('click',function(e){
     var done=function(m){cp.textContent=m;setTimeout(function(){cp.textContent=orig},1800)};
     try{navigator.clipboard.writeText(ta.value).then(function(){done('Copiato')},function(){ta.select();done('Selezionato: copia con Ctrl/Cmd+C')})}catch(x){ta.select();done('Selezionato: copia con Ctrl/Cmd+C')}
     return}
-  if(e.target.id==='regen'){V.repEdit=false;delete V.rep1;delete V.rep2;saveV();fillReport();return}
+  var rg=e.target.closest('[data-regen]');if(rg){if(V.txt)delete V.txt[rg.dataset.regen];saveV();fillTexts();return}
   var act=e.target.closest('[data-act]');if(act)doAct(act);
 });
 function onField(e){
   var t=e.target;
   if(t.id==='gsearch'){drawGlossary(t.value);return}
   if(t.id==='psearch'){HQ=t.value;drawPList();return}
-  if(t.id==='rep1'||t.id==='rep2'){if(V.repEdit&&V[t.id]===t.value)return;V.repEdit=true;V.rep1=$('rep1').value;V.rep2=$('rep2').value;$('repnote').hidden=false;saveV();return}
+  if(t.dataset.tx){var tk=t.dataset.tx;V.txt=V.txt||{};if(V.txt[tk]===t.value)return;V.txt[tk]=t.value;var rb=document.querySelector('[data-regen="'+tk+'"]');if(rb)rb.hidden=false;saveV();return}
   if(t.id==='rfile'){var fi=t.files&&t.files[0];if(!fi)return;var rd=new FileReader();rd.onload=function(){restore(String(rd.result))};rd.readAsText(fi);t.value='';return}
   if(t.dataset.p){if((P[t.dataset.p]||'')===t.value)return;P[t.dataset.p]=t.value;saveP();renderHeader('pat');return}
   if(t.dataset.nv){NEWV[t.dataset.nv]=t.value;return}

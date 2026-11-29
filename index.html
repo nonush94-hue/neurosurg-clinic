@@ -132,6 +132,42 @@ details.guide dd{margin:0;color:var(--ink)}
 .chip.on{background:var(--accent);border-color:var(--accent)}
 .chip.on button,.chip.on button small{color:var(--accent-ink)}
 .chip.home{padding:0 12px;color:var(--accent);border-color:var(--accent)}
+/* farmaci */
+.dsearch{position:relative}
+.dres{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.dres button{text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}
+.dres button small{color:var(--muted)}
+.dlist{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.dlist li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.dlist li b{font-weight:600}.dlist li small{display:block;color:var(--muted)}
+.dlist .x{border:0;background:none;color:var(--muted);font-size:20px;cursor:pointer;padding:4px 8px}
+/* promemoria */
+.chk{display:flex;flex-direction:column;gap:4px}
+.seg.chk button{text-align:left;border-radius:10px;padding:10px 12px 10px 40px;position:relative;white-space:normal}
+.seg.chk button::before{content:"";position:absolute;left:12px;top:50%;width:16px;height:16px;margin-top:-8px;border:2px solid var(--muted);border-radius:4px}
+.seg.chk button[aria-pressed="true"]::before{content:"✓";border-color:var(--ok);background:var(--ok);color:var(--ok-ink);font-size:12px;line-height:16px;text-align:center}
+.exl{display:flex;gap:8px;align-items:flex-start}.exl .chk{flex:1}
+.go{white-space:nowrap}
+.row2.hl{background:var(--hint);border-radius:10px;padding-inline:8px}
+.row2.hl .lbl b::after{content:" · mirato";font-weight:500;color:var(--accent);font-size:.85em}
+/* figure */
+.figbox{margin-top:14px}.figbox h4{margin:0 0 8px;font-size:15px}
+.figrow{display:flex;flex-wrap:wrap;gap:10px}
+.vf{margin:0;flex:1 1 150px;max-width:200px;font-size:13px;text-align:center}.vf svg{width:100%;height:auto}
+.fig1{margin:0;max-width:320px}.fig1 svg{width:100%;height:auto}.fig1 figcaption{font-size:13px;color:var(--muted);margin-top:4px}
+.vf svg,.fig1 svg{background:#fff;border-radius:10px}
+.fv{fill:#fff;stroke:#333;stroke-width:1.2}.fx{fill:#333;opacity:.85}
+.fi{fill:#5d93aa}.fp{fill:#111}.fl{fill:#e3cdb8;stroke:#333;stroke-width:1}
+.fo{stroke:#333;stroke-width:1.5}
+.ft{font-size:11px;fill:#222;text-anchor:middle;font-weight:600}
+.d1{fill:#7FB7D9}.d2{fill:#B9A3D9}.d3{fill:#F2C38B}.d4{fill:#9ED3A8}.d5{fill:#F29E9E}.d6{fill:#F2C38B}.d7{fill:#9ED3A8}.d8{fill:#7FB7D9}
+.tw{overflow-x:auto;margin-bottom:8px}.ftab{border-collapse:collapse;font-size:13.5px;width:100%;min-width:480px}
+.ftab th,.ftab td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.ftab thead th{background:var(--hint)}
+/* registrazione */
+.rec{color:var(--alt);font-weight:600}
+.reclist{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.reclist .r{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:10px}
+.reclist audio{flex:1 1 220px;min-width:0}
 </style>
 </head>
 <body>
@@ -153,6 +189,8 @@ details.guide dd{margin:0;color:var(--ink)}
 </div>
 <input type="file" id="rfile" accept=".json,application/json" hidden>
 <script src="fields.js"></script>
+<script src="drugs.js"></script>
+<script src="guide.js"></script>
 <script src="xlsx.js"></script>
 <script src="app.js"></script>
 <script>

@@ -18,7 +18,7 @@ var VT=[['pre','Pre-operatoria / prima visita','Pre-op','pre-operatoria'],['post
  ['dim','Dimissione','Dimissione','di dimissione'],['fu','Follow-up ambulatoriale','Follow-up','di controllo ambulatoriale']];
 
 var QUAD=[
- ['q.sx','Sintomo principale / motivo della visita (apre il testo del report)','a','es. Lombosciatalgia sinistra irradiata in territorio L5','W'],
+ ['q.sx','Perché è qui: motivo della visita e sintomo principale','a','es. Lombosciatalgia sinistra irradiata in territorio L5','W'],
  ['q.esordio','Esordio','s',['Acuto','Subacuto','Cronico','Riscontro incidentale']],
  ['q.durata','Durata dei sintomi','t','es. 3 mesi'],
  ['q.decorso','Andamento','s',['Stabile','In peggioramento','In miglioramento','Fluttuante']],
@@ -28,14 +28,20 @@ var QUAD=[
 ];
 
 var ANAM=[
+ ['-a1','Allergie','h'],
+ ['a.all','Allergie','t','es. nessuna allergia nota; penicillina (orticaria)','kW'],
+ ['-a3','Patologie','h'],
  ['a.com','Comorbidità','m',['Ipertensione arteriosa','Diabete mellito','Dislipidemia','Cardiopatia ischemica','Fibrillazione atriale','Scompenso cardiaco','Pregresso ictus / TIA','BPCO / asma','Insufficienza renale','Epatopatia','Obesità','Coagulopatia','Neoplasia pregressa o attiva','Patologia psichiatrica'],'k'],
- ['a.apr','Altre patologie e interventi pregressi','a','es. colecistectomia 2015, ipotiroidismo','k'],
+ ['a.apr','Altre patologie','a','es. ipotiroidismo, glaucoma','k'],
+ ['-a4','Interventi chirurgici pregressi','h'],
+ ['a.int','Interventi pregressi (anno)','a','es. colecistectomia 2015, artroprotesi anca dx 2019','kW'],
+ ['-a5','Abitudini, familiarità, lavoro','h'],
  ['a.fumo','Fumo','s',['Non fumatore','Ex fumatore','Fumatore attivo'],'k'],
  ['a.alcol','Alcol','s',['Astemio','Occasionale','Abituale','Abuso'],'k'],
- ['a.all','Allergie','t','es. nessuna allergia nota','k'],
+ ['a.aut','Autonomia nelle attività quotidiane','s',['Autonomo','Parzialmente dipendente','Dipendente']],
  ['a.fam','Anamnesi familiare','t','','k'],
  ['a.lav','Attività lavorativa','t','','k'],
- ['a.aut','Autonomia nelle attività quotidiane','s',['Autonomo','Parzialmente dipendente','Dipendente']],
+ ['-a6','Dati antropometrici','h'],
  ['a.peso','Peso (kg)','n','','k'],
  ['a.alt','Altezza (cm)','n','','k'],
  ['a.bmi','BMI','c',function(S){var p=num(S['a.peso']),h=num(S['a.alt'])/100;return p&&h?Math.round(p/h/h*10)/10:''}],
@@ -50,7 +56,7 @@ var TER=[
  ['t.sterd','Dose del corticosteroide','t','es. 4 mg x 2/die','k'],
  ['t.aed','Antiepilettici','m',['Levetiracetam','Lacosamide','Valproato','Carbamazepina','Oxcarbazepina','Lamotrigina','Fenitoina','Altro'],'k'],
  ['t.an','Analgesici','m',['Paracetamolo','FANS','Oppioidi','Pregabalin / gabapentin','Miorilassanti'],'k'],
- ['t.dom','Terapia domiciliare (elenco completo)','a','','kW'],
+ ['t.dom','Altri farmaci / note sulla terapia (testo libero)','a','','kW'],
  ['t.imp','Terapia impostata / modifiche','a','','W']
 ];
 

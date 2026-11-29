@@ -1,6 +1,6 @@
 // Cache per l'uso offline: rete prima per i file dell'app (così gli aggiornamenti arrivano subito), cache prima per i font
-const C = 'neurosurg-clinic-v6';
-const CORE = ['./', './index.html', './app.js', './fields.js', './xlsx.js', './manifest.webmanifest', './icon-512.png'];
+const C = 'neurosurg-clinic-v7';
+const CORE = ['./', './index.html', './app.js', './fields.js', './drugs.js', './guide.js', './xlsx.js', './manifest.webmanifest', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))));

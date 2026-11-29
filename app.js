@@ -20,8 +20,8 @@ function pname(p){return ((p.cognome||'')+' '+(p.nome||'')).trim()||'(senza nome
 /* ---------- archivio (IndexedDB) ---------- */
 var idb=null;
 function openDB(){return new Promise(function(res){
-  try{var r=indexedDB.open('neurosurg-exam',1);
-    r.onupgradeneeded=function(){var d=r.result;['pat','vis'].forEach(function(s){if(!d.objectStoreNames.contains(s))d.createObjectStore(s,{keyPath:'id'})})};
+  try{var r=indexedDB.open('neurosurg-exam',2);
+    r.onupgradeneeded=function(){var d=r.result;['pat','vis','rec'].forEach(function(s){if(!d.objectStoreNames.contains(s))d.createObjectStore(s,{keyPath:'id'})})};
     r.onsuccess=function(){idb=r.result;res()};r.onerror=r.onblocked=function(){res()};
   }catch(e){res()}})}
 function getAll(s){return new Promise(function(res){if(!idb)return res([]);
@@ -74,7 +74,7 @@ function inp(k,ph,al,type,extra){
 function area(k,ph,al){return '<textarea data-k="'+k+'" placeholder="'+esc(ph||'')+'" aria-label="'+esc(al||k)+'">'+esc(S[k]||'')+'</textarea>'}
 function field(label,html){return '<div class="field"><span>'+label+'</span>'+html+'</div>'}
 function two(label,sub,base,mk,extra){
-  return '<div class="row2"><div class="lbl"><b>'+label+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</div>'+
+  return '<div class="row2'+(guide().hl.indexOf(base)>-1?' hl':'')+'"><div class="lbl"><b>'+label+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</div>'+
     ['dx','sx'].map(function(s){return '<div class="cell"><span class="side">'+(s==='dx'?'Dx':'Sx')+'</span>'+mk(base+'.'+s,label+(s==='dx'?' destra':' sinistra'),s)+'</div>'}).join('')+(extra||'')+'</div>';
 }
 function head(id,title,desc,norm){
@@ -204,12 +204,13 @@ var GAIT=['Antalgica','Camptocormica','Parkinsoniana (festinante)','Magnetica','
 var FIXED=['d.tipo','d.tpl'];
 
 var PANELS=[
- {id:'vis',label:'Visita'},{id:'anam',label:'Anamnesi',re:/^a\./},{id:'quad',label:'Quadro clinico',re:/^q\./},{id:'ter',label:'Terapia',re:/^t\./},
- {id:'cat',label:'Patologia',re:/^x\./},{id:'dec',label:'Decorso',re:/^o\./},
+ {id:'vis',label:'Visita'},{id:'anam',label:'Anamnesi',re:/^(a|t)\./},{id:'quad',label:'Anamnesi recente',re:/^q\./},{id:'gui',label:'Esame mirato',re:/^k\.exam/},
  {id:'cos',label:'Coscienza',re:/^c\./},{id:'nc',label:'Nervi cranici',re:/^nc\./},
  {id:'mot',label:'Motorio',re:/^(m|f)\./},{id:'rif',label:'Riflessi',re:/^r\./},{id:'sens',label:'Sensibilità e marcia',re:/^s\./},
- {id:'seg',label:'Segni e scale',re:/^g\./},{id:'con',label:'Conclusioni',re:/^z\./},{id:'let',label:'Lettera',re:/^l\./},{id:'rep',label:'Testi'},{id:'glo',label:'Glossario'}
+ {id:'seg',label:'Segni e scale',re:/^g\./},{id:'cat',label:'Patologia',re:/^x\./},{id:'dec',label:'Decorso',re:/^o\./},
+ {id:'con',label:'Conclusioni',re:/^z\./},{id:'let',label:'Lettera',re:/^l\./},{id:'rep',label:'Testi'},{id:'glo',label:'Glossario'}
 ];
+function panel(id){return PANELS.filter(function(p){return p.id===id})[0]}
 
 /* ---------- pannelli della visita ---------- */
 var VIEW={
@@ -221,11 +222,18 @@ vis:function(){var a=ageAt(P.nascita,S['d.date']);
  field('Diagnosi / intervento (testo libero)',inp('d.dx','es. ernia discale L4–L5 sinistra','Diagnosi'))+
  field('Lato dominante',seg('d.dom',['Destro','Sinistro']))+
  field('Esame neurologico: sezioni da mostrare',seg('d.tpl',[['lomb','Lombare'],['cerv','Cervicale'],['cran','Cranico'],['compl','Completo']]))+
- '<p class="desc">Lombare: arti inferiori, Lasègue, sella e sfinteri. Cervicale: quattro arti, Hoffmann, mielopatia. Cranico: coscienza, GCS, nervi cranici. Viene proposto in base alla patologia.</p></div>';},
+ '<p class="desc">Lombare: arti inferiori, Lasègue, sella e sfinteri. Cervicale: quattro arti, Hoffmann, mielopatia. Cranico: coscienza, GCS, nervi cranici. Viene proposto in base alla patologia.</p></div>'+
+ '<h3>Registrazioni vocali</h3><p class="desc">Il pulsante 🎙 Registra in alto funziona da qualsiasi scheda. L\'audio resta solo su questo iPad e non entra nel backup: per conservarlo usa Condividi e salvalo su Google Drive. Chiedi sempre il consenso del paziente.</p><div id="reclist" class="reclist"></div>';},
 
-anam:function(){return head('anam','Anamnesi','Patologica remota, abitudini e dati antropometrici. Viene copiata nelle visite successive.')+renderFields(NX.ANAM)},
-quad:function(){return head('quad','Quadro clinico','Motivo della visita, sintomi e loro andamento.')+renderFields(NX.QUAD)},
-ter:function(){return head('ter','Terapia','Terapia in corso al momento della visita e modifiche impostate.')+renderFields(NX.TER)},
+anam:function(){return head('anam','Anamnesi','Nell\'ordine: allergie, farmaci, patologie, interventi pregressi, abitudini. Viene copiata nelle visite successive.')+
+ renderFields(NX.ANAM.slice(0,2))+'<div class="fields"><h3>Farmaci</h3>'+drugUI()+'</div>'+renderFields(NX.TER)+renderFields(NX.ANAM.slice(2))},
+quad:function(){var g=guide();return head('quad','Anamnesi recente','Perché è qui, sintomi e loro andamento. Poi l\'esame obiettivo.')+
+ '<details class="guide" open><summary>Da chiedere · '+esc(g.t)+'</summary><p class="desc">Spunta ciò che hai chiesto: serve solo come promemoria, non entra nel testo.</p>'+chk('k.ask',g.ask)+'</details>'+renderFields(NX.QUAD)},
+gui:function(){var g=guide(),FIG=window.NXG.FIG;
+ return head('gui','Esame mirato · '+esc(g.t),'Cosa esaminare con più attenzione in questa patologia. Nelle schede dell\'esame le righe da approfondire sono evidenziate.')+
+ '<div class="stack">'+g.exam.map(function(e){return '<div class="exl">'+chk('k.exam',[e[0]])+'<button class="btn quiet go" type="button" data-go="'+e[1]+'">Apri →</button></div>'}).join('')+'</div>'+
+ g.fig.map(function(f){return '<div class="figbox"><h3>'+FIG[f].t+'</h3>'+FIG[f].h+'</div>'}).join('')+
+ '<details class="guide"><summary>Altre figure</summary>'+Object.keys(FIG).filter(function(f){return g.fig.indexOf(f)<0}).map(function(f){return '<div class="figbox"><h4>'+FIG[f].t+'</h4>'+FIG[f].h+'</div>'}).join('')+'</details>';},
 cat:function(){var c=CAT[S['d.cat']];
  if(!c)return head('cat','Patologia','Scegli la patologia nella scheda Visita.');
  return head('cat',esc(c.l),'Dati per la ricerca: compila ciò che conosci. Le voci sull\'intervento e sull\'esito compaiono nelle visite dopo l\'intervento.')+renderFields(c.f)},
@@ -431,7 +439,7 @@ function build(){
   if(v('d.dx'))o.dati.push('Diagnosi/intervento: '+v('d.dx'));
   if(v('d.dom'))o.dati.push('Lato dominante '+lc(v('d.dom')));
   // anamnesi, terapia, quadro clinico, patologia, decorso
-  o.an=fieldsText(NX.ANAM);o.ter=fieldsText(NX.TER);
+  o.an=fieldsText(NX.ANAM);o.ter=fieldsText(NX.TER);if(drugsText(S))o.ter.unshift('farmaci: '+drugsText(S));
   if(v('q.sx'))o.sx.push(trimDot(v('q.sx')));
   o.sx=o.sx.concat(fieldsText(NX.QUAD.filter(function(f){return f[0]!=='q.sx'})));
   if(c)o.cat=fieldsText(c.f);
@@ -639,23 +647,26 @@ var ALCOL={'Astemio':'astemio','Occasionale':'consumo occasionale di alcolici','
 function anamText(){
   var v=function(k){return S[k]},F=isF(),Pz=F?'La Paziente':'Il Paziente',age=ageAt(P&&P.nascita,v('d.date')),out=[];
   var h=[];if(isFinite(age))h.push('Paziente di '+age+' anni');if(v('a.lav'))h.push(trimDot(lcw(v('a.lav'))));
-  var ab=[];if(v('a.fumo'))ab.push(fem(FUMO[v('a.fumo')]||lc(v('a.fumo'))));if(v('a.alcol'))ab.push(v('a.alcol')==='Astemio'?fem('astemio'):ALCOL[v('a.alcol')]);
-  if(v('a.aut'))ab.push(fem(lc(v('a.aut')))+' nelle attività della vita quotidiana');
-  if(h.length||ab.length)out.push(sent(h.join(', ')+(h.length&&ab.length?'; ':'')+ab.join(', ')));
+  if(h.length)out.push(sent(h.join(', ')));
+  if(v('a.all'))out.push('Allergie: '+trimDot(lcw(v('a.all')))+'.');
+  var dr=drugsText(S),dom=v('t.dom')?trimDot(v('t.dom')):'';
+  if(dr||dom)out.push('Terapia domiciliare: '+[dr,dom].filter(Boolean).join('; ')+'.');
+  if(!dr){var tp=[],L=function(k){return (v(k)||[]).map(lcw).join(', ')};
+    if(L('t.aa'))tp.push('antiaggregante ('+L('t.aa')+')');if(L('t.ac'))tp.push('anticoagulante ('+L('t.ac')+')');
+    if(v('t.ster')&&v('t.ster')!=='No')tp.push('corticosteroidea ('+lc(v('t.ster'))+(v('t.sterd')?' '+v('t.sterd'):'')+')');
+    if(L('t.aed'))tp.push('antiepilettica ('+L('t.aed')+')');if(L('t.an'))tp.push('analgesica ('+L('t.an')+')');
+    if(tp.length)out.push('In terapia '+andJ(tp)+'.')}
+  if(v('t.sosp'))out.push(sent(v('t.sosp')));
   var apr=(v('a.com')||[]).map(lcw);if(v('a.apr'))apr.push(trimDot(lcw(v('a.apr'))));
   if(apr.length)out.push('Anamnesi patologica remota: '+apr.join(', ')+'.');
+  if(v('a.int'))out.push('Interventi chirurgici pregressi: '+trimDot(lcw(v('a.int')))+'.');
   if(v('a.fam'))out.push('Anamnesi familiare: '+trimDot(lcw(v('a.fam')))+'.');
-  if(v('a.all'))out.push('Allergie: '+trimDot(lcw(v('a.all')))+'.');
+  var ab=[];if(v('a.fumo'))ab.push(fem(FUMO[v('a.fumo')]||lc(v('a.fumo'))));if(v('a.alcol'))ab.push(v('a.alcol')==='Astemio'?fem('astemio'):ALCOL[v('a.alcol')]);
+  if(v('a.aut'))ab.push(fem(lc(v('a.aut')))+' nelle attività della vita quotidiana');
+  if(ab.length)out.push(sent(ab.join(', ')));
   var an=[];if(v('a.peso'))an.push('peso '+numIt(v('a.peso'))+' kg');if(v('a.alt'))an.push('altezza '+v('a.alt')+' cm');
   var bmi=calcVal(FIELD['a.bmi'],S,P);if(bmi!=='')an.push('BMI '+numIt(bmi));if(v('a.asa'))an.push('ASA '+v('a.asa'));
   if(an.length)out.push(sent(an.join(', ')));
-  var tp=[],L=function(k){return (v(k)||[]).map(lcw).join(', ')};
-  if(L('t.aa'))tp.push('antiaggregante ('+L('t.aa')+')');if(L('t.ac'))tp.push('anticoagulante ('+L('t.ac')+')');
-  if(v('t.ster')&&v('t.ster')!=='No')tp.push('corticosteroidea ('+lc(v('t.ster'))+(v('t.sterd')?' '+v('t.sterd'):'')+')');
-  if(L('t.aed'))tp.push('antiepilettica ('+L('t.aed')+')');if(L('t.an'))tp.push('analgesica ('+L('t.an')+')');
-  if(tp.length)out.push('In terapia '+andJ(tp)+'.');
-  if(v('t.sosp'))out.push(sent(v('t.sosp')));
-  if(v('t.dom'))out.push('Terapia domiciliare: '+trimDot(v('t.dom'))+'.');
   var pp=[],sx=v('q.sx'),sint=(v('q.sint')||[]).map(lc),inc=v('q.esordio')==='Riscontro incidentale';
   if(sx||sint.length){var f=Pz+' riferisce '+(sx?lcw(trimDot(sx)):andJ(sint));
     if(v('q.durata'))f+=' da '+trimDot(v('q.durata'));
@@ -669,6 +680,71 @@ function anamText(){
   if(pp.length)t+=(t?'\n\n':'')+'Anamnesi patologica prossima: '+pp.join(' ');
   return t;
 }
+
+/* ---------- promemoria per patologia ---------- */
+function guide(){return window.NXG.prof(S['d.cat'])}
+function chk(k,items){return '<div class="seg chk" role="group" data-k="'+k+'" data-multi="1">'+items.map(function(it){
+  return '<button type="button" data-v="'+esc(it)+'" aria-pressed="'+((S[k]||[]).indexOf(it)>-1)+'">'+esc(it)+'</button>'}).join('')+'</div>'}
+
+/* ---------- farmaci ---------- */
+var DQ='';
+function norm(x){return String(x||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+function drugsText(s){return (s['t.far']||[]).map(function(d){return d.p+(d.b?' ('+d.b+')':'')+(d.d?' '+trimDot(d.d):'')}).join(', ')}
+function drugRows(){return (S['t.far']||[]).map(function(d,i){return '<li><div><b>'+esc(cap(d.p))+'</b>'+(d.b?'<small>'+esc(d.b)+'</small>':'')+'</div>'+
+  '<input type="text" data-ddose="'+i+'" value="'+esc(d.d||'')+'" placeholder="dose e orari (es. 500 mg x 2/die)" aria-label="Dose '+esc(d.p)+'">'+
+  '<button class="x" type="button" data-ddel="'+i+'" aria-label="Togli '+esc(d.p)+'">×</button></li>'}).join('')}
+function drugUI(){return '<div class="dsearch"><input type="search" id="dsearch" placeholder="Cerca: principio attivo o nome commerciale (es. Keppra, apixaban)" aria-label="Cerca farmaco" autocomplete="off" autocorrect="off" spellcheck="false"><div id="dres" class="dres"></div></div>'+
+  '<ul id="dlist" class="dlist">'+drugRows()+'</ul><p class="desc">Antiaggreganti, anticoagulanti, antiepilettici, cortisonici e analgesici spuntano anche la voce corrispondente qui sotto (per l\'Excel). Elenco non esaustivo: se manca, aggiungilo come testo.</p>'}
+function drawDrugList(){var l=$('dlist');if(l)l.innerHTML=drugRows()}
+function drawDrugRes(q){DQ=q.trim();var el=$('dres'),n=norm(DQ);if(!el)return;if(n.length<2){el.innerHTML='';return}
+  var hits=[];window.DRUGS.forEach(function(d,i){var p=norm(d.p),br=d.b.split(', '),bm=br.filter(function(b){return norm(b).indexOf(n)>-1})[0],
+      sc=p.indexOf(n)===0?0:bm&&norm(bm).indexOf(n)===0?1:p.indexOf(n)>-1?2:bm?3:9;if(sc<9)hits.push({i:i,d:d,bm:bm||'',sc:sc})});
+  hits.sort(function(a,b){return a.sc-b.sc||a.d.p.localeCompare(b.d.p)});
+  el.innerHTML=hits.slice(0,12).map(function(h){return '<button type="button" data-dadd="'+h.i+'|'+esc(h.bm)+'">'+(h.bm?'<b>'+esc(h.bm)+'</b> → ':'')+esc(h.d.p)+
+    ' <small>'+esc((h.bm?'':h.d.b+' · ')+h.d.c)+'</small></button>'}).join('')+
+    '<button type="button" data-dadd="free">+ Aggiungi «'+esc(DQ)+'» come testo</button>'}
+function addDrug(v){var it;
+  if(v==='free'){if(!DQ)return;it={p:DQ,b:'',d:''}}
+  else{var a=v.split('|'),D=window.DRUGS[+a[0]];it={p:D.p,b:a[1]||'',d:''};
+    if(D.m){var m=D.m.split(':'),k='t.'+m[0],f=FIELD[k];
+      if(f&&f[2]==='s')S[k]=m[1];else if(f){var arr=S[k]||[];if(arr.indexOf(m[1])<0)arr.push(m[1]);S[k]=arr}}}
+  (S['t.far']=S['t.far']||[]).push(it);DQ='';
+  var y=window.scrollY;mountPanel('anam');window.scrollTo(0,y);changed();
+  var ins=document.querySelectorAll('[data-ddose]');if(ins.length)ins[ins.length-1].focus()}
+
+/* ---------- registrazioni vocali ---------- */
+var REC=null,RECURL=[];
+function mmss(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function recBtn(){return REC?'<button class="btn rec" type="button" data-rec="stop">■ Stop '+mmss(Date.now()-REC.t0)+'</button>':'<button class="btn" type="button" data-rec="start">🎙 Registra</button>'}
+function recAct(a,id,el){
+  if(a==='start'){
+    if(!navigator.mediaDevices||!window.MediaRecorder){banner('Registrazione non supportata da questo browser.');return}
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
+      var ty=MediaRecorder.isTypeSupported('audio/mp4')?'audio/mp4':MediaRecorder.isTypeSupported('audio/webm')?'audio/webm':'';
+      var mr=new MediaRecorder(st,ty?{mimeType:ty}:undefined),ch=[];
+      REC={mr:mr,vid:V.id,t0:Date.now(),timer:setInterval(function(){var b=document.querySelector('[data-rec="stop"]');if(b&&REC)b.textContent='■ Stop '+mmss(Date.now()-REC.t0)},1000)};
+      mr.ondataavailable=function(e){if(e.data&&e.data.size)ch.push(e.data)};
+      mr.onstop=function(){var r=REC;st.getTracks().forEach(function(t){t.stop()});clearInterval(r.timer);REC=null;renderHeader(V?'visit':'home');
+        var bl=new Blob(ch,{type:mr.mimeType||ty||'audio/mp4'});
+        bl.arrayBuffer().then(function(buf){if(!idb)return;try{var tx=idb.transaction('rec','readwrite');
+          tx.objectStore('rec').put({id:uid(),vid:r.vid,t:r.t0,dur:Date.now()-r.t0,type:bl.type,buf:buf});tx.oncomplete=function(){savedMark();drawRecs()};tx.onerror=storeErr}catch(e){storeErr()}})};
+      mr.start(1000);renderHeader('visit');
+    },function(){banner('Microfono non disponibile: consenti l\'accesso al microfono (Impostazioni › Safari › Microfono).')});
+    return}
+  if(a==='stop'){if(REC)REC.mr.stop();return}
+  if(a==='del'&&!el.dataset.armed){arm(el);return}
+  getAll('rec').then(function(l){var r=l.filter(function(x){return x.id===id})[0];if(!r)return;
+    var vs=l.filter(function(x){return x.vid===r.vid}).sort(function(a,b){return a.t-b.t}),n=vs.indexOf(r)+1,vv=visById(r.vid);
+    if(a==='share')deliver(new Blob([r.buf],{type:r.type}),(vv?vv.code:'visita')+'-registrazione-'+n+(/webm/.test(r.type)?'.webm':'.m4a'));
+    if(a==='del'){del('rec',id);setTimeout(drawRecs,200)}})}
+function drawRecs(){var el=$('reclist');if(!el||!V)return;var vid=V.id;
+  getAll('rec').then(function(l){if(!V||V.id!==vid)return;RECURL.forEach(function(u){URL.revokeObjectURL(u)});RECURL=[];
+    var vs=l.filter(function(x){return x.vid===vid}).sort(function(a,b){return a.t-b.t});
+    el.innerHTML=vs.length?vs.map(function(r,i){var u=URL.createObjectURL(new Blob([r.buf],{type:r.type}));RECURL.push(u);var d=new Date(r.t);
+      return '<div class="r"><span>'+(i+1)+'. '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+' · '+mmss(r.dur)+'</span>'+
+        '<audio controls preload="metadata" src="'+u+'"></audio><button class="btn" type="button" data-rec="share" data-id="'+r.id+'">Condividi</button>'+
+        '<button class="btn quiet" type="button" data-rec="del" data-id="'+r.id+'">Elimina</button></div>'}).join(''):'<p class="desc">Nessuna registrazione per questa visita.</p>'})}
+function delRecs(ids){getAll('rec').then(function(l){l.forEach(function(r){if(ids.indexOf(r.vid)>-1)del('rec',r.id)})})}
 function letterText(){
   var v=function(k){return S[k]},F=isF(),c=CAT[v('d.cat')],age=ageAt(P&&P.nascita,v('d.date')),out=[],X='……';
   var sig=(F?'la Sig.ra':'il Sig.')+(P&&P.cognome?' '+P.cognome:''),cont=F?'verrà contattata':'verrà contattato',dx=v('d.dx')||(c?c.l:'');
@@ -743,8 +819,8 @@ function navHtml(id){
     (next?'<button class="btn fill" type="button" data-go="'+next.id+'">'+next.label+' →</button>':'<span></span>')+'</div>';
 }
 function applyTpl(){
-  var c=CAT[S['d.cat']];PANELS[4].label=c?c.s:'Patologia';
-  $('t-cat').firstChild.nodeValue=PANELS[4].label;
+  var c=CAT[S['d.cat']];panel('cat').label=c?c.s:'Patologia';
+  $('t-cat').firstChild.nodeValue=panel('cat').label;
   PANELS.forEach(function(p){$('t-'+p.id).hidden=!showTab(p.id);mountPanel(p.id)});
   var cur=PANELS.filter(function(p){return !$('p-'+p.id).hidden})[0];
   if(cur&&!showTab(cur.id))show('vis');
@@ -753,6 +829,7 @@ function applyTpl(){
 function show(id){
   PANELS.forEach(function(p){$('t-'+p.id).setAttribute('aria-selected',p.id===id);$('p-'+p.id).hidden=p.id!==id});
   if(id==='rep'||id==='let')fillTexts();
+  if(id==='vis')drawRecs();
   if(V)LASTTAB[V.id]=id;
   var t=$('t-'+id);if(t&&t.scrollIntoView)t.scrollIntoView({block:'nearest',inline:'center'});
   window.scrollTo(0,0);
@@ -788,7 +865,7 @@ function renderHeader(view){
     if(view==='pat'){sub=[P.code,isFinite(a)?a+' anni':'',P.sesso].filter(Boolean).join(' · ');
       btn='<button class="btn quiet" type="button" data-act="home">← Pazienti</button>'}
     else{var c=CAT[S['d.cat']];sub=[V.code,vt(S['d.tipo'],2),c?c.s:'',isFinite(a)?a+' anni':''].filter(Boolean).join(' · ');
-      btn='<button class="btn quiet" type="button" data-act="openpat">← Paziente</button><button class="btn fill" type="button" data-go="rep">Fine visita → Report</button>'}}
+      btn='<button class="btn quiet" type="button" data-act="openpat">← Paziente</button>'+recBtn()+'<button class="btn fill" type="button" data-go="rep">Fine visita → Testi</button>'}}
   $('htitle').textContent=h;$('hsub').textContent=sub;$('hbtns').innerHTML=btn;
 }
 function go(view){flush();['home','pat','visit'].forEach(function(x){$('v-'+x).hidden=x!==view});$('tabs').hidden=view!=='visit';renderHeader(view);drawOpen(view);window.scrollTo(0,0)}
@@ -872,7 +949,7 @@ function newVisit(){
   if(!NEWV.tipo||!NEWV.cat){$('nvmsg').textContent='Scegli tipo di visita e patologia.';return}
   var vs=visitsOf(P.id),prev=vs[0],c=CAT[NEWV.cat],d={'d.date':td(),'d.tipo':NEWV.tipo,'d.cat':NEWV.cat,'d.tpl':c.tpl},copied='';
   if(prev){var ps=prev.data;Object.keys(ps).forEach(function(k){var f=FIELD[k],same=ps['d.cat']===NEWV.cat;
-    if((same&&(k==='d.dx'||k==='d.dom'))||(f&&fl(f).indexOf('k')>-1&&(k.indexOf('x.')!==0||same))){d[k]=Array.isArray(ps[k])?ps[k].slice():ps[k];copied=ps['d.date']||'?'}});
+    if(k==='t.far'||(same&&(k==='d.dx'||k==='d.dom'))||(f&&fl(f).indexOf('k')>-1&&(k.indexOf('x.')!==0||same))){d[k]=Array.isArray(ps[k])?ps[k].slice():ps[k];copied=ps['d.date']||'?'}});
     if(ps['d.date'])d['z.confd']=ps['d.date']}
   var m=0;vs.forEach(function(v){var n=parseInt(String(v.code).split('-V')[1],10);if(n>m)m=n});
   var t=Date.now();V={id:uid(),pid:P.id,code:P.code+'-V'+(m+1),created:t,updated:t,data:d};if(copied)V.copied=copied;
@@ -882,8 +959,8 @@ function openVisit(id,tab){if(V)LASTY[V.id]=window.scrollY;flush();V=visById(id)
   $('tabs').innerHTML=PANELS.map(function(p){return '<button type="button" class="tab" role="tab" id="t-'+p.id+'" data-go="'+p.id+'" aria-selected="false">'+p.label+'</button>'}).join('');
   $('panels').innerHTML=PANELS.map(function(p){return '<section id="p-'+p.id+'" role="tabpanel" aria-labelledby="t-'+p.id+'" hidden></section>'}).join('');
   go('visit');applyTpl();show(tab||LASTTAB[id]||'vis');if(!tab&&LASTY[id])window.scrollTo(0,LASTY[id])}
-function delVisit(id){DB.vis=DB.vis.filter(function(v){return v.id!==id});del('vis',id);openPat(P.id)}
-function delPat(){visitsOf(P.id).forEach(function(v){del('vis',v.id)});DB.vis=DB.vis.filter(function(v){return v.pid!==P.id});
+function delVisit(id){delRecs([id]);DB.vis=DB.vis.filter(function(v){return v.id!==id});del('vis',id);openPat(P.id)}
+function delPat(){delRecs(visitsOf(P.id).map(function(v){return v.id}));visitsOf(P.id).forEach(function(v){del('vis',v.id)});DB.vis=DB.vis.filter(function(v){return v.pid!==P.id});
   DB.pat=DB.pat.filter(function(p){return p!==P});del('pat',P.id);P=null;openHome()}
 
 /* ---------- esportazione Excel ---------- */
@@ -932,7 +1009,7 @@ function exportXlsx(anon){
   if(!anon)sheets.push({name:'Anagrafica',rows:[['Codice','Cognome','Nome','Data di nascita','Sesso','N. cartella','Note','N. visite']].concat(
     DB.pat.slice().sort(function(a,b){return String(a.code).localeCompare(String(b.code))}).map(function(p){
       return [p.code,p.cognome||'',p.nome||'',p.nascita?{d:p.nascita}:'',p.sesso||'',p.cartella||'',p.note||'',visitsOf(p.id).length]}))});
-  var vc=baseCols(true).concat([{h:'Lato dominante',k:'d.dom'}],specCols(NX.QUAD),specCols(NX.ANAM),specCols(NX.TER),specCols(NX.DEC),examCols(),
+  var vc=baseCols(true).concat([{h:'Lato dominante',k:'d.dom'}],specCols(NX.QUAD),specCols(NX.ANAM),specCols(NX.TER),[{h:'Farmaci (elenco)',fn:function(s){return drugsText(s)}}],specCols(NX.DEC),examCols(),
     [{h:'Anamnesi (testo)',fn:function(s,v){return txtOf(v,'an')}},{h:'Esame obiettivo (testo)',fn:function(s,v){return txtOf(v,'eo')}}]);
   sheets.push({name:'Visite',rows:[vc.map(function(c){return c.h})].concat(vs.map(function(v){return rowOfV(vc,v)}))});
   NX.CAT.forEach(function(c){var cv=vs.filter(function(v){return v.data['d.cat']===c.id});if(!cv.length)return;
@@ -991,6 +1068,9 @@ document.addEventListener('click',function(e){
     if(g.dataset.nv){var nk=g.dataset.nv;NEWV[nk]=val;pressed(g,function(x){return NEWV[nk]===x});return}
   }
   var go_=e.target.closest('[data-go]');if(go_){show(go_.dataset.go);return}
+  var da=e.target.closest('[data-dadd]');if(da){addDrug(da.dataset.dadd);return}
+  var dd=e.target.closest('[data-ddel]');if(dd){S['t.far'].splice(+dd.dataset.ddel,1);if(!S['t.far'].length)delete S['t.far'];drawDrugList();changed();return}
+  var rb=e.target.closest('[data-rec]');if(rb){recAct(rb.dataset.rec,rb.dataset.id,rb);return}
   var nm=e.target.closest('[data-norm]');if(nm){NORM[nm.dataset.norm]();mountPanel(nm.dataset.norm);changed();return}
   var cp=e.target.closest('[data-copy]');
   if(cp){var ta=$(cp.dataset.copy),orig=cp.textContent;
@@ -1003,6 +1083,8 @@ document.addEventListener('click',function(e){
 function onField(e){
   var t=e.target;
   if(t.id==='gsearch'){drawGlossary(t.value);return}
+  if(t.id==='dsearch'){drawDrugRes(t.value);return}
+  if(t.dataset.ddose!==undefined){var di=S['t.far'][+t.dataset.ddose];if(di&&di.d!==t.value){di.d=t.value;changed()}return}
   if(t.id==='psearch'){HQ=t.value;drawPList();return}
   if(t.dataset.tx){var tk=t.dataset.tx;V.txt=V.txt||{};if(V.txt[tk]===t.value)return;V.txt[tk]=t.value;var rb=document.querySelector('[data-regen="'+tk+'"]');if(rb)rb.hidden=false;saveV();return}
   if(t.id==='rfile'){var fi=t.files&&t.files[0];if(!fi)return;var rd=new FileReader();rd.onload=function(){restore(String(rd.result))};rd.readAsText(fi);t.value='';return}

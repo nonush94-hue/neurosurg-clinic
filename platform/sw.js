@@ -1,6 +1,6 @@
 // Offline cache for the app shell and content.
 // VERSION is rewritten by tools/build-content.mjs with a hash of the cached files, so every change reaches installed apps.
-const VERSION = 'nsp-7d415bc942';
+const VERSION = 'nsp-05564f8ab6';
 const CORE = [
   './', 'index.html', 'css/app.css', 'manifest.webmanifest', 'data/content.json',
   'js/app.js', 'js/calc.js', 'js/dom.js', 'js/expr.js', 'js/i18n.js', 'js/pubmed.js', 'js/search.js', 'js/store.js', 'js/trials.js', 'js/validate.js', 'js/stats.js',

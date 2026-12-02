@@ -1,0 +1,1242 @@
+{
+  "_meta": {
+    "generated": "2026-12-03",
+    "status": "draft pending editorial review",
+    "method": "PubMed abstracts"
+  },
+  "ich-score": {
+    "derivation": {
+      "citation": "Hemphill JC 3rd, et al. The ICH score: a simple, reliable grading scale for intracerebral hemorrhage. Stroke. 2001;32(4):891-897.",
+      "pmid": "11283388",
+      "n": null,
+      "setting": "single centre (UCSF), USA, 1997-1998, retrospective",
+      "outcome": "30-day mortality",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Mattishent K, et al. Prognostic Tools for Early Mortality in Hemorrhagic Stroke: Systematic Review and Meta-Analysis. J Clin Neurol. 2015;11(4):339-348.",
+        "pmid": "26256658",
+        "n": 3819,
+        "setting": "9 validation cohorts in 4 countries (pooled)",
+        "outcome": "early mortality (<6 months)",
+        "performance": "pooled AUC 0.80 (95% CI 0.77-0.85)",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Hemphill JC 3rd, Farrant M, Neill TA Jr. Prospective validation of the ICH Score for 12-month functional outcome. Neurology. 2009;73(14):1088-1094.",
+        "pmid": "19726752",
+        "n": 243,
+        "setting": "two centres, San Francisco, USA, 2001-2004",
+        "outcome": "12-month modified Rankin Scale",
+        "performance": null,
+        "design": "prospective"
+      }
+    ],
+    "summary": "Among the most widely validated ICH tools: a meta-analysis of 9 external cohorts (3,819 patients, 4 countries) found pooled AUC 0.80 for early mortality, and a prospective US cohort confirmed stratification of 12-month function. The derivation abstract does not state the cohort size (null here). Mortality predictions are vulnerable to self-fulfilling prophecy from early withdrawal of care, and the score was derived before modern ICH care.",
+    "level": "extensive"
+  },
+  "func-score": {
+    "derivation": {
+      "citation": "Rost NS, et al. Prediction of functional outcome in patients with primary intracerebral hemorrhage: the FUNC score. Stroke. 2008;39(8):2304-2309.",
+      "pmid": "18556582",
+      "n": 629,
+      "setting": "single centre (Massachusetts General Hospital), USA, prospective; 2/3 derivation, 1/3 internal validation",
+      "outcome": "functional independence (GOS >=4) at 90 days",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Garrett JS, et al. Validation of clinical prediction scores in patients with primary intracerebral hemorrhage. Neurocrit Care. 2013;19(3):329-335.",
+        "pmid": "24132566",
+        "n": 366,
+        "setting": "single healthcare system, Dallas, USA, retrospective",
+        "outcome": "90-day mortality; poor neurological outcome at discharge",
+        "performance": "AUC 0.873 for 90-day mortality; 67/68 with FUNC <4 had poor outcome at discharge",
+        "design": "external"
+      },
+      {
+        "citation": "Suo Y, et al. The max-intracerebral hemorrhage score predicts long-term outcome of intracerebral hemorrhage. CNS Neurosci Ther. 2018;24(12):1149-1155.",
+        "pmid": "29529353",
+        "n": 2581,
+        "setting": "China National Stroke Registry, multicentre, China",
+        "outcome": "12-month unfavourable functional outcome and death (FUNC used as a comparator)",
+        "performance": null,
+        "design": "external"
+      }
+    ],
+    "summary": "Derived and internally validated in one US centre; external validation is modest: a retrospective US cohort reported AUC 0.873 for 90-day mortality, and a large Chinese registry compared FUNC with other scores (FUNC-specific AUC not given in the abstract). Designed to lessen withdrawal-of-care bias, but large prospective external validations of functional outcome are lacking.",
+    "level": "moderate"
+  },
+  "hunt-hess": {
+    "derivation": {
+      "citation": "Hunt WE, Hess RM. Surgical risk as related to time of intervention in the repair of intracranial aneurysms. J Neurosurg. 1968;28(1):14-20.",
+      "pmid": "5635959",
+      "n": null,
+      "setting": "single surgeon series, Ohio State University, USA, 1950s-1960s",
+      "outcome": "surgical risk (operative mortality) by clinical grade",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Nguyen TA, et al. Validation of the accuracy of the modified World Federation of Neurosurgical Societies subarachnoid hemorrhage grading scale for predicting the outcomes of patients with aneurysmal subarachnoid hemorrhage. PLoS One. 2023;18(8):e0289267.",
+        "pmid": "37607172",
+        "n": 415,
+        "setting": "three centres, Hanoi, Vietnam, 2019-2021, prospective",
+        "outcome": "90-day poor outcome (mRS 4-6)",
+        "performance": "AUC 0.836 (95% CI 0.791-0.881)",
+        "design": "prospective"
+      },
+      {
+        "citation": "Rosen DS, Macdonald RL. Subarachnoid hemorrhage grading scales: a systematic review. Neurocrit Care. 2005;2(2):110-118.",
+        "pmid": "16159052",
+        "n": null,
+        "setting": "literature review",
+        "outcome": "prognostic value and reliability of SAH grading scales",
+        "performance": null,
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Used worldwide for decades and consistently associated with outcome (e.g., AUC 0.836 for 90-day poor outcome in a prospective Vietnamese multicentre cohort), but it was derived retrospectively from a surgical series without formal statistics, relies on subjective terms, and has modest interobserver reliability; no pooled quantitative meta-analysis of its discrimination was identified. Derivation sample size is not given in a PubMed abstract.",
+    "level": "moderate"
+  },
+  "wfns-sah": {
+    "derivation": {
+      "citation": "Report of World Federation of Neurological Surgeons Committee on a Universal Subarachnoid Hemorrhage Grading Scale. J Neurosurg. 1988;68(6):985-986.",
+      "pmid": "3131498",
+      "n": null,
+      "setting": "expert committee consensus (based on GCS and focal deficit); no derivation cohort",
+      "outcome": "none (consensus grading)",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Jaja BNR, et al. Development and validation of outcome prediction models for aneurysmal subarachnoid haemorrhage: the SAHIT multinational cohort study. BMJ. 2018;360:j5745.",
+        "pmid": "29348138",
+        "n": 3355,
+        "setting": "SAHIT repository: trials, prospective studies and registries, multinational (validation cohort; development n=10,936)",
+        "outcome": "3-month Glasgow Outcome Scale and mortality",
+        "performance": "core model (age, hypertension, admission neurological grade) AUC 0.80 (95% CI 0.78-0.82) for functional outcome; WFNS alone not reported in abstract",
+        "design": "external"
+      },
+      {
+        "citation": "Nguyen TA, et al. Validation of the accuracy of the modified World Federation of Neurosurgical Societies subarachnoid hemorrhage grading scale for predicting the outcomes of patients with aneurysmal subarachnoid hemorrhage. PLoS One. 2023;18(8):e0289267.",
+        "pmid": "37607172",
+        "n": 415,
+        "setting": "three centres, Hanoi, Vietnam, 2019-2021, prospective",
+        "outcome": "90-day poor outcome (mRS 4-6)",
+        "performance": "AUC 0.837 (95% CI 0.793-0.881)",
+        "design": "prospective"
+      }
+    ],
+    "summary": "Created by consensus rather than derived from data, but admission neurological grade (WFNS) is a core predictor in the large multinational SAHIT models and performs similarly to Hunt-Hess in prospective cohorts (AUC about 0.84). Limitations: grade III (GCS 13-14 with deficit) is rare and poorly discriminating, and grade should ideally be assessed after resuscitation/CSF drainage.",
+    "level": "extensive"
+  },
+  "modified-fisher": {
+    "derivation": {
+      "citation": "Frontera JA, et al. Prediction of symptomatic vasospasm after subarachnoid hemorrhage: the modified Fisher scale. Neurosurgery. 2006;59(1):21-27.",
+      "pmid": "16823296",
+      "n": 1355,
+      "setting": "placebo arms of four tirilazad RCTs, multinational (secondary analysis)",
+      "outcome": "symptomatic vasospasm",
+      "performance": "adjusted OR per grade 1.28 (95% CI 1.06-1.54); AUC not reported"
+    },
+    "validations": [
+      {
+        "citation": "van der Steen WE, et al. Radiological scales predicting delayed cerebral ischemia in subarachnoid hemorrhage: systematic review and meta-analysis. Neuroradiology. 2019;61(3):247-256.",
+        "pmid": "30693409",
+        "n": null,
+        "setting": "53 studies (1980-2017), international",
+        "outcome": "clinical delayed cerebral ischaemia",
+        "performance": "modified Fisher significantly associated with DCI in 88-100% of studies; DCI in 42% of grade 4; pooled OR not calculable",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Kramer AH, et al. A comparison of 3 radiographic scales for the prediction of delayed ischemia and prognosis following subarachnoid hemorrhage. J Neurosurg. 2008;109(2):199-207.",
+        "pmid": "18671630",
+        "n": 271,
+        "setting": "single centre, retrospective",
+        "outcome": "vasospasm, delayed infarction, poor outcome",
+        "performance": "stepwise risk increase per grade; AUC not reported in abstract",
+        "design": "external"
+      }
+    ],
+    "summary": "Derived in a large trial cohort and repeatedly confirmed to show a graded association with vasospasm/DCI, outperforming the original Fisher scale; a 2019 systematic review of 53 studies supports it, though pooled discrimination could not be calculated. Absolute DCI risk per grade varies between cohorts and with modern nimodipine-era care, and individual-level discrimination is only moderate.",
+    "level": "extensive"
+  },
+  "vasograde": {
+    "derivation": {
+      "citation": "de Oliveira Manoel AL, et al. The VASOGRADE: a simple grading scale for prediction of delayed cerebral ischemia after subarachnoid hemorrhage. Stroke. 2015;46(7):1826-1831.",
+      "pmid": "25977276",
+      "n": 746,
+      "setting": "three phase II RCTs plus a single hospital series (SAHIT); scale built from previously published risk charts",
+      "outcome": "delayed cerebral ischaemia (DCI)",
+      "performance": "AUC 0.63, good calibration"
+    },
+    "validations": [
+      {
+        "citation": "Degrassi A, et al. Grading Scores for Identifying Patients at Risk of Delayed Cerebral Ischemia and Neurological Outcome in Spontaneous Subarachnoid Hemorrhage: A Comparison of Receiver Operator Curve Analysis. Neurocrit Care. 2025;43(2):616-627.",
+        "pmid": "40293695",
+        "n": 262,
+        "setting": "single centre ICU, Brussels, Belgium, 2016-2021, retrospective",
+        "outcome": "DCI",
+        "performance": "VASOGRADE-specific AUC not given in abstract; did not outperform non-specific scores",
+        "design": "external"
+      },
+      {
+        "citation": "Fang Y, et al. Validation and Comparison of Aneurysmal Subarachnoid Hemorrhage Grading Scales in Angiogram-Negative Subarachnoid Hemorrhage Patients. Biomed Res Int. 2020;2020:9707238.",
+        "pmid": "32190693",
+        "n": 190,
+        "setting": "single centre, China, angiogram-negative SAH only, retrospective",
+        "outcome": "DCI and poor outcome",
+        "performance": "AUC >0.750 for DCI (exact value not in abstract)",
+        "design": "external"
+      }
+    ],
+    "summary": "Discrimination for DCI was only modest in its development cohort (AUC 0.63), and external validations are small, retrospective, single-centre studies (one restricted to angiogram-negative SAH). Useful for coarse risk stratification; not well validated as an individual predictor.",
+    "level": "limited"
+  },
+  "hair-score": {
+    "derivation": {
+      "citation": "Lee VH, et al. Risk stratification for the in-hospital mortality in subarachnoid hemorrhage: the HAIR score. Neurocrit Care. 2014;21(1):14-19.",
+      "pmid": "24420695",
+      "n": 400,
+      "setting": "single centre (Rush), Chicago, USA, 2006-2011, retrospective; separate evaluation cohort n=302",
+      "outcome": "in-hospital mortality",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Abulhasan YB, et al. Mortality after Spontaneous Subarachnoid Hemorrhage: Causality and Validation of a Prediction Model. World Neurosurg. 2018;112:e799-e811.",
+        "pmid": "29410174",
+        "n": 434,
+        "setting": "single centre neuro-ICU, Montreal, Canada, 2010-2016, retrospective",
+        "outcome": "in-hospital mortality",
+        "performance": "AUC 0.89",
+        "design": "external"
+      },
+      {
+        "citation": "Fang Y, et al. Validation and Comparison of Aneurysmal Subarachnoid Hemorrhage Grading Scales in Angiogram-Negative Subarachnoid Hemorrhage Patients. Biomed Res Int. 2020;2020:9707238.",
+        "pmid": "32190693",
+        "n": 190,
+        "setting": "single centre, China, angiogram-negative SAH only, retrospective",
+        "outcome": "DCI and poor outcome (mRS)",
+        "performance": "AUC >0.750 for DCI (exact value not in abstract)",
+        "design": "external"
+      }
+    ],
+    "summary": "Derived in one US centre (AUC not stated in the abstract) and externally validated in a Canadian single-centre cohort with good discrimination for in-hospital mortality (AUC 0.89). Evidence is limited to retrospective single-centre cohorts, and most deaths in these series followed withdrawal of care, so predictions may be self-fulfilling.",
+    "level": "moderate"
+  },
+  "phases": {
+    "derivation": {
+      "citation": "Greving JP, et al. Development of the PHASES score for prediction of risk of rupture of intracranial aneurysms: a pooled analysis of six prospective cohort studies. Lancet Neurol. 2014;13(1):59-66.",
+      "pmid": "24290159",
+      "n": 8382,
+      "setting": "individual-patient pooled analysis of six prospective cohorts (North America, Europe, Finland, Japan)",
+      "outcome": "5-year aneurysm rupture (SAH); 230 ruptures",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Juvela S. PHASES score and treatment scoring with cigarette smoking in the long-term prediction of rupturing of unruptured intracranial aneurysms. J Neurosurg. 2022;136(1):156-162.",
+        "pmid": "34243151",
+        "n": 142,
+        "setting": "single centre, Helsinki, Finland, untreated aneurysms diagnosed before 1979, very long follow-up (this Finnish cohort contributed to PHASES derivation, so not fully independent)",
+        "outcome": "long-term aneurysm rupture",
+        "performance": "AUC 0.674 (95% CI 0.558-0.790)",
+        "design": "prospective"
+      },
+      {
+        "citation": "Feng X, et al. External Validation of the PHASES Score in Patients with Multiple Intracranial Aneurysms. J Stroke Cerebrovasc Dis. 2021;30(5):105643.",
+        "pmid": "33631473",
+        "n": 701,
+        "setting": "multicentre, Beijing, China, 2016-2019, retrospective cross-sectional (ruptured vs unruptured)",
+        "outcome": "rupture status in patients with multiple aneurysms",
+        "performance": "patient-level AUC 0.572-0.619 depending on aggregation",
+        "design": "external"
+      }
+    ],
+    "summary": "Derived from a large individual-patient pooled analysis (c-statistic not stated in the abstract), but true external validation against future rupture is scarce: available studies are small, long-term or cross-sectional (comparing ruptured with unruptured aneurysms) and show only fair to weak discrimination (AUC 0.57-0.67). Smoking, family history and aneurysm morphology are not included, and populations outside North America, Europe and Japan are under-represented.",
+    "level": "limited"
+  },
+  "elapss": {
+    "derivation": {
+      "citation": "Backes D, et al. ELAPSS score for prediction of risk of growth of unruptured intracranial aneurysms. Neurology. 2017;88(17):1600-1606.",
+      "pmid": "28363976",
+      "n": 1507,
+      "setting": "individual-patient pooled data from 10 cohorts (1,909 aneurysms), international",
+      "outcome": "aneurysm growth at 3 and 5 years",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Sánchez van Kammen M, et al. External Validation of the ELAPSS Score for Prediction of Unruptured Intracranial Aneurysm Growth Risk. J Stroke. 2019;21(3):340-346.",
+        "pmid": "31590478",
+        "n": 1072,
+        "setting": "11 international cohorts (1,452 aneurysms)",
+        "outcome": "aneurysm growth at 3 and 5 years",
+        "performance": "c-statistic 0.69 (95% CI 0.64-0.73) at 3 years and 0.68 (0.64-0.72) at 5 years vs 0.72 in development; good calibration",
+        "design": "external"
+      }
+    ],
+    "summary": "One large multinational external validation showed good calibration and modest discrimination (c-statistic about 0.68-0.69). It predicts growth, a surrogate for rupture, and excludes smoking and family history; validation in Asian and other under-represented populations is limited.",
+    "level": "moderate"
+  },
+  "spetzler-martin": {
+    "derivation": {
+      "citation": "Spetzler RF, Martin NA. A proposed grading system for arteriovenous malformations. J Neurosurg. 1986;65(4):476-483.",
+      "pmid": "3760956",
+      "n": null,
+      "setting": "single surgical series, USA, retrospective",
+      "outcome": "postoperative neurological complications",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Hamilton MG, Spetzler RF. The prospective application of a grading system for arteriovenous malformations. Neurosurgery. 1994;34(1):2-6.",
+        "pmid": "8121564",
+        "n": 120,
+        "setting": "single centre (Barrow), USA, prospective consecutive surgical series",
+        "outcome": "new temporary and permanent neurological deficit after resection",
+        "performance": "permanent major morbidity 0% grades I-III, 21.9% grade IV, 16.7% grade V; AUC not reported",
+        "design": "prospective"
+      },
+      {
+        "citation": "Kim H, et al. Validation of the supplemented Spetzler-Martin grading system for brain arteriovenous malformations in a multicenter cohort of 1009 surgical patients. Neurosurgery. 2015;76(1):25-31.",
+        "pmid": "25251197",
+        "n": 1009,
+        "setting": "four centres (USA, Australia), surgical patients",
+        "outcome": "worsening modified Rankin Scale after surgery",
+        "performance": "AUC 0.69 (95% CI 0.65-0.73) for Spetzler-Martin alone",
+        "design": "external"
+      }
+    ],
+    "summary": "The standard surgical-risk grading for brain AVMs, confirmed prospectively by the originating centre and in a 1,009-patient multicentre cohort, but with only moderate discrimination (AUC 0.69) and weaker performance at longer follow-up. Validation is in surgical series from high-volume centres; it does not predict rupture risk or radiosurgery/embolisation outcomes, and the derivation abstract gives no cohort size.",
+    "level": "extensive"
+  },
+  "supplemented-spetzler-martin": {
+    "derivation": {
+      "citation": "Lawton MT, et al. A supplementary grading scale for selecting patients with brain arteriovenous malformations for surgery. Neurosurgery. 2010;66(4):702-713.",
+      "pmid": "20190666",
+      "n": 300,
+      "setting": "single-surgeon consecutive series, UCSF, USA, retrospective",
+      "outcome": "change in modified Rankin Scale after microsurgery",
+      "performance": "AUC 0.73 (supplementary grade) vs 0.65 for Spetzler-Martin"
+    },
+    "validations": [
+      {
+        "citation": "Kim H, et al. Validation of the supplemented Spetzler-Martin grading system for brain arteriovenous malformations in a multicenter cohort of 1009 surgical patients. Neurosurgery. 2015;76(1):25-31.",
+        "pmid": "25251197",
+        "n": 1009,
+        "setting": "four centres (UCSF, plus 592 patients from 3 other centres in USA and Australia)",
+        "outcome": "worsening modified Rankin Scale after surgery",
+        "performance": "AUC 0.75 (95% CI 0.71-0.78) vs 0.69 for Spetzler-Martin alone",
+        "design": "external"
+      }
+    ],
+    "summary": "Validated in a 1,009-patient multicentre surgical cohort with better discrimination than Spetzler-Martin alone (AUC 0.75 vs 0.69); a combined grade of 6 or less marked acceptable surgical risk. The validation cohort included the original 300 derivation patients and was authored by the developers, and evidence is limited to high-volume microsurgical centres.",
+    "level": "moderate"
+  },
+  "gcs": {
+    "derivation": {
+      "citation": "Teasdale G, Jennett B. Assessment of coma and impaired consciousness. A practical scale. Lancet. 1974;2(7872):81-84.",
+      "pmid": "4136544",
+      "n": null,
+      "setting": "Glasgow, UK; descriptive clinical assessment scale, not derived as a statistical prediction model",
+      "outcome": "level of consciousness (later used for prognosis)",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Marmarou A, et al. Prognostic value of the Glasgow Coma Scale and pupil reactivity in traumatic brain injury assessed pre-hospital and on enrollment: an IMPACT analysis. J Neurotrauma. 2007;24(2):270-280.",
+        "pmid": "17375991",
+        "n": 8721,
+        "setting": "IMPACT database: moderate/severe TBI trials and observational series, international",
+        "outcome": "6-month Glasgow Outcome Scale",
+        "performance": "motor score OR 1.74-7.48 across studies; AUC not reported",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Ahmadi S, et al. Comparison of Glasgow Coma Scale and Full Outline of UnResponsiveness score for prediction of in-hospital mortality in traumatic brain injury patients: a systematic review and meta-analysis. Eur J Trauma Emerg Surg. 2023;49(4):1693-1706.",
+        "pmid": "36152069",
+        "n": 2083,
+        "setting": "20 studies, international, TBI",
+        "outcome": "in-hospital mortality; unfavourable outcome",
+        "performance": "pooled AUC 0.92 for in-hospital mortality (CI printed as 0.80-0.91 in the abstract) and 0.95 (0.93-0.97) for unfavourable outcome",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "The most extensively studied neurological severity measure: the motor component is a strong, consistent predictor of TBI outcome across international IMPACT data, and meta-analyses show high pooled discrimination for TBI mortality. Limitations: scoring is confounded by sedation, intubation (verbal) and intoxication, pre-hospital scores drift, and it was designed as an assessment scale rather than a calibrated risk model.",
+    "level": "extensive"
+  },
+  "four-score": {
+    "derivation": {
+      "citation": "Wijdicks EF, et al. Validation of a new coma scale: The FOUR score. Ann Neurol. 2005;58(4):585-593.",
+      "pmid": "16178024",
+      "n": 120,
+      "setting": "single centre ICU (Mayo Clinic), USA, prospective",
+      "outcome": "interrater reliability; in-hospital mortality",
+      "performance": "weighted kappa 0.82 (reliability); mortality discrimination not quantified in abstract"
+    },
+    "validations": [
+      {
+        "citation": "Almojuela A, et al. The Full Outline of UnResponsiveness (FOUR) Score and Its Use in Outcome Prediction: A Scoping Systematic Review of the Adult Literature. Neurocrit Care. 2019;31(1):162-175.",
+        "pmid": "30411302",
+        "n": 9092,
+        "setting": "49 adult studies across TBI, ICH, SAH, stroke, cardiac arrest, general ICU and ED",
+        "outcome": "mortality and functional outcome",
+        "performance": "32 studies found FOUR equivalent or superior to GCS; not pooled",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Ahmadi S, et al. Comparison of Glasgow Coma Scale and Full Outline of UnResponsiveness score for prediction of in-hospital mortality in traumatic brain injury patients: a systematic review and meta-analysis. Eur J Trauma Emerg Surg. 2023;49(4):1693-1706.",
+        "pmid": "36152069",
+        "n": 2083,
+        "setting": "20 studies, international, TBI",
+        "outcome": "in-hospital mortality; unfavourable outcome",
+        "performance": "pooled AUC 0.91 (95% CI 0.88-0.93) for mortality; 0.93 (0.91-0.95) for unfavourable outcome",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Schey JE, et al. The Predictive Validity of the Full Outline of UnResponsiveness Score Compared to the Glasgow Coma Scale in the Intensive Care Unit: A Systematic Review. Neurocrit Care. 2025;43(2):645-658.",
+        "pmid": "39496882",
+        "n": null,
+        "setting": "20 prospective ICU studies (non-TBI), poor to moderate quality",
+        "outcome": "mortality and functional outcome",
+        "performance": "higher AUC than GCS for ICU mortality; similar for functional outcome (values not in abstract)",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Widely studied across neurocritical care populations, with meta-analytic evidence that its prognostic accuracy for TBI mortality is comparable to GCS (pooled AUC 0.91) and possibly better for ICU mortality. Most included studies are small and of poor to moderate quality, and sedated patients are often excluded.",
+    "level": "extensive"
+  },
+  "rotterdam-ct": {
+    "derivation": {
+      "citation": "Maas AI, et al. Prediction of outcome in traumatic brain injury with computed tomographic characteristics: a comparison between the computed tomographic classification and combinations of computed tomographic predictors. Neurosurgery. 2005;57(6):1173-1182.",
+      "pmid": "16331165",
+      "n": 2269,
+      "setting": "Tirilazad TBI trials (moderate/severe TBI), multinational",
+      "outcome": "6-month mortality",
+      "performance": "AUC 0.77 for the detailed CT model from which the simplified Rotterdam score was proposed (bootstrap internal validation)"
+    },
+    "validations": [
+      {
+        "citation": "Thelin EP, et al. Evaluation of novel computerized tomography scoring systems in human traumatic brain injury: An observational, multicenter study. PLoS Med. 2017;14(8):e1002368.",
+        "pmid": "28771476",
+        "n": 1115,
+        "setting": "two neuro-ICUs (Stockholm, Sweden; Helsinki, Finland), 2005-2014, retrospective from prospective data",
+        "outcome": "long-term Glasgow Outcome Scale",
+        "performance": "Nagelkerke pseudo-R2 0.13-0.15 (lower than Stockholm 0.24-0.28 and Helsinki 0.18-0.22 scores, higher than Marshall)",
+        "design": "external"
+      }
+    ],
+    "summary": "Derived in a large trial dataset and widely used (it is the CT component recommended in many TBI studies), outperforming the Marshall classification. In an independent two-centre Nordic cohort it explained less outcome variance than the newer Helsinki and Stockholm scores. Trial-derived populations and pre-2000s care may limit generalisability, and it adds little beyond a clinical model of age, motor score and pupils.",
+    "level": "moderate"
+  },
+  "marshall-ct": {
+    "derivation": {
+      "citation": "Marshall LF, et al. The diagnosis of head injury requires a classification based on computed axial tomography. J Neurotrauma. 1992;9(Suppl 1):S287-S292. (Primary 1991 J Neurosurg supplement report not verified in PubMed.)",
+      "pmid": "1588618",
+      "n": null,
+      "setting": "US Traumatic Coma Data Bank (multicentre), severe TBI",
+      "outcome": "mortality / outcome by CT category",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Maas AI, et al. Prediction of outcome in traumatic brain injury with computed tomographic characteristics: a comparison between the computed tomographic classification and combinations of computed tomographic predictors. Neurosurgery. 2005;57(6):1173-1182.",
+        "pmid": "16331165",
+        "n": 2269,
+        "setting": "Tirilazad TBI trials, multinational",
+        "outcome": "6-month mortality",
+        "performance": "AUC 0.67",
+        "design": "external"
+      },
+      {
+        "citation": "Thelin EP, et al. Evaluation of novel computerized tomography scoring systems in human traumatic brain injury: An observational, multicenter study. PLoS Med. 2017;14(8):e1002368.",
+        "pmid": "28771476",
+        "n": 1115,
+        "setting": "two neuro-ICUs (Stockholm, Sweden; Helsinki, Finland), retrospective",
+        "outcome": "long-term Glasgow Outcome Scale",
+        "performance": "Nagelkerke pseudo-R2 0.03-0.05 (lowest of the four CT systems compared)",
+        "design": "external"
+      }
+    ],
+    "summary": "The classic descriptive CT classification, externally evaluated in large trial and registry cohorts, but with only reasonable discrimination for mortality (AUC 0.67) and the weakest performance of the CT systems compared in a Nordic cohort; it was designed as a descriptive category system rather than an ordinal prognostic score. The derivation abstract gives no cohort size, and the original 1991 J Neurosurg report has no PMID recorded here.",
+    "level": "extensive"
+  },
+  "helsinki-ct": {
+    "derivation": {
+      "citation": "Raj R, et al. Predicting outcome in traumatic brain injury: development of a novel computerized tomography classification system (Helsinki computerized tomography score). Neurosurgery. 2014;75(6):632-646.",
+      "pmid": "25181434",
+      "n": 869,
+      "setting": "single centre (Helsinki University Hospital), Finland, retrospective",
+      "outcome": "6-month unfavourable neurological outcome and mortality",
+      "performance": "AUC 0.74-0.75 (vs 0.63-0.70 for Marshall and Rotterdam); bootstrap internal validation"
+    },
+    "validations": [
+      {
+        "citation": "Thelin EP, et al. Evaluation of novel computerized tomography scoring systems in human traumatic brain injury: An observational, multicenter study. PLoS Med. 2017;14(8):e1002368.",
+        "pmid": "28771476",
+        "n": 1115,
+        "setting": "two neuro-ICUs (Stockholm, Sweden; Helsinki, Finland), patients not used in score development, retrospective",
+        "outcome": "long-term Glasgow Outcome Scale",
+        "performance": "Nagelkerke pseudo-R2 0.18-0.22; added 4% independent prognostic value to clinical predictors",
+        "design": "external"
+      }
+    ],
+    "summary": "Outperformed Marshall and Rotterdam in its development cohort and in a two-centre Nordic validation that included patients from the developing centre (but not those used for derivation). Evidence comes largely from the developers' institutions in neuro-ICU populations; broader international validation is limited.",
+    "level": "moderate"
+  },
+  "crash-model": {
+    "derivation": {
+      "citation": "MRC CRASH Trial Collaborators; Perel P, et al. Predicting outcome after traumatic brain injury: practical prognostic models based on large cohort of international patients. BMJ. 2008;336(7641):425-429.",
+      "pmid": "18270239",
+      "n": 10008,
+      "setting": "MRC CRASH trial, multinational including low/middle-income countries; GCS <=14",
+      "outcome": "14-day mortality; 6-month death or severe disability",
+      "performance": "C statistic >0.80 in derivation; external validation (IMPACT, n=8,509) C statistic 0.77 for 6-month unfavourable outcome in high-income countries, poorer calibration"
+    },
+    "validations": [
+      {
+        "citation": "Dijkland SA, et al. Prognosis in Moderate and Severe Traumatic Brain Injury: A Systematic Review of Contemporary Models and Validation Studies. J Neurotrauma. 2020;37(1):1-13.",
+        "pmid": "31099301",
+        "n": null,
+        "setting": "58 studies 2006-2018; IMPACT and CRASH together externally validated 91 times, international",
+        "outcome": "6-month functional outcome / mortality",
+        "performance": "CRASH AUC range 0.66-1.00 across external validations; calibration highly variable",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Dijkland SA, et al. Outcome Prediction after Moderate and Severe Traumatic Brain Injury: External Validation of Two Established Prognostic Models in 1742 European Patients. J Neurotrauma. 2021;38(10):1377-1388.",
+        "pmid": "33161840",
+        "n": 1742,
+        "setting": "CENTER-TBI, 59 centres in 18 countries (Europe and Israel), prospective, 2014-2017",
+        "outcome": "14-day mortality; 6-month GOSE",
+        "performance": "AUC 0.82-0.88; calibration moderate",
+        "design": "prospective"
+      }
+    ],
+    "summary": "One of the best-validated TBI models: externally validated in the IMPACT database, dozens of further cohorts and the contemporary European CENTER-TBI study, with good discrimination (AUC about 0.8). Calibration is inconsistent across settings and eras, so absolute risks need local checking; it is intended for groups and benchmarking more than individual withdrawal-of-care decisions.",
+    "level": "extensive"
+  },
+  "impact-model": {
+    "derivation": {
+      "citation": "Steyerberg EW, et al. Predicting outcome after traumatic brain injury: development and international validation of prognostic scores based on admission characteristics. PLoS Med. 2008;5(8):e165.",
+      "pmid": "18684008",
+      "n": 8509,
+      "setting": "individual patient data from 11 trials and observational studies (IMPACT), moderate/severe TBI (GCS <=12); external validation in MRC CRASH (n=6,681)",
+      "outcome": "6-month mortality and unfavourable Glasgow Outcome Scale",
+      "performance": "core model AUC 0.66-0.84 at cross-validation; external validation AUC 0.80"
+    },
+    "validations": [
+      {
+        "citation": "Dijkland SA, et al. Prognosis in Moderate and Severe Traumatic Brain Injury: A Systematic Review of Contemporary Models and Validation Studies. J Neurotrauma. 2020;37(1):1-13.",
+        "pmid": "31099301",
+        "n": null,
+        "setting": "58 studies 2006-2018; IMPACT and CRASH together externally validated 91 times, international",
+        "outcome": "6-month functional outcome / mortality",
+        "performance": "IMPACT AUC range 0.65-0.90 across external validations; calibration highly variable",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Dijkland SA, et al. Outcome Prediction after Moderate and Severe Traumatic Brain Injury: External Validation of Two Established Prognostic Models in 1742 European Patients. J Neurotrauma. 2021;38(10):1377-1388.",
+        "pmid": "33161840",
+        "n": 1173,
+        "setting": "CENTER-TBI, 59 centres in 18 countries (Europe and Israel), prospective",
+        "outcome": "6-month GOSE (mortality and unfavourable outcome)",
+        "performance": "AUC 0.77-0.85; calibration moderate",
+        "design": "prospective"
+      }
+    ],
+    "summary": "Developed on 8,509 patients and among the most externally validated prognostic models in neurosurgery, including a contemporary prospective European cohort (AUC 0.77-0.85). Calibration varies by era and setting (outcomes were worse than predicted in lower-income settings), and it predicts group-level risk rather than justifying individual withdrawal-of-care decisions.",
+    "level": "extensive"
+  },
+  "canadian-ct-head": {
+    "derivation": {
+      "citation": "Stiell IG, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396.",
+      "pmid": "11356436",
+      "n": 3121,
+      "setting": "10 Canadian emergency departments, prospective; adults with GCS 13-15",
+      "outcome": "need for neurosurgical intervention; clinically important brain injury on CT",
+      "performance": "high-risk factors sensitivity 100% (95% CI 92-100%) for neurosurgical intervention; medium-risk factors sensitivity 98.4% (96-99%), specificity 49.6% for clinically important brain injury"
+    },
+    "validations": [
+      {
+        "citation": "Stiell IG, et al. Comparison of the Canadian CT Head Rule and the New Orleans Criteria in patients with minor head injury. JAMA. 2005;294(12):1511-1518.",
+        "pmid": "16189364",
+        "n": 2707,
+        "setting": "9 Canadian emergency departments, 2000-2002, prospective (validation by the derivation group)",
+        "outcome": "neurosurgical intervention; clinically important brain injury",
+        "performance": "sensitivity 100% (95% CI 91-100%) for neurosurgical intervention and 100% (98-100%) for clinically important brain injury; specificity 76.3% and 50.6% in GCS 15 subgroup (n=1,822)",
+        "design": "prospective"
+      },
+      {
+        "citation": "Pandor A, et al. Diagnostic management strategies for adults and children with minor head injury: a systematic review and an economic evaluation. Health Technol Assess. 2011;15(27):1-202.",
+        "pmid": "21806873",
+        "n": null,
+        "setting": "93 diagnostic accuracy studies, international",
+        "outcome": "neurosurgical injury and any intracranial injury",
+        "performance": "sensitivity 99-100% (neurosurgical) and 80-100% (any ICI), specificity 39-51%; most widely validated adult rule",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "The most widely validated adult minor head injury rule, with near-100% sensitivity for injuries needing neurosurgery across prospective and systematic-review evidence. Study quality in the wider literature is often poor, and the rule excludes patients on anticoagulants, children, those without loss of consciousness/amnesia/disorientation, and those with seizures, so it should not be applied to those groups.",
+    "level": "extensive"
+  },
+  "pecarn-head-under-2": {
+    "derivation": {
+      "citation": "Kuppermann N, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. Lancet. 2009;374(9696):1160-1170.",
+      "pmid": "19758692",
+      "n": 8502,
+      "setting": "25 North American emergency departments, prospective; children <2 years with GCS 14-15 (internal validation n=2,216; whole study n=42,412)",
+      "outcome": "clinically important TBI (death, neurosurgery, intubation >24 h, admission >=2 nights)",
+      "performance": "validation-set sensitivity 25/25 (100%, 95% CI 86.3-100); NPV 100% (99.7-100)"
+    },
+    "validations": [
+      {
+        "citation": "Babl FE, et al. Accuracy of PECARN, CATCH, and CHALICE head injury decision rules in children: a prospective cohort study. Lancet. 2017;389(10087):2393-2402.",
+        "pmid": "28410792",
+        "n": 4011,
+        "setting": "10 emergency departments, Australia and New Zealand (PREDICT), 2011-2014, prospective",
+        "outcome": "clinically important TBI",
+        "performance": "sensitivity 100.0% (95% CI 90.7-100.0), 38/38; NPV >99%",
+        "design": "prospective"
+      },
+      {
+        "citation": "Ide K, et al. External Validation of the PECARN Head Trauma Prediction Rules in Japan. Acad Emerg Med. 2017;24(3):308-314.",
+        "pmid": "27862642",
+        "n": 792,
+        "setting": "single tertiary paediatric hospital, Tokyo, Japan, 2013, retrospective",
+        "outcome": "clinically important TBI",
+        "performance": "sensitivity 85.7% (12/14; 95% CI 57.2-98.2), specificity 73.5%; misses were physically abused infants (100% sensitivity excluding abuse)",
+        "design": "external"
+      },
+      {
+        "citation": "Lorton F, et al. Validation of the PECARN clinical decision rule for children with minor head trauma: a French multicenter prospective study. Scand J Trauma Resusc Emerg Med. 2016;24:98.",
+        "pmid": "27488722",
+        "n": 1499,
+        "setting": "three emergency departments, France, prospective (both age groups combined; 421 aged <2 years)",
+        "outcome": "clinically important TBI (9 events)",
+        "performance": "sensitivity 100% (95% CI 66.4-100), specificity 69.9%, NPV 100% (both rules combined)",
+        "design": "prospective"
+      }
+    ],
+    "summary": "Derived and internally validated in a very large North American cohort and externally validated prospectively in Australia/New Zealand (4,011 infants, sensitivity 100%) and France, plus a retrospective Japanese cohort. Events are few in infants so confidence intervals are wide; the Japanese study found misses in physically abused infants, so the rule should not be relied on when abuse is suspected. It applies only to GCS 14-15 within 24 h of injury.",
+    "level": "extensive"
+  },
+  "pecarn-head-2-and-over": {
+    "derivation": {
+      "citation": "Kuppermann N, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. Lancet. 2009;374(9696):1160-1170.",
+      "pmid": "19758692",
+      "n": 25283,
+      "setting": "25 North American emergency departments, prospective; children aged 2-17 years with GCS 14-15 (internal validation n=6,411; whole study n=42,412)",
+      "outcome": "clinically important TBI (death, neurosurgery, intubation >24 h, admission >=2 nights)",
+      "performance": "validation-set sensitivity 61/63 (96.8%, 95% CI 89.0-99.6); NPV 99.95% (99.81-99.99)"
+    },
+    "validations": [
+      {
+        "citation": "Babl FE, et al. Accuracy of PECARN, CATCH, and CHALICE head injury decision rules in children: a prospective cohort study. Lancet. 2017;389(10087):2393-2402.",
+        "pmid": "28410792",
+        "n": 11152,
+        "setting": "10 emergency departments, Australia and New Zealand (PREDICT), 2011-2014, prospective",
+        "outcome": "clinically important TBI",
+        "performance": "sensitivity 99.0% (95% CI 94.4-100.0), 97/98; NPV >99%",
+        "design": "prospective"
+      },
+      {
+        "citation": "Ide K, et al. External Validation of the PECARN Head Trauma Prediction Rules in Japan. Acad Emerg Med. 2017;24(3):308-314.",
+        "pmid": "27862642",
+        "n": 1416,
+        "setting": "single tertiary paediatric hospital, Tokyo, Japan, 2013, retrospective",
+        "outcome": "clinically important TBI",
+        "performance": "sensitivity 100% (10/10; 95% CI 58.7-100), specificity 73.5%",
+        "design": "external"
+      },
+      {
+        "citation": "Lorton F, et al. Validation of the PECARN clinical decision rule for children with minor head trauma: a French multicenter prospective study. Scand J Trauma Resusc Emerg Med. 2016;24:98.",
+        "pmid": "27488722",
+        "n": 1499,
+        "setting": "three emergency departments, France, prospective (both age groups combined; 421 aged <2 years)",
+        "outcome": "clinically important TBI (9 events)",
+        "performance": "sensitivity 100% (95% CI 66.4-100), specificity 69.9%, NPV 100% (both rules combined)",
+        "design": "prospective"
+      }
+    ],
+    "summary": "Derived in a very large North American cohort and externally validated in prospective cohorts from Australia/New Zealand (over 11,000 children, sensitivity 99%) and France, plus a retrospective Japanese cohort. It is a rule-out tool for GCS 14-15 within 24 h; it does not apply to children with bleeding disorders, shunts or penetrating injury, and specificity is modest (about 70%).",
+    "level": "extensive"
+  },
+  "nexus-cspine": {
+    "derivation": {
+      "citation": "Hoffman JR, et al. Validity of a set of clinical criteria to rule out injury to the cervical spine in patients with blunt trauma. N Engl J Med. 2000;343(2):94-99.",
+      "pmid": "10891516",
+      "n": 34069,
+      "setting": "21 US centres, prospective (validation of previously proposed criteria)",
+      "outcome": "cervical spine injury on imaging",
+      "performance": "sensitivity 99.0% (95% CI 98.0-99.6), NPV 99.8%, specificity 12.9%"
+    },
+    "validations": [
+      {
+        "citation": "Stiell IG, et al. The Canadian C-spine rule versus the NEXUS low-risk criteria in patients with trauma. N Engl J Med. 2003;349(26):2510-2518.",
+        "pmid": "14695411",
+        "n": 8283,
+        "setting": "9 Canadian emergency departments, prospective; alert, stable trauma patients",
+        "outcome": "clinically important cervical spine injury",
+        "performance": "sensitivity 90.7%, specificity 36.8% (16 important injuries missed)",
+        "design": "prospective"
+      },
+      {
+        "citation": "Michaleff ZA, et al. Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review. CMAJ. 2012;184(16):E867-E876.",
+        "pmid": "23048086",
+        "n": null,
+        "setting": "15 studies of modest methodological quality, international",
+        "outcome": "clinically important cervical spine injury",
+        "performance": "sensitivity 0.83-1.00, specificity 0.02-0.46",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Tavender E, et al. Triage tools for detecting cervical spine injury in paediatric trauma patients. Cochrane Database Syst Rev. 2024;3(3):CD011686.",
+        "pmid": "38517085",
+        "n": 21379,
+        "setting": "5 paediatric studies 2001-2021",
+        "outcome": "paediatric cervical spine injury",
+        "performance": "NEXUS sensitivity 1.00 (95% CI 0.88-1.00), specificity 0.20 in one study (n=3,065); 1.00 (0.48-1.00), specificity 0.56 in another (n=973); CCR sensitivity 1.00 (0.48-1.00), specificity 0.52 (n=973); evidence insufficient overall",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Validated prospectively in over 34,000 US patients and in many later cohorts, but sensitivity has varied (as low as 83-91% in some studies, including a large Canadian head-to-head comparison where it missed 16 injuries) and specificity is low. Paediatric evidence, especially under 8 years, is insufficient, and performance in older adults is a recognised concern.",
+    "level": "extensive"
+  },
+  "canadian-cspine": {
+    "derivation": {
+      "citation": "Stiell IG, et al. The Canadian C-spine rule for radiography in alert and stable trauma patients. JAMA. 2001;286(15):1841-1848.",
+      "pmid": "11597285",
+      "n": 8924,
+      "setting": "10 Canadian emergency departments, 1996-1999, prospective; alert (GCS 15), stable adults",
+      "outcome": "clinically important cervical spine injury",
+      "performance": "sensitivity 100% (95% CI 98-100), specificity 42.5% (40-44) by cross-validation"
+    },
+    "validations": [
+      {
+        "citation": "Stiell IG, et al. The Canadian C-spine rule versus the NEXUS low-risk criteria in patients with trauma. N Engl J Med. 2003;349(26):2510-2518.",
+        "pmid": "14695411",
+        "n": 8283,
+        "setting": "9 Canadian emergency departments, prospective; alert, stable trauma patients",
+        "outcome": "clinically important cervical spine injury",
+        "performance": "sensitivity 99.4%, specificity 45.1% (excluding 10.2% indeterminate cases)",
+        "design": "prospective"
+      },
+      {
+        "citation": "Michaleff ZA, et al. Accuracy of the Canadian C-spine rule and NEXUS to screen for clinically important cervical spine injury in patients following blunt trauma: a systematic review. CMAJ. 2012;184(16):E867-E876.",
+        "pmid": "23048086",
+        "n": null,
+        "setting": "15 studies of modest methodological quality, international",
+        "outcome": "clinically important cervical spine injury",
+        "performance": "sensitivity 0.90-1.00, specificity 0.01-0.77",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Tavender E, et al. Triage tools for detecting cervical spine injury in paediatric trauma patients. Cochrane Database Syst Rev. 2024;3(3):CD011686.",
+        "pmid": "38517085",
+        "n": 21379,
+        "setting": "5 paediatric studies 2001-2021",
+        "outcome": "paediatric cervical spine injury",
+        "performance": "NEXUS sensitivity 1.00 (95% CI 0.88-1.00), specificity 0.20 in one study (n=3,065); 1.00 (0.48-1.00), specificity 0.56 in another (n=973); CCR sensitivity 1.00 (0.48-1.00), specificity 0.52 (n=973); evidence insufficient overall",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Prospectively validated in a large Canadian multicentre cohort (sensitivity 99.4%), where it outperformed NEXUS, and supported by a systematic review, though the head-to-head trial was run by the derivation group and the wider literature is of modest quality. It applies only to alert, stable adults; range-of-motion assessment is often skipped in practice, and paediatric evidence is insufficient.",
+    "level": "extensive"
+  },
+  "sins": {
+    "derivation": {
+      "citation": "Fisher CG, et al. A novel classification system for spinal instability in neoplastic disease: an evidence-based approach and expert consensus from the Spine Oncology Study Group. Spine (Phila Pa 1976). 2010;35(22):E1221-E1229.",
+      "pmid": "20562730",
+      "n": null,
+      "setting": "systematic review plus expert consensus (Spine Oncology Study Group); no derivation cohort",
+      "outcome": "tumour-related spinal instability (consensus construct)",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Fourney DR, et al. Spinal instability neoplastic score: an analysis of reliability and validity from the spine oncology study group. J Clin Oncol. 2011;29(22):3072-3077.",
+        "pmid": "21709187",
+        "n": 30,
+        "setting": "30 case vignettes rated by Spine Oncology Study Group surgeons (developer group)",
+        "outcome": "agreement with expert consensus stability category; inter/intraobserver reliability",
+        "performance": "ICC 0.846 (inter) and 0.886 (intra); sensitivity 95.7%, specificity 79.5% for potentially unstable/unstable vs expert consensus",
+        "design": "external"
+      },
+      {
+        "citation": "Pennington Z, et al. Intra- and interobserver reliability of the Spinal Instability Neoplastic Score system for instability in spine metastases: a systematic review and meta-analysis. Ann Transl Med. 2019;7(10):218.",
+        "pmid": "31297383",
+        "n": null,
+        "setting": "7 reliability studies",
+        "outcome": "intra- and interobserver reliability",
+        "performance": "pooled intraobserver 0.815 (90% CI 0.661-0.969), interobserver 0.673 (0.227-1.12)",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Versteeg AL, et al. The Spinal Instability Neoplastic Score: Impact on Oncologic Decision-Making. Spine (Phila Pa 1976). 2016;41(Suppl 20):S231-S237.",
+        "pmid": "27488297",
+        "n": null,
+        "setting": "51 studies; 12 assessed prognostic value after radiotherapy or surgery",
+        "outcome": "definition of instability; prognostic value",
+        "performance": "prognostic value judged controversial",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Reliability is well supported by many studies and a meta-analysis, but validity has been tested mainly against expert opinion (no gold standard for instability exists), and its ability to predict clinical outcomes such as fracture after radiotherapy or benefit from stabilisation remains controversial. It is a consensus classification rather than a statistically derived prediction model.",
+    "level": "moderate"
+  },
+  "tokuhashi-revised": {
+    "derivation": {
+      "citation": "Tokuhashi Y, et al. A revised scoring system for preoperative evaluation of metastatic spine tumor prognosis. Spine (Phila Pa 1976). 2005;30(19):2186-2191.",
+      "pmid": "16205345",
+      "n": 246,
+      "setting": "single centre (Nihon University), Japan; 118 prospectively after 1998, 246 retrospectively",
+      "outcome": "survival period (<6 months, >=6 months, >=1 year)",
+      "performance": "consistency between predicted and actual survival 86.4% (prospective) and 82.5% (retrospective)"
+    },
+    "validations": [
+      {
+        "citation": "Smeijers S, Depreitere B. Prognostic scores for survival as decisional support for surgery in spinal metastases: a performance assessment systematic review. Eur Spine J. 2021;30(10):2800-2824.",
+        "pmid": "34398337",
+        "n": 5130,
+        "setting": "12 comparative external validation studies, 17 scores, international",
+        "outcome": "3-month, 1-year and overall survival",
+        "performance": "Tokuhashi, Tomita and other traditional scores showed suboptimal performance; SORG nomogram superior",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Ahmed AK, et al. Predicting survival for metastatic spine disease: a comparison of nine scoring systems. Spine J. 2018;18(10):1804-1814.",
+        "pmid": "29567516",
+        "n": 176,
+        "setting": "single institution (Johns Hopkins), USA, surgical patients, retrospective",
+        "outcome": "30-, 90- and 365-day survival",
+        "performance": "original Tokuhashi most accurate for 365-day survival (AUC 0.78); revised Tokuhashi AUC not given in abstract",
+        "design": "external"
+      },
+      {
+        "citation": "Leithner A, et al. Predictive value of seven preoperative prognostic scoring systems for spinal metastases. Eur Spine J. 2008;17(11):1488-1495.",
+        "pmid": "18787846",
+        "n": 69,
+        "setting": "single centre, Graz, Austria, surgical patients",
+        "outcome": "overall survival",
+        "performance": "original Bauer and modified Bauer had the best association with survival; Tokuhashi and Tomita weaker (AUC not reported)",
+        "design": "external"
+      }
+    ],
+    "summary": "Widely used and frequently validated, but a systematic review of 12 comparative external validations (5,130 patients) found suboptimal performance compared with newer models such as the SORG nomogram. It was derived in one Japanese centre before modern targeted and immunotherapies, so survival by primary tumour type is now often underestimated.",
+    "level": "extensive"
+  },
+  "tomita": {
+    "derivation": {
+      "citation": "Tomita K, et al. Surgical strategy for spinal metastases. Spine (Phila Pa 1976). 2001;26(3):298-306.",
+      "pmid": "11224867",
+      "n": 67,
+      "setting": "single centre (Kanazawa University), Japan; derivation 1987-1991 (n=67), applied prospectively 1993-1996 (n=61)",
+      "outcome": "survival and surgical strategy",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Smeijers S, Depreitere B. Prognostic scores for survival as decisional support for surgery in spinal metastases: a performance assessment systematic review. Eur Spine J. 2021;30(10):2800-2824.",
+        "pmid": "34398337",
+        "n": 5130,
+        "setting": "12 comparative external validation studies, 17 scores, international",
+        "outcome": "3-month, 1-year and overall survival",
+        "performance": "Tokuhashi, Tomita and other traditional scores showed suboptimal performance; SORG nomogram superior",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Ahmed AK, et al. Predicting survival for metastatic spine disease: a comparison of nine scoring systems. Spine J. 2018;18(10):1804-1814.",
+        "pmid": "29567516",
+        "n": 176,
+        "setting": "single institution (Johns Hopkins), USA, surgical patients, retrospective",
+        "outcome": "30-, 90- and 365-day survival",
+        "performance": "Tomita AUC not given in abstract; SORG nomogram and original Tokuhashi performed best",
+        "design": "external"
+      },
+      {
+        "citation": "Leithner A, et al. Predictive value of seven preoperative prognostic scoring systems for spinal metastases. Eur Spine J. 2008;17(11):1488-1495.",
+        "pmid": "18787846",
+        "n": 69,
+        "setting": "single centre, Graz, Austria, surgical patients",
+        "outcome": "overall survival",
+        "performance": "original Bauer and modified Bauer had the best association with survival; Tokuhashi and Tomita weaker (AUC not reported)",
+        "design": "external"
+      }
+    ],
+    "summary": "Derived in a small single-centre Japanese series; comparative external validations, summarised in a systematic review of 5,130 patients, show suboptimal survival prediction relative to newer models. Its tumour growth-rate categories predate targeted and immunotherapies, which limits current accuracy.",
+    "level": "extensive"
+  },
+  "rtog-rpa-brain-mets": {
+    "derivation": {
+      "citation": "Gaspar L, et al. Recursive partitioning analysis (RPA) of prognostic factors in three Radiation Therapy Oncology Group (RTOG) brain metastases trials. Int J Radiat Oncol Biol Phys. 1997;37(4):745-751.",
+      "pmid": "9128946",
+      "n": 1200,
+      "setting": "three RTOG whole-brain radiotherapy trials, 1979-1993",
+      "outcome": "overall survival",
+      "performance": "median survival 7.1 (class 1), 4.2 (class 2), 2.3 months (class 3); no discrimination statistic"
+    },
+    "validations": [
+      {
+        "citation": "Gaspar LE, et al. Validation of the RTOG recursive partitioning analysis (RPA) classification for brain metastases. Int J Radiat Oncol Biol Phys. 2000;47(4):1001-1006.",
+        "pmid": "10863071",
+        "n": 432,
+        "setting": "RTOG 91-04 randomised trial (classes I-II only)",
+        "outcome": "overall survival",
+        "performance": "median survival 6.2 vs 7.1 months (class I) and 3.8 vs 4.2 months (class II), trial vs database; no significant difference",
+        "design": "external"
+      },
+      {
+        "citation": "Sperduto PW, et al. A new prognostic index and comparison to three other indices for patients with brain metastases: an analysis of 1,960 patients in the RTOG database. Int J Radiat Oncol Biol Phys. 2008;70(2):510-514.",
+        "pmid": "17931798",
+        "n": 1960,
+        "setting": "five RTOG randomised trials, USA/Canada",
+        "outcome": "overall survival",
+        "performance": "significant separation between all classes (p<0.001); no discrimination statistic reported",
+        "design": "external"
+      }
+    ],
+    "summary": "Validated in later RTOG trial cohorts (n=432 and n=1,960), where class separation was confirmed, but these are trial populations from the same cooperative group treated mainly with whole-brain radiotherapy in 1979-2000s. It ignores primary tumour type, number of metastases and modern systemic therapy, so it underestimates survival in many current patients; independent non-RTOG validations were not verified for this entry.",
+    "level": "moderate"
+  },
+  "gpa-brain-mets": {
+    "derivation": {
+      "citation": "Sperduto PW, et al. A new prognostic index and comparison to three other indices for patients with brain metastases: an analysis of 1,960 patients in the RTOG database. Int J Radiat Oncol Biol Phys. 2008;70(2):510-514.",
+      "pmid": "17931798",
+      "n": 1960,
+      "setting": "five RTOG randomised trials",
+      "outcome": "overall survival",
+      "performance": "as prognostic as RPA (p<0.001 between all classes); no discrimination statistic"
+    },
+    "validations": [
+      {
+        "citation": "Sperduto PW, et al. Summary report on the graded prognostic assessment: an accurate and facile diagnosis-specific tool to estimate survival for patients with brain metastases. J Clin Oncol. 2012;30(4):419-425.",
+        "pmid": "22203767",
+        "n": 3940,
+        "setting": "multi-institutional retrospective database, USA/Canada, 1985-2007 (developer group)",
+        "outcome": "overall survival by primary diagnosis",
+        "performance": "original GPA factors confirmed for lung cancer only; other primaries required diagnosis-specific indices (no discrimination statistic in abstract)",
+        "design": "external"
+      }
+    ],
+    "summary": "Derived in a large RTOG trial database, but the main follow-up study by the same group found that prognostic factors differ by primary tumour, leading to diagnosis-specific GPAs that supersede the original index for non-lung primaries. Independent external validations were not verified for this entry, and survival estimates predate modern targeted and immunotherapies.",
+    "level": "moderate"
+  },
+  "etv-success-score": {
+    "derivation": {
+      "citation": "Kulkarni AV, et al. Endoscopic third ventriculostomy in the treatment of childhood hydrocephalus. J Pediatr. 2009;155(2):254-259.e1.",
+      "pmid": "19446842",
+      "n": 618,
+      "setting": "12 international paediatric neurosurgery institutions; 70% training, 30% validation",
+      "outcome": "ETV success at 6 months",
+      "performance": "C statistic 0.70 (training), 0.68 (validation), calibration slope 0.88"
+    },
+    "validations": [
+      {
+        "citation": "Furtado LMF, et al. External validation of the ETV success score in 313 pediatric patients: a Brazilian single-center study. Neurosurg Rev. 2021;44(5):2727-2734.",
+        "pmid": "33389340",
+        "n": 313,
+        "setting": "single centre, Brazil, >20 years, retrospective",
+        "outcome": "ETV success at 6 and 12 months",
+        "performance": "AUC 0.660 (6 months), 0.668 (12 months); underestimated actual success (73% observed vs 61% predicted)",
+        "design": "external"
+      },
+      {
+        "citation": "Kulkarni AV, Riva-Cambrin J, Browd SR. Use of the ETV Success Score to explain the variation in reported endoscopic third ventriculostomy success rates among published case series of childhood hydrocephalus. J Neurosurg Pediatr. 2011;7(2):143-146.",
+        "pmid": "21284458",
+        "n": 322,
+        "setting": "15 published case series, aggregate-level",
+        "outcome": "reported ETV success rate",
+        "performance": "ICC 0.81 between predicted and actual success; explained 62% of variation",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Derived in a 12-centre international cohort with modest discrimination (C 0.68-0.70); external validation in a Brazilian cohort showed similar modest discrimination (AUC about 0.66) and underestimation of success, and aggregate-level literature checks agree on average success rates. Good for counselling on group-level probability, less precise for individuals; developed before routine choroid plexus cauterisation and in children only.",
+    "level": "moderate"
+  },
+  "mfi-5": {
+    "derivation": {
+      "citation": "Subramaniam S, et al. New 5-Factor Modified Frailty Index Using American College of Surgeons NSQIP Data. J Am Coll Surg. 2018;226(2):173-181.e8.",
+      "pmid": "29155268",
+      "n": null,
+      "setting": "ACS NSQIP 2012 database, USA, 9 surgical specialties (multicentre registry); built by reducing the mFI-11",
+      "outcome": "30-day mortality, postoperative infection, unplanned readmission",
+      "performance": "c-statistics similar to mFI-11 (values not in abstract); correlation with mFI-11 >0.9 except cardiac/vascular"
+    },
+    "validations": [
+      {
+        "citation": "Aghajanian S, et al. Assessment of the impact of frailty on adverse surgical outcomes in patients undergoing surgery for intracranial tumors using modified frailty index: A systematic review and meta-analysis. J Clin Neurosci. 2023;114:120-128.",
+        "pmid": "37390775",
+        "n": 114707,
+        "setting": "19 studies (meta-analysis), mostly US registry data; intracranial tumour surgery; mFI-5 and mFI-11 pooled",
+        "outcome": "complications, mortality, readmission, reoperation",
+        "performance": "increasing mFI associated with worse outcomes; discrimination not pooled",
+        "design": "systematic review/meta-analysis"
+      },
+      {
+        "citation": "Yin X, Du S. Modified frailty index versus risk analysis index for 30-day mortality after noncardiac surgery: a systematic review and meta-analysis. Front Med (Lausanne). 2026;13:1885620.",
+        "pmid": "42920572",
+        "n": null,
+        "setting": "39 independent cohorts, noncardiac surgery (mFI versions pooled)",
+        "outcome": "30-day mortality",
+        "performance": "pooled AUC 0.634 (95% CI 0.618-0.649) vs 0.767 for the Risk Analysis Index",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Very widely studied in large registry cohorts (mainly US NSQIP), including neurosurgical meta-analyses showing consistent association with complications and mortality. However, pooled discrimination for 30-day mortality is only modest (AUC about 0.63) and lower than the Risk Analysis Index; most evidence is retrospective administrative data, many meta-analyses pool mFI-5 with mFI-11, and the derivation abstract does not report the cohort size.",
+    "level": "extensive"
+  },
+  "charlson": {
+    "derivation": {
+      "citation": "Charlson ME, et al. A new method of classifying prognostic comorbidity in longitudinal studies: development and validation. J Chronic Dis. 1987;40(5):373-383.",
+      "pmid": "3558716",
+      "n": 559,
+      "setting": "single hospital medical service, New York, USA; tested in 685 breast cancer patients",
+      "outcome": "1-year mortality (derivation); 10-year death from comorbid disease (validation)",
+      "performance": "stepwise mortality increase with score (log-rank chi2 165, p<0.0001); no discrimination statistic"
+    },
+    "validations": [
+      {
+        "citation": "Quan H, et al. Updating and validating the Charlson comorbidity index and score for risk adjustment in hospital discharge abstracts using data from 6 countries. Am J Epidemiol. 2011;173(6):676-682.",
+        "pmid": "21330339",
+        "n": null,
+        "setting": "hospital discharge data from Australia, Canada, France, Japan, New Zealand and Switzerland",
+        "outcome": "in-hospital mortality",
+        "performance": "original Charlson C statistic 0.723 (Japan) to 0.882 (France)",
+        "design": "external"
+      }
+    ],
+    "summary": "One of the most widely used and validated comorbidity indices worldwide, with good discrimination for in-hospital mortality in administrative data from six countries (C 0.72-0.88). Derived in a small 1980s cohort, its original weights are outdated (several conditions now carry less risk), it is often coded from administrative data rather than clinical assessment, and it is not specific to neurosurgical outcomes.",
+    "level": "extensive"
+  },
+  "nihss": {
+    "derivation": {
+      "citation": "Brott T, et al. Measurements of acute cerebral infarction: a clinical examination scale. Stroke. 1989;20(7):864-870.",
+      "pmid": "2749846",
+      "n": 65,
+      "setting": "single centre (Cincinnati), USA; reliability in 24 patients, validity in 65 prospectively assessed patients",
+      "outcome": "infarct size at 1 week; clinical outcome at 3 months",
+      "performance": "correlation with 3-month outcome r=0.79; interrater kappa 0.69"
+    },
+    "validations": [
+      {
+        "citation": "Adams HP Jr, et al. Baseline NIH Stroke Scale score strongly predicts outcome after stroke: A report of the Trial of Org 10172 in Acute Stroke Treatment (TOAST). Neurology. 1999;53(1):126-131.",
+        "pmid": "10408548",
+        "n": 1281,
+        "setting": "TOAST multicentre RCT, USA",
+        "outcome": "excellent outcome (Barthel Index and GOS) at 7 days and 3 months",
+        "performance": "each extra point reduced odds of excellent 3-month outcome by 17%; AUC not reported",
+        "design": "external"
+      }
+    ],
+    "summary": "The standard stroke severity scale, with baseline score repeatedly shown to predict functional outcome in large trial cohorts (e.g., 1,281 TOAST patients). It was designed as a measurement scale rather than a calibrated prognostic model; it underweights posterior circulation and non-dominant hemisphere deficits, and its use in haemorrhagic stroke is less established. Systematic reviews of its prognostic accuracy were not verified for this entry.",
+    "level": "extensive"
+  },
+  "tlics": {
+    "derivation": {
+      "citation": "Vaccaro AR, et al. A new classification of thoracolumbar injuries: the importance of injury morphology, the integrity of the posterior ligamentous complex, and neurologic status. Spine (Phila Pa 1976). 2005;30(20):2325-2333.",
+      "pmid": "16227897",
+      "n": null,
+      "setting": "international expert consensus (Spine Trauma Study Group); no derivation cohort",
+      "outcome": "operative vs non-operative management recommendation",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Curfs I, et al. Reliability and Clinical Usefulness of Current Classifications in Traumatic Thoracolumbar Fractures: A Systematic Review of the Literature. Int J Spine Surg. 2020;14(6):956-969.",
+        "pmid": "33560256",
+        "n": null,
+        "setting": "20 studies (AO/Magerl, TLICS, AO Spine)",
+        "outcome": "reliability (kappa) and agreement between recommended and actual treatment",
+        "performance": "moderate to substantial agreement (kappa >0.4); >90% agreement with actual treatment for most fractures, but over 50% of stable burst fractures (TLICS 2) operated in practice",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "A consensus-based treatment classification whose reliability (moderate to substantial) and agreement with actual surgical decisions have been examined in many studies and a systematic review. Validation is largely against surgeon decisions rather than patient outcomes; the 'grey zone' score of 4 and PLC assessment on MRI remain problematic, and the AO Spine classification is increasingly preferred.",
+    "level": "moderate"
+  },
+  "slic": {
+    "derivation": {
+      "citation": "Vaccaro AR, et al. The subaxial cervical spine injury classification system: a novel approach to recognize the importance of morphology, neurology, and integrity of the disco-ligamentous complex. Spine (Phila Pa 1976). 2007;32(21):2365-2374.",
+      "pmid": "17906580",
+      "n": 11,
+      "setting": "literature review and expert opinion (Spine Trauma Study Group); 20 surgeons rated 11 trauma cases",
+      "outcome": "reliability and agreement with treatment algorithm",
+      "performance": "interrater ICC 0.49 (DLC), 0.57 (morphology), 0.87 (neurology); 93.3% agreement with algorithm treatment"
+    },
+    "validations": [
+      {
+        "citation": "van Middendorp JJ, et al. The Subaxial Cervical Spine Injury Classification System: an external agreement validation study. Spine J. 2013;13(9):1055-1063.",
+        "pmid": "23541887",
+        "n": 51,
+        "setting": "51 cases from a prospective trauma series rated by 12 surgeons (Europe/international)",
+        "outcome": "interrater agreement; agreement on treatment",
+        "performance": "kappa 0.29 (morphology), 0.46 (DLC), 0.55 for SLIC treatment verdict vs 0.63 for surgeons' own preference",
+        "design": "external"
+      }
+    ],
+    "summary": "A consensus classification whose early reliability came from the developers' small case set; an independent external study found poor agreement on morphology (kappa 0.29) and no improvement in treatment agreement. Validation is against surgeon agreement rather than patient outcomes, and the AO Spine subaxial classification is increasingly used instead.",
+    "level": "limited"
+  },
+  "mjoa": {
+    "derivation": {
+      "citation": "Benzel EC, et al. Cervical laminectomy and dentate ligament section for cervical spondylotic myelopathy. J Spinal Disord. 1991;4(3):286-295.",
+      "pmid": "1802159",
+      "n": 75,
+      "setting": "single centre (University of New Mexico), USA, retrospective surgical series; adaptation of the JOA scale, not a statistically derived model",
+      "outcome": "postoperative neurological function",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Kopjar B, et al. Psychometric properties of the modified Japanese Orthopaedic Association scale in patients with cervical spondylotic myelopathy. Spine (Phila Pa 1976). 2015;40(1):E23-E28.",
+        "pmid": "25341993",
+        "n": 277,
+        "setting": "prospective multicentre CSM-North America study, surgical patients",
+        "outcome": "internal consistency, convergent/divergent validity, responsiveness",
+        "performance": "Cronbach alpha 0.63; correlation with Nurick r=-0.625; effect size 1.0",
+        "design": "prospective"
+      },
+      {
+        "citation": "Tetreault L, et al. The modified Japanese Orthopaedic Association scale: establishing criteria for mild, moderate and severe impairment in patients with degenerative cervical myelopathy. Eur Spine J. 2017;26(1):78-84.",
+        "pmid": "27342612",
+        "n": 757,
+        "setting": "AOSpine North America and International prospective studies, 26 sites",
+        "outcome": "severity cut-offs anchored to Nurick score",
+        "performance": "cut-offs mild 15-17, moderate 12-14, severe 0-11 (ROC-derived)",
+        "design": "prospective"
+      }
+    ],
+    "summary": "An outcome and severity measure rather than a prognostic score; its validity and responsiveness have been confirmed in large prospective multicentre myelopathy cohorts, which also set the widely used severity cut-offs. Internal consistency is only moderate (sphincter items measure a different dimension), and versions and translations vary between countries.",
+    "level": "extensive"
+  },
+  "koos-grade": {
+    "derivation": {
+      "citation": "Koos WT, et al. Neurotopographic considerations in the microsurgical treatment of small acoustic neurinomas. J Neurosurg. 1998;88(3):506-512.",
+      "pmid": "9488305",
+      "n": 452,
+      "setting": "single centre (Vienna), Austria, retrospective retrosigmoid surgical series; 115 small (grade I-II) tumours analysed in detail",
+      "outcome": "hearing preservation and facial nerve function",
+      "performance": "hearing preserved in 89% of grade IIA and 67% of grade IIB tumours with preoperative hearing; descriptive, no discrimination statistic"
+    },
+    "validations": [
+      {
+        "citation": "Kujawa A, et al. Automated Koos Classification of Vestibular Schwannoma. Front Radiol. 2022;2:837191.",
+        "pmid": "37492670",
+        "n": 308,
+        "setting": "single scanner/centre, London, UK; two neurosurgeon raters plus AI model",
+        "outcome": "inter- and intrarater reliability of Koos grading",
+        "performance": "interrater Fleiss kappa 0.68; intrarater weighted kappa 0.95 and 0.82 (15 cases)",
+        "design": "external"
+      }
+    ],
+    "summary": "A widely used descriptive size/brainstem-compression classification, but formal validation is sparse: reliability is substantial in a single-centre MRI study (kappa 0.68), and no external validation of its ability to predict hearing, facial nerve or growth outcomes was verified. It was proposed from one surgeon group's microsurgical series and is used for management decisions largely by convention.",
+    "level": "limited"
+  },
+  "simpson-grade": {
+    "derivation": {
+      "citation": "Simpson D. The recurrence of intracranial meningiomas after surgical treatment. J Neurol Neurosurg Psychiatry. 1957;20(1):22-39.",
+      "pmid": "13406590",
+      "n": null,
+      "setting": "single surgical series, Oxford, UK, pre-CT/MRI era (cohort size not taken from a PubMed abstract)",
+      "outcome": "symptomatic recurrence",
+      "performance": null
+    },
+    "validations": [
+      {
+        "citation": "Sughrue ME, et al. The relevance of Simpson Grade I and II resection in modern neurosurgical treatment of World Health Organization Grade I meningiomas. J Neurosurg. 2010;113(5):1029-1035.",
+        "pmid": "20380529",
+        "n": null,
+        "setting": "single centre (UCSF), USA, WHO grade I meningiomas, retrospective",
+        "outcome": "5-year recurrence/progression-free survival",
+        "performance": "95%, 85%, 88% and 81% for Simpson I-IV (not significantly different)",
+        "design": "external"
+      },
+      {
+        "citation": "Barber SM, et al. Oncologic benefits of dural resection in spinal meningiomas: a meta-analysis of Simpson grades and recurrence rates. J Neurosurg Spine. 2020;32(3):441-451.",
+        "pmid": "31703204",
+        "n": 896,
+        "setting": "32 studies, spinal meningiomas",
+        "outcome": "recurrence",
+        "performance": "recurrence 2.8% (grade I), 4.1% (II), 39.4% (III/IV); grade I vs II OR 1.43 (95% CI 0.61-3.39), not significant",
+        "design": "systematic review/meta-analysis"
+      }
+    ],
+    "summary": "Extent of resection by Simpson grade is consistently associated with recurrence when comparing gross total with subtotal removal, but modern retrospective series and a spinal meta-analysis show little difference between grades I and II (or III). It was derived before CT/MRI and WHO grading; it is surgeon-reported rather than imaging-verified, and molecular grade and residual volume now add important prognostic information. Grade 0 (Kinjo) has limited validation.",
+    "level": "moderate"
+  },
+  "ucsf-lgg-score": {
+    "derivation": {
+      "citation": "Chang EF, et al. Preoperative prognostic classification system for hemispheric low-grade gliomas in adults. J Neurosurg. 2008;109(5):817-824.",
+      "pmid": "18976070",
+      "n": 281,
+      "setting": "single centre (UCSF), USA, retrospective cohort of adults with hemispheric WHO grade II gliomas",
+      "outcome": "overall survival, progression-free survival, extent of resection",
+      "performance": "5-year OS 0.97 (score 0-1), 0.81 (score 2), 0.56 (score 3-4); PFS 0.76, 0.49, 0.18 (log-rank p<0.001); interscorer kappa 0.86; no C-statistic reported"
+    },
+    "validations": [
+      {
+        "citation": "Chang EF, et al. Multiinstitutional validation of the University of California at San Francisco Low-Grade Glioma Prognostic Scoring System. J Neurosurg. 2009;111(2):203-210.",
+        "pmid": "19267536",
+        "n": 256,
+        "setting": "3 external institutions (Utah, Toronto Western, UCLA), retrospective",
+        "outcome": "overall survival and progression-free survival",
+        "performance": "score groups 0-4 had significantly different OS and PFS (log-rank p<0.0001); all 4 components associated with OS (HR 1.82-5.88); no C-statistic reported",
+        "design": "external"
+      }
+    ],
+    "summary": "Validated once in a 256-patient multi-institutional cohort that was run by the same group that built the score; only survival separation across groups is reported, not discrimination statistics. It was derived before molecular (IDH/1p19q) classification, which limits its use under current WHO criteria.",
+    "level": "moderate"
+  },
+  "pignatti-lgg": {
+    "derivation": {
+      "citation": "Pignatti F, et al. Prognostic factors for survival in adult patients with cerebral low-grade glioma. J Clin Oncol. 2002;20(8):2076-2084.",
+      "pmid": "11956268",
+      "n": 322,
+      "setting": "EORTC phase III trial 22844 (construction set); internal validation in 288 patients from trial 22845",
+      "outcome": "overall survival",
+      "performance": "5 unfavourable factors (age >=40, astrocytoma, diameter >=6 cm, crossing midline, neurological deficit); <=2 = low risk; validity confirmed in validation set, numeric performance not stated in abstract (null)"
+    },
+    "validations": [
+      {
+        "citation": "Daniels TB, et al. Validation of EORTC prognostic factors for adults with low-grade glioma: a report using intergroup 86-72-51. Int J Radiat Oncol Biol Phys. 2011;81(1):218-224.",
+        "pmid": "21549518",
+        "n": 203,
+        "setting": "NCCTG-led North American randomised radiotherapy trial (Intergroup 86-72-51), prospective data",
+        "outcome": "overall and progression-free survival",
+        "performance": "low- vs high-risk median OS 10.8 vs 3.9 years, PFS 6.2 vs 1.9 years (p<0.0001); no C-statistic reported",
+        "design": "external"
+      }
+    ],
+    "summary": "Derived and internally validated in two EORTC radiotherapy trials and externally validated in one North American trial, where risk groups separated survival but the effect was driven mainly by histology and tumour size. All cohorts were trial populations from the pre-molecular era, so applicability to IDH/1p19q-classified gliomas is uncertain; derivation performance figures are not in the abstract.",
+    "level": "moderate"
+  },
+  "zurich-pituitary-score": {
+    "derivation": {
+      "citation": "Serra C, et al. Predicting extent of resection in transsphenoidal surgery for pituitary adenoma. Acta Neurochir (Wien). 2018;160(11):2255-2262.",
+      "pmid": "30267209",
+      "n": 116,
+      "setting": "single centre (Zurich), Switzerland; 96 derivation and 20 internal validation patients undergoing transsphenoidal surgery",
+      "outcome": "extent of resection, residual volume, gross total resection",
+      "performance": "mean EOR by grade I-IV 100%, 97.9%, 94.2%, 87.2% (all p<0.05); inter-observer ICC >0.89; no discrimination statistic"
+    },
+    "validations": [
+      {
+        "citation": "Staartjes VE, et al. Multicenter external validation of the Zurich Pituitary Score. Acta Neurochir (Wien). 2020;162(6):1287-1295.",
+        "pmid": "32172439",
+        "n": 485,
+        "setting": "3 Italian pituitary reference centres (Bologna, Varese, Naples), endoscopic surgery",
+        "outcome": "gross total resection, extent of resection, residual volume",
+        "performance": "GTR by grade I-IV 92%, 77%, 67%, 15% (p<0.001); Cohen kappa 0.972 for grade; no AUC reported",
+        "design": "external"
+      }
+    ],
+    "summary": "A simple imaging grade derived in a small single-centre series and externally validated once in 485 patients from three centres, with good separation of resection rates and excellent inter-rater agreement. The validation included the derivation authors and reported no discrimination statistic, and independent validation beyond this group was not verified.",
+    "level": "moderate"
+  }
+}

@@ -299,8 +299,22 @@ function viewEvents({ q }) {
       return head + row(e, `${e.confirmed === false ? '≈ ' : ''}${fmt(e.start)}${e.end && e.end !== e.start ? ' – ' + fmt(e.end) : ''}`);
     }).join('')}
     ${undated.length ? `<h2 class="sh">${t('tba')}</h2>${undated.map((e) => row(e, e.start.slice(0, 4) + ' · ' + t('tba').toLowerCase())).join('')}` : ''}
-    ${!all.length ? `<p class="empty">${t('noResults')}</p>` : ''}
+    ${!all.length ? `<p class="empty">${t('noResults')}</p>` : `<p class="actions"><button class="btn" id="ics">${t('addCalendar')} (.ics)</button></p>`}
     <p class="disclaimer">${t('eventsNote')}</p>`;
+  const btn = document.getElementById('ics');
+  if (btn) btn.onclick = () => download('neurosurg-congresses.ics', ics(dated), 'text/calendar');
+}
+
+// iCalendar export (all-day events; DTEND is exclusive, so add one day).
+function ics(events) {
+  const d = (s) => s.replace(/-/g, '');
+  const next = (s) => { const x = new Date(s + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10).replace(/-/g, ''); };
+  const escI = (s) => String(s || '').replace(/([,;\\])/g, '\\$1').replace(/\n/g, '\\n');
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Neurosurg//Congresses//EN', 'CALSCALE:GREGORIAN',
+    ...events.flatMap((e) => ['BEGIN:VEVENT', `UID:${e.id}@neurosurg`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${d(e.start)}`, `DTEND;VALUE=DATE:${next(e.end || e.start)}`,
+      `SUMMARY:${escI((e.confirmed === false ? '(provisional) ' : '') + e.name)}`, `LOCATION:${escI([e.city, e.country].filter(Boolean).join(', '))}`, e.url ? `URL:${e.url}` : '', 'END:VEVENT'].filter(Boolean)),
+    'END:VCALENDAR'].join('\r\n');
 }
 
 function refs(list) {

@@ -34,7 +34,7 @@ const S = {
     relatedScores: 'Related scores', editorial: 'Editorial queue', editorialIntro: 'Every entry stays a draft until a named editor checks it against the original source. Flags say exactly what to verify. Export the queue to split the work among reviewers.',
     editorialDesc: 'Drafts and flags awaiting expert review.', events: 'Congresses & courses', eventsDesc: 'Upcoming neurosurgical meetings, with abstract deadlines.',
     eventsNote: 'Dates marked ≈ are provisional. Always confirm on the organiser’s website.',
-    tba: 'Date to be announced', generalTopic: 'General neurosurgery',
+    tba: 'Date to be announced', generalTopic: 'General neurosurgery', addCalendar: 'Add to calendar',
   },
   it: {
     home: 'Home', scores: 'Score', guidelines: 'Linee guida', literature: 'Letteratura', tools: 'Strumenti', more: 'Altro',
@@ -68,7 +68,7 @@ const S = {
     relatedScores: 'Score correlati', editorial: 'Coda editoriale', editorialIntro: 'Ogni voce resta una bozza finché un editor nominato non la verifica sulla fonte originale. Le segnalazioni indicano cosa verificare. Esporta la coda per dividere il lavoro tra i revisori.',
     editorialDesc: 'Bozze e segnalazioni in attesa di revisione esperta.', events: 'Congressi e corsi', eventsDesc: 'Prossimi congressi neurochirurgici, con le scadenze per gli abstract.',
     eventsNote: 'Le date con ≈ sono provvisorie. Verifica sempre sul sito degli organizzatori.',
-    tba: 'Data da annunciare', generalTopic: 'Neurochirurgia generale',
+    tba: 'Data da annunciare', generalTopic: 'Neurochirurgia generale', addCalendar: 'Aggiungi al calendario',
   },
 };
 

@@ -39,6 +39,29 @@ Learn, Guidelines, Scores and Classifications, Predict, Validate, Clinic, Search
 5. Validate registry
 6. Assistant
 
+## Status (2026-12-03, overnight build)
+Built in `platform/` (see `platform/README.md`). All content is in draft.
+- Scores and classifications library: 241 entries, 16 categories, calculators, favourites, recent, search. PMIDs checked against PubMed; 160 entries carry review flags.
+- Guidelines hub: 79 guidelines (75 current, 4 superseded), paraphrased key points, official links. Includes Italian SINch/SIAARTI documents.
+- Literature: PubMed search with query builder, abstracts, MeSH, similar articles, citation copy, RIS export; personalised feed by topic, journal and article type; saved searches as alerts with new-article counts; ClinicalTrials.gov trial finder.
+- Congress calendar: 59 events to 2028, iCal export.
+- Validate v0: prospective validation of any library score on the device (AUC, CI, event rate by score value, CSV export).
+- Editorial queue for the board, with CSV export.
+- Bilingual interface (IT/EN), light and dark themes, offline, installable.
+- Competitor analysis: `docs/research/competitors.md`.
+
+## Roadmap after research (ranked)
+1. Editorial pass on the 160 flagged entries, starting with the most-used calculators.
+2. "Validated where?" metadata per score: derivation cohort, external validations, calibration notes. No competitor shows this.
+3. Validate v1 in the cloud: multi-centre pooling, ethics and DPIA templates, centre dashboards.
+4. Original offline on-call handbook (EVD, ICP, SAH, TBI, cauda equina, shunt failure). This fills the gap left by the retired Survival Guide.
+5. Bring Predict and Learn in as modules once their code is accessible.
+6. Logbook with competence tracking, linked to learning content.
+7. Spaced-repetition exam engine (EANS exam).
+8. Grounded AI navigator over our own content and PubMed abstracts, with citations.
+9. Journal-club toolkit, ECM/EACCME credits, institutional dashboard.
+10. Content in Italian, then ES/FR/DE.
+
 ## Open questions
 - Hosting region and backend provider (EU hosting assumed)
 - Regulatory classification of Predict and Validate (MDR)

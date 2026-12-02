@@ -71,7 +71,7 @@ const fetchXml = `<?xml version="1.0"?><PubmedArticleSet><PubmedArticle><Medline
     await step('save article', async () => { await page.click('.art .star >> nth=0'); await page.goto(base + '#/literature/saved'); await page.waitForSelector('.art'); });
     await step('alert', async () => { await page.goto(base + '#/literature/search?q=subdural'); await page.waitForSelector('.art'); await page.click('#savealert'); await page.goto(base + '#/literature/feed'); await page.waitForSelector('.k-alert'); await page.waitForFunction(() => /new|nuovi/.test(document.querySelector('.k-alert').textContent)); });
     await step('validate', async () => {
-      await page.goto(base + '#/validate/new/gcs'); await page.fill('input[name=outcome]', 'Death at 30 days'); await page.click('#ns button');
+      await page.goto(base + '#/validate/new/gcs'); await page.fill('input[name=outcome]', 'Death at 30 days'); await page.selectOption('select[name=dir]', '-1'); await page.click('#ns button');
       await page.waitForSelector('#addbox');
       const add = async (code, idx, outcome) => {
         await page.evaluate(() => { document.getElementById('addbox').open = true; });

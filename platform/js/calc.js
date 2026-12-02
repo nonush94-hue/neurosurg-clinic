@@ -97,12 +97,14 @@ function formulaCalc(entry, root, onResult) {
   function update() {
     const missing = [...need].filter((v) => !(v in vals));
     if (missing.length) { onResult({ complete: false, missing: true }); return; }
+    const bad = (entry.inputs || []).find((inp) => !inp.options && inp.id in vals && ((inp.min != null && vals[inp.id] < inp.min) || (inp.max != null && vals[inp.id] > inp.max) || (inp.integer && !Number.isInteger(vals[inp.id]))));
+    if (bad) { onResult({ complete: false, error: `${bad.label}: ${bad.min ?? '−∞'}–${bad.max ?? '∞'}${bad.unit ? ' ' + bad.unit : ''}` }); return; }
     let v;
     try { v = evaluate(ast, vals); } catch (e) { onResult({ complete: false, error: e.message }); return; }
     if (!isFinite(v)) { onResult({ complete: false, error: '—' }); return; }
     const d = entry.decimals ?? 2;
     const value = Math.round(v * 10 ** d) / 10 ** d;
-    const b = band(entry, value);
+    const b = band(entry, v); // band on the exact value; rounding is for display only
     onResult({ value, unit: entry.unit || '', complete: true, band: b, text: `${entry.abbr || entry.name} ${value}${entry.unit ? ' ' + entry.unit : ''}${b ? ' · ' + b.label : ''}` });
   }
   update();

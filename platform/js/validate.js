@@ -21,7 +21,8 @@ const L = {
     exportCsv: 'Export CSV (anonymous)', del: 'Delete study', confirmDel: 'Delete this study and all its records on this device?',
     privacy: 'Stored only on this device. Export regularly. Multi-centre pooling will need ethics approval and a data agreement.',
     value: 'Score', status: 'Status', baseline: 'Baseline', draftWarn: 'This score is still a draft pending editorial review. Check it before using it in a study.',
-    validateThis: 'Validate this score prospectively',
+    validateThis: 'Validate this score prospectively', lowest: 'Lowest', highest: 'Highest',
+    saveFailed: 'Could not save on this device (storage full or blocked). Export your data and free some space.',
   },
   it: {
     title: 'Validate', intro: 'Verifica in modo prospettico quanto bene uno score predice l’outcome nei tuoi pazienti. Registra lo score al basale, aggiungi l’outcome al follow-up e osserva la discriminazione crescere.',
@@ -35,22 +36,44 @@ const L = {
     exportCsv: 'Esporta CSV (anonimo)', del: 'Elimina studio', confirmDel: 'Eliminare lo studio e tutti i record su questo dispositivo?',
     privacy: 'Salvato solo su questo dispositivo. Esporta regolarmente. Il pooling multicentrico richiederà approvazione etica e accordo sui dati.',
     value: 'Score', status: 'Stato', baseline: 'Basale', draftWarn: 'Questo score è ancora una bozza in attesa di revisione editoriale. Verificalo prima di usarlo in uno studio.',
-    validateThis: 'Valida questo score in modo prospettico',
+    validateThis: 'Valida questo score in modo prospettico', lowest: 'Minimo', highest: 'Massimo',
+    saveFailed: 'Impossibile salvare su questo dispositivo (memoria piena o bloccata). Esporta i dati e libera spazio.',
   },
 };
 export const vt = (k, v = {}) => ((L[lang()] || L.en)[k] || L.en[k] || k).replace(/\{(\w+)\}/g, (_, x) => v[x] ?? '');
 
 const studies = () => store.get('studies', []);
-const saveStudies = (s) => store.set('studies', s);
+const saveStudies = (s) => store.save('studies', s);
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-const today = () => new Date().toISOString().slice(0, 10);
-const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); };
+// Local calendar date (not UTC), and day arithmetic in UTC so DST never shifts a date.
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const addDays = (d, n) => { const x = new Date(d + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
 
-// Numeric value of a result: numbers as is; select grades by their position in the list.
+// A select entry can be validated only if its grades form an ordered scale.
+const ORDINAL_VALUE = /^(-?\d+(\.\d+)?|[IVX]+[a-c]?|[A-E])$/;
+const allNumeric = (entry) => (entry.grades || []).every((g) => /^[-+]?\d+(\.\d+)?$/.test(String(g.value)));
+export const validatable = (entry) => entry.type === 'sum' || entry.type === 'formula'
+  || (entry.type === 'select' && entry.ordinal !== false && (entry.ordinal === true || (entry.grades || []).length > 1 && entry.grades.every((g) => ORDINAL_VALUE.test(String(g.value)))));
+
+// Numeric value of a result: numbers as is; numeric grades by value (KPS, RASS); other grades by list position.
 function numeric(entry, value) {
   if (typeof value === 'number') return value;
+  if (allNumeric(entry)) return +value;
   const i = (entry.grades || []).findIndex((g) => String(g.value) === String(value));
   return i >= 0 ? i : NaN;
+}
+
+// "Lowest … highest" so the user can see which way the scale runs before choosing the direction.
+function scaleEnds(entry) {
+  if (entry.type === 'select') {
+    const gs = [...(entry.grades || [])];
+    if (allNumeric(entry)) gs.sort((a, b) => +a.value - +b.value);
+    const f = (g) => `${g.value}${g.label && g.label !== g.value ? ' (' + g.label + ')' : ''}`;
+    return gs.length ? [f(gs[0]), f(gs[gs.length - 1])] : null;
+  }
+  const b = entry.interpretation || [];
+  if (b.length > 1) { const s = [...b].sort((x, y) => (x.min ?? -1e9) - (y.min ?? -1e9)); return [s[0].label, s[s.length - 1].label]; }
+  return null;
 }
 
 export function viewValidate(ctx, args) {
@@ -69,26 +92,32 @@ export function viewValidate(ctx, args) {
 }
 
 function newStudy(ctx, preset) {
-  const calcable = ctx.DB.scores.filter((s) => s.type !== 'reference').sort((a, b) => a.name.localeCompare(b.name));
+  const calcable = ctx.DB.scores.filter(validatable).sort((a, b) => a.name.localeCompare(b.name));
   ctx.view().innerHTML = ctx.header(vt('newStudy'), { back: true }) + `
     <form id="ns" class="card stack">
       <label class="field"><span>${vt('score')}</span><select name="score" required>${calcable.map((s) => `<option value="${s.id}" ${s.id === preset ? 'selected' : ''}>${esc(s.name)}${s.abbr ? ' (' + esc(s.abbr) + ')' : ''}</option>`).join('')}</select></label>
       <label class="field"><span>${vt('outcome')}</span><input type="text" name="outcome" required placeholder="${vt('outcomePh')}"></label>
       <div class="grid2">
         <label class="field"><span>${vt('horizon')}</span><input type="number" name="horizon" value="90" min="1" max="3650"></label>
-        <label class="field"><span>${vt('higher')}</span><select name="dir"><option value="1">${vt('higherRisk')}</option><option value="-1">${vt('lowerRisk')}</option></select></label>
+        <label class="field"><span>${vt('higher')}</span><select name="dir" required><option value="">—</option><option value="1">${vt('higherRisk')}</option><option value="-1">${vt('lowerRisk')}</option></select></label>
       </div>
+      <p class="help" id="ends" aria-live="polite"></p>
       <label class="field"><span>${vt('name')}</span><input type="text" name="name" placeholder="ICH score · 90-day mortality · 2027"></label>
       <p class="actions"><button class="btn fill">${vt('create')}</button></p>
     </form>`;
   const f = document.getElementById('ns');
-  const guessDir = () => { const s = ctx.byId.score[f.score.value]; if (s && /glasgow|gcs|karnofsky|barthel|four/i.test(s.name)) f.dir.value = '-1'; };
-  f.score.addEventListener('change', guessDir); guessDir();
+  // No guessing: the user states the direction, seeing which way the scale runs.
+  const showEnds = () => {
+    const s = ctx.byId.score[f.score.value]; const e = s && scaleEnds(s);
+    document.getElementById('ends').textContent = e ? `${vt('lowest')}: ${e[0]} · ${vt('highest')}: ${e[1]}` : '';
+    f.dir.value = '';
+  };
+  f.score.addEventListener('change', showEnds); showEnds();
   f.addEventListener('submit', (e) => {
     e.preventDefault();
     const s = ctx.byId.score[f.score.value];
     const st = { id: uid(), scoreId: s.id, name: f.name.value.trim() || `${s.abbr || s.name} · ${f.outcome.value.trim()}`, outcome: f.outcome.value.trim(), horizon: +f.horizon.value || 90, dir: +f.dir.value, created: today(), records: [] };
-    saveStudies([st, ...studies()]);
+    if (!saveStudies([st, ...studies()])) { toast(vt('saveFailed')); return; }
     location.hash = '#/validate/' + st.id;
   });
 }
@@ -122,7 +151,8 @@ function studyView(ctx, id) {
   rsave.onclick = () => {
     if (st.records.some((r) => r.code === rc.value.trim())) { toast('Code already used'); return; }
     st.records.unshift({ code: rc.value.trim(), date: today(), value: current.value, x: numeric(entry, current.value), band: current.band ? current.band.label : '', outcome: null });
-    save(); studyView(ctx, id); toast('✓');
+    if (!save()) { st.records.shift(); toast(vt('saveFailed')); return; }
+    studyView(ctx, id); toast('✓');
   };
 
   function drawRecords() {
@@ -136,8 +166,11 @@ function studyView(ctx, id) {
     box.onclick = (e) => {
       const b = e.target.closest('button[data-v]'); if (!b) return;
       const i = +b.parentElement.dataset.i; const v = +b.dataset.v;
-      st.records[i].outcome = st.records[i].outcome === v ? null : v; st.records[i].outcomeDate = today();
-      save(); drawRecords(); drawAnalysis();
+      const prev = { ...st.records[i] };
+      st.records[i].outcome = st.records[i].outcome === v ? null : v;
+      st.records[i].outcomeDate = st.records[i].outcome == null ? '' : today();
+      if (!save()) { st.records[i] = prev; toast(vt('saveFailed')); }
+      drawRecords(); drawAnalysis();
     };
   }
 

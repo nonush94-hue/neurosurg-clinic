@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { parse, variables, evaluate } from '../js/expr.js';
 
 const root = process.env.DATA_DIR || join(dirname(fileURLToPath(import.meta.url)), '..', 'data');
@@ -21,6 +22,16 @@ for (const f of (existsSync(dir) ? readdirSync(dir) : []).filter((x) => x.endsWi
   if (!Array.isArray(arr)) { err(f, 'not an array'); continue; }
   arr.forEach((s) => scores.push({ ...s, _file: f }));
 }
+
+// Classifications whose classes are categories, not an ordered scale: Validate must not compute an AUC on them.
+const NOMINAL = new Set(['ramsay', 'burchiel-facial-pain', 'denis-three-column', 'wiltse-spondylolisthesis', 'castellvi', 'enneking', 'nakaguchi',
+  'chiari-malformation-types', 'roussouly', 'spinal-lipoma-pang', 'modic', 'zabramski', 'craniosynostosis-types', 'split-cord-malformation-pang',
+  'dandy-walker-spectrum', 'allen-ferguson', 'ao-spine-thoracolumbar', 'ao-spine-subaxial-cervical', 'ao-spine-upper-cervical', 'ao-spine-sacral',
+  'lenke-ais', 'srs-schwab', 'ilae-2017-seizure-types', 'msu-disc-herniation', 'anderson-dalonzo', 'grauer-odontoid', 'effendi', 'gehweiler-atlas',
+  'traynelis-aod', 'dickman-tal', 'anderson-montesano', 'barrow-ccf', 'fardon-disc-nomenclature', 'who-cns5-2021', 'kassam-craniopharyngioma',
+  'al-mefty-clinoidal', 'samii-jugular-foramen-schwannoma', 'samii-trigeminal-schwannoma', 'berger-sanai-insular', 'fisch-paraganglioma',
+  'glasscock-jackson', 'shamblin-carotid-body', 'narakas-classification', 'levine-edwards', 'boston-criteria-2', 'inph-international-criteria',
+  'inph-japanese-criteria', 'pecarn-head-under-2', 'pecarn-head-2-and-over', 'ilae-surgical-outcome', 'engel-outcome']);
 
 const seen = new Map();
 for (const s of scores) {
@@ -73,7 +84,11 @@ for (const s of scores) {
   for (const r of s.references || []) {
     if (r.pmid && !/^\d{1,9}$/.test(String(r.pmid))) err(id, 'bad pmid ' + r.pmid);
   }
+  if (NOMINAL.has(s.id)) s.ordinal = false;
+  if (['bilsky-escc', 'cognard'].includes(s.id)) s.ordinal = true; // ordered scales with non-numeric labels, listed least to most severe
   if (!s.review) s.review = { status: 'draft', pmidVerified: false, flags: [] };
+  for (const b of s.interpretation || []) for (const k of ['min', 'max']) if (b[k] != null && typeof b[k] !== 'number') err(id, `interpretation ${k} must be a number`);
+  for (const inp of s.inputs || []) for (const k of ['min', 'max']) if (inp[k] != null && typeof inp[k] !== 'number') err(id, `input ${inp.id} ${k} must be a number`);
   delete s._file; delete s._range;
 }
 
@@ -86,7 +101,9 @@ if (existsSync(gf)) {
     const id = 'guideline ' + (g.id || '?');
     if (!/^[a-z0-9-]+$/.test(g.id || '')) err(id, 'bad id');
     if (gs.has(g.id)) err(id, 'duplicate id'); gs.add(g.id);
-    if (!g.title || !g.org || !g.year) err(id, 'missing title/org/year');
+    if (!g.title || !g.org || !Number.isInteger(g.year)) err(id, 'missing title/org or non-integer year');
+    if (!['current', 'superseded', 'update-pending'].includes(g.status)) err(id, 'bad status ' + g.status);
+    if (g.url && !/^https?:\/\//.test(g.url)) err(id, 'url must be http(s)');
     if (!CATS.includes(g.category)) err(id, 'unknown category ' + g.category);
     if (!g.url && !g.pmid && !g.doi) warn(id, 'no url, pmid or doi');
     if (g.pmid && !/^\d{1,9}$/.test(String(g.pmid))) err(id, 'bad pmid ' + g.pmid);
@@ -103,6 +120,8 @@ if (existsSync(ef)) {
     if (es.has(e.id)) err('event ' + e.id, 'duplicate id'); es.add(e.id);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(e.start || '')) err('event ' + e.id, 'bad start date ' + e.start);
     if (e.end && !/^\d{4}-\d{2}-\d{2}$/.test(e.end)) err('event ' + e.id, 'bad end date ' + e.end);
+    if (e.url && !/^https?:\/\//.test(e.url)) err('event ' + e.id, 'url must be http(s)');
+    for (const tp of e.topics || []) if (!/^[a-z-]+$/.test(tp)) err('event ' + e.id, 'bad topic ' + tp);
   }
 }
 
@@ -125,6 +144,18 @@ if (existsSync(vf)) {
 scores.sort((a, b) => a.name.localeCompare(b.name));
 const out = { built: new Date().toISOString().slice(0, 10), scores, guidelines, events };
 writeFileSync(join(root, 'content.json'), JSON.stringify(out));
+
+// Stamp the service worker with a hash of every cached file, so installed apps pick up any change.
+const appDir = join(root, '..');
+const swPath = join(appDir, 'sw.js');
+if (existsSync(swPath)) {
+  const sw = readFileSync(swPath, 'utf8');
+  const core = [...sw.matchAll(/'([^']+\.(?:html|css|js|json|webmanifest))'/g)].map((m) => m[1]);
+  const h = createHash('sha256');
+  for (const f of core) { const p = join(appDir, f); if (existsSync(p)) h.update(readFileSync(p)); }
+  const next = sw.replace(/const VERSION = '[^']*';/, `const VERSION = 'nsp-${h.digest('hex').slice(0, 10)}';`);
+  if (next !== sw) writeFileSync(swPath, next);
+}
 const flagged = scores.filter((s) => (s.review.flags || []).length).length;
 console.log(`scores: ${scores.length} (${flagged} with review flags), guidelines: ${guidelines.length}`);
 const byCat = {}; scores.forEach((s) => (byCat[s.category] = (byCat[s.category] || 0) + 1)); console.log(byCat);

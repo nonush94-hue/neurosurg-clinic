@@ -6,10 +6,12 @@ const TOOL = 'neurosurg-platform';
 let last = 0;
 const GAP = 380; // ms between requests, stays under 3/s
 
+// Reserve the next slot before waiting, so concurrent callers are spaced out instead of firing together.
 async function throttle() {
-  const wait = last + GAP - Date.now();
+  const at = Math.max(Date.now(), last + GAP);
+  last = at;
+  const wait = at - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
-  last = Date.now();
 }
 
 async function get(path, params, as = 'json') {
@@ -76,7 +78,7 @@ export function buildQuery({ text = '', topics = [], journals = [], types = [], 
 export async function search(term, opts = {}) {
   const p = { db: 'pubmed', term, retmode: 'json', retmax: opts.retmax ?? 20, retstart: opts.retstart ?? 0, sort: opts.sort || 'relevance' };
   if (opts.reldate) { p.reldate = opts.reldate; p.datetype = opts.datetype || 'edat'; }
-  if (opts.mindate) { p.mindate = opts.mindate; p.maxdate = opts.maxdate || '3000'; p.datetype = opts.datetype || 'edat'; }
+  if (opts.mindate) { p.mindate = opts.mindate; p.maxdate = opts.maxdate || '3000/12/31'; p.datetype = opts.datetype || 'edat'; }
   const j = await get('esearch.fcgi', p);
   const r = j.esearchresult || {};
   if (r.ERROR) throw new Error(r.ERROR);
@@ -94,7 +96,7 @@ function normalise(s) {
   const ids = Object.fromEntries((s.articleids || []).map((a) => [a.idtype, a.value]));
   return {
     pmid: s.uid,
-    title: (s.title || '').replace(/<\/?[^>]+>/g, ''),
+    title: (s.title || '').replace(/<\/?(i|b|u|sup|sub|em|strong)>/gi, ''), // keep real "<" and ">" (e.g. "<7 mm")
     authors: (s.authors || []).filter((a) => a.authtype === 'Author' || !a.authtype).map((a) => a.name),
     journal: s.source || s.fulljournalname || '',
     journalFull: s.fulljournalname || '',

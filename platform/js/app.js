@@ -81,12 +81,16 @@ function starBtn(id) {
 
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-back]');
-  if (b) { e.preventDefault(); if (history.length > 1) history.back(); else location.hash = '#/home'; return; }
+  if (b) { e.preventDefault(); if (navDepth > 0) { navDepth -= 2; history.back(); } else location.hash = '#/home'; return; }
   const f = e.target.closest('[data-fav]');
   if (f) { e.preventDefault(); const on = store.toggleFav(f.dataset.fav); f.setAttribute('aria-pressed', on); return; }
 });
 
 // ---------- Router ----------
+// Count in-app navigations so Back never leaves the app when it was opened from another site.
+let navDepth = 0;
+window.addEventListener('hashchange', () => { navDepth++; });
+const localToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const routes = {
   home: viewHome, search: viewSearch, scores: viewScores, cat: viewCategory, score: viewScore,
   guidelines: viewGuidelines, guideline: viewGuideline, literature: viewLiterature, tools: viewTools, settings: viewSettings,
@@ -97,7 +101,8 @@ const routes = {
 function parseHash() {
   const raw = location.hash.replace(/^#\/?/, '');
   const [path, qs] = raw.split('?');
-  const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const dec = (x) => { try { return decodeURIComponent(x); } catch { return x; } };
+  const parts = path.split('/').filter(Boolean).map(dec);
   return { name: parts[0] || 'home', args: parts.slice(1), q: new URLSearchParams(qs || '') };
 }
 
@@ -141,7 +146,7 @@ function viewHome() {
 }
 
 function nextEvents() {
-  const now = new Date().toISOString().slice(0, 10);
+  const now = localToday();
   const up = (DB.events || []).filter((e) => e.confirmed !== false && e.start >= now).sort((a, b) => a.start.localeCompare(b.start)).slice(0, 3);
   if (!up.length) return '';
   return `<h2 class="sh">${t('events')}</h2><div class="list">${up.map((e) => `<a class="row" href="${esc(e.url || '#/events')}" target="_blank" rel="noopener"><span class="kind">${new Date(e.start + 'T00:00:00').toLocaleDateString(lang(), { day: 'numeric', month: 'short' })}</span><span><b>${esc(e.name)}</b><small>${esc([e.city, e.country].filter(Boolean).join(', '))}</small></span></a>`).join('')}<a class="row pm" href="#/events">${icon('grid')}<span><b>${t('events')} →</b></span></a></div>`;
@@ -226,8 +231,8 @@ function viewScore({ args }) {
       <h2>${esc(s.name)}</h2>
       <p class="lede">${esc(s.summary || '')}</p>
       <div id="calc" class="calc"></div>
-      <div id="res" class="resbar" hidden></div>
-      ${s.interpretation && s.interpretation.length ? `<h3>${t('interpretation')}</h3><table class="bands"><tbody>${s.interpretation.map((b) => `<tr><td class="num">${b.min ?? ''}${b.max != null && b.max !== b.min ? '–' + b.max : b.min == null && b.max != null ? '≤' + b.max : ''}</td><td><b>${esc(b.label)}</b>${b.detail ? `<br><span>${esc(b.detail)}</span>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}
+      <div id="res" class="resbar" role="status" aria-live="polite" hidden></div>
+      ${s.interpretation && s.interpretation.length ? `<h3>${t('interpretation')}</h3><table class="bands"><tbody>${s.interpretation.map((b) => `<tr><td class="num">${esc(b.min ?? '')}${b.max != null && b.max !== b.min ? '–' + esc(b.max) : b.min == null && b.max != null ? '≤' + esc(b.max) : ''}</td><td><b>${esc(b.label)}</b>${b.detail ? `<br><span>${esc(b.detail)}</span>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}
       ${s.notes ? `<h3>${t('notes')}</h3><p>${esc(s.notes)}</p>` : ''}
       ${evidenceBlock(s.evidence)}
       ${refs(s.references)}
@@ -294,7 +299,7 @@ function viewEditorial({ q }) {
 // Congress and course calendar.
 function viewEvents({ q }) {
   const topic = q.get('t') || '';
-  const now = new Date().toISOString().slice(0, 10);
+  const now = localToday();
   const tba = (e) => !e.end && /-01-01$/.test(e.start) && e.confirmed === false;
   const all = (DB.events || []).filter((e) => (tba(e) ? e.start.slice(0, 4) >= now.slice(0, 4) : (e.end || e.start) >= now) && (!topic || (e.topics || []).includes(topic)));
   const dated = all.filter((e) => !tba(e)).sort((a, b) => a.start.localeCompare(b.start));
@@ -305,7 +310,7 @@ function viewEvents({ q }) {
   const row = (e, when) => `<a class="row ev" href="${esc(e.url || '#/events')}" ${e.url ? 'target="_blank" rel="noopener"' : ''}><span class="kind">${esc(e.type || '')}</span><span><b>${esc(e.name)}</b><small>${when}${where(e) ? ' · ' + where(e) : ''}${e.abstractDeadline && e.abstractDeadline >= now ? ' · abstracts ' + fmt(e.abstractDeadline) : ''}</small></span></a>`;
   let month = '';
   view().innerHTML = header(t('events'), { back: true }) + `
-    <div class="chips"><a href="#/events" aria-pressed="${!topic}">${t('all')}</a>${topics.map((x) => `<a href="#/events?t=${x}" aria-pressed="${topic === x}">${esc(x === 'general' ? t('generalTopic') : catLabel(x))}</a>`).join('')}</div>
+    <div class="chips"><a href="#/events" aria-pressed="${!topic}">${t('all')}</a>${topics.map((x) => `<a href="#/events?t=${encodeURIComponent(x)}" aria-pressed="${topic === x}">${esc(x === 'general' ? t('generalTopic') : catLabel(x))}</a>`).join('')}</div>
     ${dated.map((e) => {
       const m = e.start.slice(0, 7); let head = '';
       if (m !== month) { month = m; head = `<h2 class="sh">${new Date(m + '-01T00:00:00').toLocaleDateString(lang(), { month: 'long', year: 'numeric' })}</h2>`; }
@@ -362,9 +367,9 @@ function viewGuideline({ args }) {
   const sup = g.supersededBy && byId.guideline[g.supersededBy];
   view().innerHTML = header(g.org, { back: true, actions: starBtn('guideline:' + g.id) }) + `
     <article class="entry">
-      <p class="eyebrow">${esc(g.org)} · ${g.year} · ${esc(g.region || '')} · <a href="#/guidelines?c=${g.category}">${esc(catLabel(g.category))}</a></p>
+      <p class="eyebrow">${esc(g.org)} · ${esc(g.year)} · ${esc(g.region || '')} · <a href="#/guidelines?c=${g.category}">${esc(catLabel(g.category))}</a></p>
       <h2>${esc(g.title)}</h2>
-      <p class="status ${g.status}">${g.status === 'current' ? t('current') : t('superseded')}${sup ? ` → <a href="#/guideline/${sup.id}">${esc(sup.title)} (${sup.year})</a>` : ''}</p>
+      <p class="status ${g.status === 'current' ? 'current' : 'superseded'}">${g.status === 'current' ? t('current') : t('superseded')}${sup ? ` → <a href="#/guideline/${sup.id}">${esc(sup.title)} (${esc(sup.year)})</a>` : ''}</p>
       <p class="lede">${esc(g.summary || '')}</p>
       ${g.keyPoints && g.keyPoints.length ? `<h3>${t('keyPoints')}</h3><ul class="kp">${g.keyPoints.map((k) => `<li>${esc(k)}</li>`).join('')}</ul>` : ''}
       <p class="actions">${g.url ? `<a class="btn fill" href="${esc(g.url)}" target="_blank" rel="noopener">${t('officialSource')} ${icon('ext')}</a>` : ''}
@@ -508,7 +513,7 @@ async function runList(el, term, opts, isNew, onShown, onTranslation) {
       onShown && onShown(shown);
     } catch (e) { el.insertAdjacentHTML('beforeend', `<p class="err">${esc(t('error', { e: e.message }))}</p>`); }
   }
-  more.onclick = page;
+  more.onclick = async () => { if (more.disabled) return; more.disabled = true; await page(); more.disabled = false; };
   await page();
 }
 
@@ -581,7 +586,7 @@ function litTrials(root, q) {
     try {
       const r = await ct.searchTrials({ cond: f.cond.value.trim(), term: f.term.value.trim(), country: f.country.value.trim(), statuses: [f.status.value], pageToken: append ? next : '' });
       next = r.next;
-      const html = r.studies.map((s) => `<a class="row" href="${ct.trialUrl(s.nct)}" target="_blank" rel="noopener"><span class="kind k-trial">${esc(s.nct)}</span><span><b>${esc(s.title)}</b><small>${esc(s.status.replace(/_/g, ' ').toLowerCase())}${s.phases.length ? ' · ' + esc(s.phases.join('/')) : ''} · ${esc(s.sponsor)}${s.countries.length ? ' · ' + esc(s.countries.slice(0, 4).join(', ')) : ''}</small></span></a>`).join('');
+      const html = r.studies.map((s) => `<a class="row" href="${esc(ct.trialUrl(s.nct))}" target="_blank" rel="noopener"><span class="kind k-trial">${esc(s.nct)}</span><span><b>${esc(s.title)}</b><small>${esc(s.status.replace(/_/g, ' ').toLowerCase())}${s.phases.length ? ' · ' + esc(s.phases.join('/')) : ''} · ${esc(s.sponsor)}${s.countries.length ? ' · ' + esc(s.countries.slice(0, 4).join(', ')) : ''}</small></span></a>`).join('');
       if (!append) out.innerHTML = `<p class="meta">${r.total != null ? t('results', { n: r.total }) : ''}</p><div class="list" id="tl"></div>`;
       out.querySelector('#tl').insertAdjacentHTML('beforeend', html);
       out.querySelector('.more')?.remove();

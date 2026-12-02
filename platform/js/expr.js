@@ -34,9 +34,10 @@ export function parse(src) {
   function and() { let l = cmp(); while (isOp('&&')) { p++; l = { k: 'bin', o: '&&', l, r: cmp() }; } return l; }
   function cmp() { const l = add(); const t = peek(); if (t && t.t === 'op' && ['<', '<=', '>', '>=', '==', '!='].includes(t.v)) { p++; return { k: 'bin', o: t.v, l, r: add() }; } return l; }
   function add() { let l = mul(); while (isOp('+') || isOp('-')) { const o = tk[p++].v; l = { k: 'bin', o, l, r: mul() }; } return l; }
-  function mul() { let l = pow(); while (isOp('*') || isOp('/')) { const o = tk[p++].v; l = { k: 'bin', o, l, r: pow() }; } return l; }
-  function pow() { const l = unary(); if (isOp('^')) { p++; return { k: 'bin', o: '^', l, r: pow() }; } return l; }
-  function unary() { if (isOp('-')) { p++; return { k: 'neg', a: unary() }; } if (isOp('+')) { p++; return unary(); } return prim(); }
+  // Unary minus binds looser than ^, as in mathematics: -x^2 = -(x^2).
+  function mul() { let l = unary(); while (isOp('*') || isOp('/')) { const o = tk[p++].v; l = { k: 'bin', o, l, r: unary() }; } return l; }
+  function unary() { if (isOp('-')) { p++; return { k: 'neg', a: unary() }; } if (isOp('+')) { p++; return unary(); } return pow(); }
+  function pow() { const l = prim(); if (isOp('^')) { p++; return { k: 'bin', o: '^', l, r: unary() }; } return l; }
   function prim() {
     const t = peek(); if (!t) throw new Error('Unexpected end');
     if (t.t === 'num') { p++; return { k: 'num', v: t.v }; }

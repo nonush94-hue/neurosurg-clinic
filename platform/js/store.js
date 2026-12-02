@@ -5,7 +5,7 @@ const KEY = 'nsp:';
 function read(k, fallback) {
   try { const v = localStorage.getItem(KEY + k); return v == null ? fallback : JSON.parse(v); } catch { return fallback; }
 }
-function write(k, v) { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch { /* storage unavailable */ } }
+function write(k, v) { try { localStorage.setItem(KEY + k, JSON.stringify(v)); return true; } catch { return false; } }
 
 const listeners = new Set();
 export const onChange = (fn) => listeners.add(fn);
@@ -14,6 +14,8 @@ const emit = (k) => listeners.forEach((fn) => fn(k));
 export const store = {
   get: read,
   set(k, v) { write(k, v); emit(k); },
+  // Like set, but reports failure (quota, private mode) so callers holding research data can warn the user.
+  save(k, v) { const ok = write(k, v); if (ok) emit(k); return ok; },
 
   // Favourites: ids like "score:gcs", "guideline:btf-tbi-2016", "article:12345"
   isFav: (id) => read('favs', []).includes(id),

@@ -1,0 +1,2580 @@
+[
+  {
+    "id": "btf-tbi-2016",
+    "title": "Guidelines for the Management of Severe Traumatic Brain Injury, 4th Edition",
+    "org": "Brain Trauma Foundation",
+    "year": 2016,
+    "region": "US",
+    "category": "trauma",
+    "topics": [
+      "severe tbi",
+      "icp monitoring",
+      "cpp",
+      "adult"
+    ],
+    "summary": "Evidence-based recommendations for adult severe TBI covering treatments (craniectomy, hypothermia, osmotherapy, CSF drainage, ventilation, sedation, steroids, nutrition, prophylaxis), monitoring and thresholds.",
+    "keyPoints": [
+      "Treat ICP above about 22 mmHg, as higher values are linked to higher mortality.",
+      "Aim for a CPP of roughly 60-70 mmHg; the best target may depend on autoregulatory status.",
+      "Keep systolic BP at least 100 mmHg (age 50-69) or 110 mmHg (age 15-49 or over 70).",
+      "Using ICP monitoring data to guide care is advised to lower in-hospital and 2-week mortality.",
+      "Corticosteroids are contraindicated; prophylactic hypothermia and prolonged prophylactic hyperventilation (PaCO2 25 mmHg or below) are not advised."
+    ],
+    "url": "https://braintrauma.org/s/Management_of_Severe_TBI_4th_Edition.pdf",
+    "pmid": "27654000",
+    "doi": "10.1227/NEU.0000000000001432",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Decompressive craniectomy chapter replaced by the 2020 living update (btf-dc-update-2020).",
+        "A 5th edition was announced as in development; none found as of Dec 2026. Recheck braintrauma.org.",
+        "Official URL found by web search but not opened (network blocked page fetch); confirm the link works."
+      ]
+    }
+  },
+  {
+    "id": "btf-dc-update-2020",
+    "title": "Guidelines for the Management of Severe TBI: 2020 Update of the Decompressive Craniectomy Recommendations",
+    "org": "Brain Trauma Foundation",
+    "year": 2020,
+    "region": "US",
+    "category": "trauma",
+    "topics": [
+      "severe tbi",
+      "decompressive craniectomy",
+      "rescueicp",
+      "decra"
+    ],
+    "summary": "Living-guideline update of the BTF 4th edition craniectomy chapter, incorporating RESCUEicp and 12-month DECRA results.",
+    "keyPoints": [
+      "Secondary craniectomy for late refractory ICP rise is recommended to improve survival and favourable outcome.",
+      "Secondary bifrontal craniectomy for early refractory ICP rise is not recommended to improve mortality or favourable outcome.",
+      "A large frontotemporoparietal flap (at least 12 x 15 cm or 15 cm diameter) is preferred over a small one.",
+      "Counsel families that lower mortality may come with more survivors with severe disability."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyaa278",
+    "pmid": "32761068",
+    "doi": "10.1093/neuros/nyaa278",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "btf-peds-tbi-2019",
+    "title": "Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, 3rd Edition",
+    "org": "Brain Trauma Foundation",
+    "year": 2019,
+    "region": "US",
+    "category": "trauma",
+    "topics": [
+      "pediatric tbi",
+      "severe tbi",
+      "icp",
+      "hypertonic saline"
+    ],
+    "summary": "Update of the BTF paediatric severe TBI guidelines, with recommendations on monitoring, thresholds and treatments plus a consensus-based management algorithm.",
+    "keyPoints": [
+      "ICP monitoring is suggested; treatment is suggested for ICP above 20 mmHg.",
+      "Hypertonic saline (bolus 3%, or infusion) is suggested for intracranial hypertension; 23.4% boluses may be used for refractory ICP.",
+      "A minimum CPP of 40 mmHg is suggested, with an age-dependent target of about 40-50 mmHg.",
+      "Avoid prophylactic severe hyperventilation (PaCO2 below 30 mmHg) in the first 48 hours.",
+      "Corticosteroids are not suggested to improve outcome or lower ICP; prophylactic moderate hypothermia is not recommended over normothermia."
+    ],
+    "url": "https://doi.org/10.1097/PCC.0000000000001735",
+    "pmid": "30829890",
+    "doi": "10.1097/PCC.0000000000001735",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "sibicc-icp-2019",
+    "title": "A management algorithm for patients with ICP monitoring: the Seattle International Severe TBI Consensus Conference (SIBICC)",
+    "org": "SIBICC (international expert panel)",
+    "year": 2019,
+    "region": "INT",
+    "category": "trauma",
+    "topics": [
+      "severe tbi",
+      "icp",
+      "tiered algorithm",
+      "consensus"
+    ],
+    "summary": "Delphi consensus algorithm for adult severe TBI managed with an ICP monitor alone, filling the gap left by the evidence-only BTF guidelines.",
+    "keyPoints": [
+      "Lists fundamental baseline interventions for all monitored patients and a set of treatments that should not be used.",
+      "Elevated ICP is treated in three tiers of escalating risk; options within a tier are considered equivalent.",
+      "A MAP challenge can be used to assess autoregulation and individualise CPP management.",
+      "Includes guidance on recognising and acting on critical neuroworsening.",
+      "Provides heatmaps for ICP monitor removal and for sedation holidays."
+    ],
+    "url": "https://doi.org/10.1007/s00134-019-05805-9",
+    "pmid": "31659383",
+    "doi": "10.1007/s00134-019-05805-9",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Companion SIBICC algorithm for combined PbtO2 and ICP monitoring: PMID 31965267 (Chesnut 2020)."
+      ]
+    }
+  },
+  {
+    "id": "milan-icp-consensus-2014",
+    "title": "Clinical applications of intracranial pressure monitoring in TBI: report of the Milan consensus conference",
+    "org": "Milan Consensus Conference (neurosurgeons and neurointensivists)",
+    "year": 2014,
+    "region": "IT",
+    "category": "trauma",
+    "topics": [
+      "severe tbi",
+      "icp monitoring",
+      "indications",
+      "consensus"
+    ],
+    "summary": "Expert consensus (Milan, 2013) on practical indications for ICP monitoring in adult severe TBI.",
+    "keyPoints": [
+      "In comatose TBI patients with a normal CT scan, ICP monitoring is not indicated.",
+      "Monitoring is indicated in comatose patients with contusions when stopping sedation for neurological checks is unsafe or the exam is unreliable; place the probe on the side of the larger contusion.",
+      "ICP monitoring is generally advised after secondary decompressive craniectomy to judge its effect and guide further therapy.",
+      "After evacuation of an acute supratentorial haematoma, consider monitoring in salvageable patients at higher risk of intracranial hypertension."
+    ],
+    "url": "https://doi.org/10.1007/s00701-014-2127-4",
+    "pmid": "24849391",
+    "doi": "10.1007/s00701-014-2127-4",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Expert consensus without systematic review; Italian-led meeting, region set to IT."
+      ]
+    }
+  },
+  {
+    "id": "nice-head-injury-ng232-2023",
+    "title": "Head injury: assessment and early management (NG232)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2023,
+    "region": "UK",
+    "category": "trauma",
+    "topics": [
+      "head injury",
+      "ct imaging",
+      "mild tbi",
+      "cervical spine",
+      "tranexamic acid"
+    ],
+    "summary": "UK guideline on pre-hospital and emergency department assessment, imaging, transfer and discharge of adults and children with head injury. Replaces CG176 (2014).",
+    "keyPoints": [
+      "Adults with defined risk factors (for example focal deficit, more than one vomit, low GCS) need a CT head scan within 1 hour of the risk factor being identified.",
+      "Other risk profiles lead to CT within 8 hours of injury rather than within 1 hour.",
+      "Children have separate criteria; a combination of risk factors or certain single findings triggers CT within 1 hour.",
+      "A provisional written radiology report should be available within 1 hour of the scan.",
+      "Tranexamic acid (2 g IV within 2 hours of injury) may be considered for people aged 16 and over with moderate or severe TBI.",
+      "Separate algorithms cover cervical spine imaging (CT or radiographs depending on age)."
+    ],
+    "url": "https://www.nice.org.uk/guidance/ng232",
+    "pmid": null,
+    "doi": null,
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Key points taken from web search summaries of the NICE algorithms; check exact risk-factor lists against the guideline.",
+        "Official URL found by web search but not opened (network blocked page fetch); confirm the link works.",
+        "No PMID: published on the organisation's website, not indexed in PubMed."
+      ]
+    }
+  },
+  {
+    "id": "scandinavian-mild-tbi-2013",
+    "title": "Scandinavian guidelines for initial management of minimal, mild and moderate head injuries in adults",
+    "org": "Scandinavian Neurotrauma Committee (SNC)",
+    "year": 2013,
+    "region": "EU",
+    "category": "trauma",
+    "topics": [
+      "mild tbi",
+      "moderate tbi",
+      "s100b",
+      "ct decision rule"
+    ],
+    "summary": "Evidence and consensus-based update for adults with GCS 9-15 head injury, stratifying patients by severity and risk factors to decide on CT, admission or discharge.",
+    "keyPoints": [
+      "Patients are stratified as minimal, mild (low, medium, high risk) and moderate head injury.",
+      "In selected low-risk mild injuries, serum S100B below 0.10 ug/L taken within 6 hours can replace CT.",
+      "CT is advised for moderate injury and for mild injury with risk factors such as anticoagulation, seizures or focal deficits.",
+      "Low-risk patients with a normal assessment can be discharged with written instructions."
+    ],
+    "url": "https://doi.org/10.1186/1741-7015-11-50",
+    "pmid": "23432764",
+    "doi": "10.1186/1741-7015-11-50",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Region: Scandinavia (Nordic countries, not all EU); a paediatric Scandinavian guideline (2016) also exists but its PMID was not verified, so it is not included."
+      ]
+    }
+  },
+  {
+    "id": "cdc-peds-mtbi-2018",
+    "title": "CDC Guideline on the Diagnosis and Management of Mild Traumatic Brain Injury Among Children",
+    "org": "Centers for Disease Control and Prevention (CDC)",
+    "year": 2018,
+    "region": "US",
+    "category": "trauma",
+    "topics": [
+      "pediatric",
+      "mild tbi",
+      "concussion",
+      "imaging"
+    ],
+    "summary": "Evidence-based US guideline on diagnosis, prognosis and management of paediatric mild TBI.",
+    "keyPoints": [
+      "Do not routinely perform head CT; use validated clinical decision rules to select children for imaging.",
+      "Skull radiographs are not recommended for diagnosing mild TBI.",
+      "Blood biomarkers are not recommended outside research settings.",
+      "Advise a short period of rest followed by gradual return to activity and school."
+    ],
+    "url": "https://doi.org/10.1001/jamapediatrics.2018.2853",
+    "pmid": "30193284",
+    "doi": "10.1001/jamapediatrics.2018.2853",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "cis-concussion-amsterdam-2023",
+    "title": "Consensus statement on concussion in sport: 6th International Conference on Concussion in Sport (Amsterdam 2022)",
+    "org": "Concussion in Sport Group",
+    "year": 2023,
+    "region": "INT",
+    "category": "trauma",
+    "topics": [
+      "sport-related concussion",
+      "return to sport",
+      "scat6"
+    ],
+    "summary": "International consensus on recognition, assessment and return to learn and sport after sport-related concussion; introduces SCAT6 and SCOAT6.",
+    "keyPoints": [
+      "Use SCAT6 for acute assessment and SCOAT6 for office follow-up.",
+      "Relative rest for the first day or two, then early light aerobic activity, is encouraged.",
+      "Return to learning should come before full return to sport, following a graded strategy.",
+      "Persisting symptoms (beyond about 4 weeks) merit multidisciplinary evaluation."
+    ],
+    "url": "https://doi.org/10.1136/bjsports-2023-106898",
+    "pmid": "37316210",
+    "doi": "10.1136/bjsports-2023-106898",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Check exact timeframes against the full text."
+      ]
+    }
+  },
+  {
+    "id": "wses-tbi-polytrauma-2019",
+    "title": "WSES consensus conference guidelines: monitoring and management of severe adult TBI with polytrauma in the first 24 hours",
+    "org": "World Society of Emergency Surgery (WSES)",
+    "year": 2019,
+    "region": "INT",
+    "category": "trauma",
+    "topics": [
+      "severe tbi",
+      "polytrauma",
+      "haemorrhage",
+      "damage control"
+    ],
+    "summary": "Delphi consensus (16 recommendations) on balancing brain and extracranial priorities in severe TBI with polytrauma during the first 24 hours.",
+    "keyPoints": [
+      "Life-threatening haemorrhage is controlled first, with neurosurgery as soon as possible when needed.",
+      "Targets include systolic BP above about 100 mmHg (or MAP 80 mmHg or more) and avoidance of hypoxaemia and hypocapnia.",
+      "Gives haemoglobin, platelet and coagulation thresholds, with stricter platelet targets when neurosurgery is needed.",
+      "ICP monitoring is advised after emergency extracranial surgery in patients with abnormal CT who cannot be examined."
+    ],
+    "url": "https://doi.org/10.1186/s13017-019-0270-1",
+    "pmid": "31798673",
+    "doi": "10.1186/s13017-019-0270-1",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Numeric thresholds written from memory; check against the 16 published recommendations."
+      ]
+    }
+  },
+  {
+    "id": "sinch-siaarti-icp-dc-2021",
+    "title": "Management of intracranial hypertension following TBI: a best practice proposal for ICP monitoring and decompressive craniectomy (SINch/SIAARTI joint statements)",
+    "org": "Italian Society of Neurosurgery (SINch) TBI Section, endorsed by SIAARTI Neuroanesthesia and Neurocritical Care Study Group",
+    "year": 2021,
+    "region": "IT",
+    "category": "trauma",
+    "topics": [
+      "severe tbi",
+      "icp monitoring",
+      "decompressive craniectomy",
+      "italy"
+    ],
+    "summary": "Italian intersociety best-practice document on ICP monitoring and decompressive craniectomy in severe TBI, surveyed among SINch and SIAARTI members.",
+    "keyPoints": [
+      "Proposes national best practice for ICP monitoring and decompressive craniectomy where trial evidence is limited.",
+      "Recommendations reflect recent consensus conferences attended by both societies.",
+      "Encourages local multidisciplinary protocols on ICP thresholds, drugs, haemostasis and care after craniectomy.",
+      "Includes an overview of multimodal neuromonitoring in severe TBI."
+    ],
+    "url": "https://doi.org/10.23736/S0390-5616.21.05383-2",
+    "pmid": "34184860",
+    "doi": "10.23736/S0390-5616.21.05383-2",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Key points summarise the abstract scope; editor to add the specific recommendations from the full text."
+      ]
+    }
+  },
+  {
+    "id": "uk-csdh-guideline-2024",
+    "title": "Clinical practice guidelines for the care of patients with a chronic subdural haematoma: multidisciplinary recommendations from presentation to recovery",
+    "org": "UK multidisciplinary group, endorsed by SBNS, NACCS, Association of Anaesthetists, BANN, BGS and CPOC",
+    "year": 2024,
+    "region": "UK",
+    "category": "trauma",
+    "topics": [
+      "chronic subdural haematoma",
+      "older adults",
+      "anticoagulation",
+      "perioperative care"
+    ],
+    "summary": "First multidisciplinary guideline for chronic subdural haematoma, with 67 recommendations covering the whole pathway from diagnosis to rehabilitation.",
+    "keyPoints": [
+      "Covers presentation and diagnosis, neurosurgical triage and shared decision-making, and non-operative care.",
+      "Gives perioperative advice including management of anticoagulants and antiplatelets.",
+      "RCT evidence informs recommendations on surgical technique and on corticosteroids.",
+      "Promotes collaborative care between referring hospitals and neurosurgical centres, including rehabilitation."
+    ],
+    "url": "https://doi.org/10.1080/02688697.2024.2413445",
+    "pmid": "39523882",
+    "doi": "10.1080/02688697.2024.2413445",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Published online 2024, print issue Br J Neurosurg 2026;40:94-103.",
+        "Key points from the abstract; add specific recommendations (e.g. drain use, steroids) from the full text."
+      ]
+    }
+  },
+  {
+    "id": "aha-sah-2023",
+    "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
+    "org": "American Heart Association / American Stroke Association",
+    "year": 2023,
+    "region": "US",
+    "category": "vascular",
+    "topics": [
+      "aneurysmal sah",
+      "aneurysm repair",
+      "delayed cerebral ischaemia",
+      "nimodipine"
+    ],
+    "summary": "Comprehensive AHA/ASA guideline on aSAH from systems of care to rehabilitation. Replaces the 2012 guideline.",
+    "keyPoints": [
+      "Treat aSAH in high-volume centres with neurocritical care and both endovascular and surgical expertise.",
+      "Secure the ruptured aneurysm as early as feasible, preferably within 24 hours.",
+      "When an aneurysm suits both options, coiling is favoured to improve functional outcome; aim for complete obliteration.",
+      "Oral nimodipine is advised; prophylactic hypervolaemia or induced hypertension is not.",
+      "Tranexamic acid before repair does not improve functional outcome; routine prophylactic phenytoin is not advised."
+    ],
+    "url": "https://doi.org/10.1161/STR.0000000000000436",
+    "pmid": "37212182",
+    "doi": "10.1161/STR.0000000000000436",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Supersedes the 2012 AHA/ASA guideline (PMID 22556195, not listed separately)."
+      ]
+    }
+  },
+  {
+    "id": "eso-eans-esmint-sah-2026",
+    "title": "ESO, EANS and ESMINT guideline on aneurysmal subarachnoid haemorrhage",
+    "org": "European Stroke Organisation / European Association of Neurosurgical Societies / European Society for Minimally Invasive Neurological Therapy",
+    "year": 2026,
+    "region": "EU",
+    "category": "vascular",
+    "topics": [
+      "aneurysmal sah",
+      "coiling",
+      "clipping",
+      "nimodipine",
+      "neurocritical care"
+    ],
+    "summary": "GRADE-based European guideline on aSAH with recommendations and 37 expert consensus statements. Replaces the ESO 2013 guideline.",
+    "keyPoints": [
+      "Give oral nimodipine.",
+      "In good-grade patients whose aneurysm suits both, coiling is preferred over clipping.",
+      "Routine antifibrinolytics before aneurysm repair are not advised; nor are tirilazad, statins, magnesium or endothelin antagonists.",
+      "Consensus: treat in a dedicated neuro-ICU in centres seeing at least about 70 aSAH cases per year (35 in remote areas).",
+      "Consensus: secure the ruptured aneurysm within 24 hours when the most expert team is available."
+    ],
+    "url": "https://doi.org/10.1093/esj/aakag043",
+    "pmid": "42095754",
+    "doi": "10.1093/esj/aakag043",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Very recent (May 2026); a published letter (PMID 43111234) disputes how ISAT data were handled, with an author reply (PMID 43111236)."
+      ]
+    }
+  },
+  {
+    "id": "eso-sah-2013",
+    "title": "European Stroke Organization guidelines for the management of intracranial aneurysms and subarachnoid haemorrhage",
+    "org": "European Stroke Organisation (ESO)",
+    "year": 2013,
+    "region": "EU",
+    "category": "vascular",
+    "topics": [
+      "aneurysmal sah",
+      "intracranial aneurysm"
+    ],
+    "summary": "Former European guideline on diagnosis and treatment of aneurysms and aSAH.",
+    "keyPoints": [
+      "Recommended early aneurysm occlusion and treatment in experienced centres.",
+      "Supported oral nimodipine to prevent delayed ischaemic events.",
+      "Choice of coiling or clipping was to be made by an interdisciplinary team.",
+      "Replaced by the 2026 ESO/EANS/ESMINT guideline."
+    ],
+    "url": "https://doi.org/10.1159/000346087",
+    "pmid": "23406828",
+    "doi": "10.1159/000346087",
+    "status": "superseded",
+    "supersededBy": "eso-eans-esmint-sah-2026",
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "siaarti-sah-hub-2022",
+    "title": "Early management of aSAH in a hospital with neurosurgical/neuroendovascular facilities: SIAARTI consensus (Parts 1 and 2)",
+    "org": "Italian Society of Anaesthesia, Analgesia, Resuscitation and Intensive Care (SIAARTI)",
+    "year": 2022,
+    "region": "IT",
+    "category": "vascular",
+    "topics": [
+      "aneurysmal sah",
+      "neurocritical care",
+      "italy",
+      "consensus"
+    ],
+    "summary": "Two-part Delphi consensus from a multidisciplinary Italian panel on managing aSAH in referral centres, before (Part 1) and after (Part 2) aneurysm securing.",
+    "keyPoints": [
+      "Part 1: 18 strong recommendations for care from admission to aneurysm securing.",
+      "Part 2: 30 recommendations for care after aneurysm treatment.",
+      "Panel combined anaesthesia and intensive care, neurosurgery and interventional neuroradiology.",
+      "Intended to support, not mandate, clinical decisions."
+    ],
+    "url": "https://doi.org/10.1186/s44158-022-00042-x",
+    "pmid": "37386557",
+    "doi": "10.1186/s44158-022-00042-x",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Part 2 is a separate paper: PMID 37386571, doi 10.1186/s44158-022-00049-4.",
+        "Key points summarise the abstract scope; add specific recommendations from the full text."
+      ]
+    }
+  },
+  {
+    "id": "siaarti-sah-spoke-2021",
+    "title": "Early management of aSAH in a hospital without neurosurgical/neuroendovascular facilities: SIAARTI consensus",
+    "org": "Italian Society of Anaesthesia, Analgesia, Resuscitation and Intensive Care (SIAARTI)",
+    "year": 2021,
+    "region": "IT",
+    "category": "vascular",
+    "topics": [
+      "aneurysmal sah",
+      "transfer",
+      "spoke hospital",
+      "italy"
+    ],
+    "summary": "Delphi consensus on initial stabilisation and transfer of aSAH patients presenting to hospitals without neurosurgery.",
+    "keyPoints": [
+      "Addresses immediate management in non-specialist hospitals and early transfer to a specialist centre.",
+      "13 recommendations (11 strong, 2 weak) agreed by a 19-member multidisciplinary panel.",
+      "Fills a gap not well covered by international guidelines."
+    ],
+    "url": "https://doi.org/10.1186/s44158-021-00012-9",
+    "pmid": "37386668",
+    "doi": "10.1186/s44158-021-00012-9",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Key points summarise the abstract scope; add specific recommendations from the full text."
+      ]
+    }
+  },
+  {
+    "id": "aha-uia-2015",
+    "title": "Guidelines for the Management of Patients With Unruptured Intracranial Aneurysms",
+    "org": "American Heart Association / American Stroke Association",
+    "year": 2015,
+    "region": "US",
+    "category": "vascular",
+    "topics": [
+      "unruptured aneurysm",
+      "screening",
+      "follow-up imaging"
+    ],
+    "summary": "AHA/ASA guideline on natural history, screening, treatment and follow-up of unruptured intracranial aneurysms.",
+    "keyPoints": [
+      "Weigh size, location, growth, age, prior SAH, family history, multiplicity and patient factors when deciding on treatment.",
+      "Advise smoking cessation and blood pressure control.",
+      "Treat in high-volume centres; choose coiling or clipping individually.",
+      "Observed aneurysms should have serial imaging follow-up.",
+      "Screening may be considered for people with two or more affected first-degree relatives."
+    ],
+    "url": "https://doi.org/10.1161/STR.0000000000000070",
+    "pmid": "26089327",
+    "doi": "10.1161/STR.0000000000000070",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "No newer AHA guideline on UIA found (Dec 2026); confirm still current."
+      ]
+    }
+  },
+  {
+    "id": "eso-uia-2022",
+    "title": "European Stroke Organisation (ESO) guidelines on management of unruptured intracranial aneurysms",
+    "org": "European Stroke Organisation (ESO)",
+    "year": 2022,
+    "region": "EU",
+    "category": "vascular",
+    "topics": [
+      "unruptured aneurysm",
+      "preventive occlusion",
+      "flow diverter"
+    ],
+    "summary": "GRADE-based ESO guideline on whether and how to treat or follow unruptured aneurysms, with 15 expert consensus statements. All recommendations rest on very low evidence.",
+    "keyPoints": [
+      "Suggest preventive occlusion when the estimated 5-year rupture risk exceeds the treatment risk.",
+      "No general preference for endovascular over microsurgical repair; flow diverters only when no other low-risk option exists.",
+      "For observed aneurysms: imaging surveillance, smoking cessation and hypertension treatment, but no statins or aspirin to prevent rupture.",
+      "Consensus: assess in multidisciplinary centres seeing over 100 UIA patients a year and treat where each operator does over 30 aneurysms a year."
+    ],
+    "url": "https://doi.org/10.1177/23969873221099736",
+    "pmid": "36082246",
+    "doi": "10.1177/23969873221099736",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "aha-ich-2022",
+    "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+    "org": "American Heart Association / American Stroke Association",
+    "year": 2022,
+    "region": "US",
+    "category": "vascular",
+    "topics": [
+      "intracerebral haemorrhage",
+      "blood pressure",
+      "anticoagulant reversal",
+      "surgery"
+    ],
+    "summary": "AHA/ASA guideline on spontaneous ICH from diagnosis to recovery. Replaces the 2015 guideline (PMID 26022637).",
+    "keyPoints": [
+      "In mild to moderate ICH with SBP 150-220 mmHg, lowering to about 140 mmHg is reasonable; avoid dropping below 130 mmHg.",
+      "Reverse anticoagulation quickly: 4F-PCC for warfarin, andexanet or PCC for factor Xa inhibitors, idarucizumab for dabigatran.",
+      "Platelet transfusion may be harmful in antiplatelet-associated ICH without planned surgery.",
+      "Cerebellar ICH with deterioration, brainstem compression, hydrocephalus or volume of 15 mL or more warrants prompt evacuation.",
+      "Minimally invasive evacuation of moderate supratentorial ICH may lower mortality; functional benefit is uncertain.",
+      "Prophylactic antiseizure drugs are not advised."
+    ],
+    "url": "https://doi.org/10.1161/STR.0000000000000407",
+    "pmid": "35579034",
+    "doi": "10.1161/STR.0000000000000407",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "eso-eans-ich-2025",
+    "title": "ESO and EANS guideline on stroke due to spontaneous intracerebral haemorrhage",
+    "org": "European Stroke Organisation / European Association of Neurosurgical Societies",
+    "year": 2025,
+    "region": "EU",
+    "category": "vascular",
+    "topics": [
+      "intracerebral haemorrhage",
+      "surgery",
+      "minimally invasive surgery",
+      "care bundle"
+    ],
+    "summary": "GRADE-based update of the 2014 ESO ICH guideline, developed with EANS, addressing 37 PICO questions.",
+    "keyPoints": [
+      "Strong support for organised stroke-unit care and for blood pressure lowering in secondary prevention.",
+      "Weak support for acute BP lowering, craniotomy or minimally invasive surgery for supratentorial ICH, and a care bundle.",
+      "Weak support for evacuating cerebellar ICH over 15 mL and for EVD with intraventricular thrombolysis.",
+      "Weak recommendations against routine rFVIIa, platelet transfusion for antiplatelet ICH and prophylactic antiseizure drugs.",
+      "Advises against blanket limits on treatment in the first 24 hours."
+    ],
+    "url": "https://doi.org/10.1177/23969873251340815",
+    "pmid": "40401775",
+    "doi": "10.1177/23969873251340815",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "A separate 2025 ESO update on blood pressure in ICH and ischaemic stroke exists (PMID 42095756)."
+      ]
+    }
+  },
+  {
+    "id": "eso-ich-2014",
+    "title": "European Stroke Organisation (ESO) guidelines for the management of spontaneous intracerebral hemorrhage",
+    "org": "European Stroke Organisation (ESO)",
+    "year": 2014,
+    "region": "EU",
+    "category": "vascular",
+    "topics": [
+      "intracerebral haemorrhage"
+    ],
+    "summary": "Former European ICH guideline, replaced by the 2025 ESO/EANS guideline.",
+    "keyPoints": [
+      "Covered acute BP lowering, haemostatic therapy, surgery and secondary prevention.",
+      "Based on evidence available up to 2013.",
+      "Replaced by eso-eans-ich-2025."
+    ],
+    "url": "https://doi.org/10.1111/ijs.12309",
+    "pmid": "25156220",
+    "doi": "10.1111/ijs.12309",
+    "status": "superseded",
+    "supersededBy": "eso-eans-ich-2025",
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "ncs-sccm-antithrombotic-reversal-2016",
+    "title": "Guideline for Reversal of Antithrombotics in Intracranial Hemorrhage",
+    "org": "Neurocritical Care Society / Society of Critical Care Medicine",
+    "year": 2016,
+    "region": "US",
+    "category": "critical",
+    "topics": [
+      "anticoagulant reversal",
+      "antiplatelet",
+      "intracranial haemorrhage",
+      "pcc"
+    ],
+    "summary": "GRADE-based reversal strategies for anticoagulants, antiplatelets and thrombolytics in any intracranial haemorrhage (ICH, SAH, SDH, traumatic).",
+    "keyPoints": [
+      "Stop antithrombotics and reverse promptly.",
+      "Warfarin: IV vitamin K plus 4-factor PCC, preferred over plasma.",
+      "Dabigatran: idarucizumab; factor Xa inhibitors: PCC or aPCC (activated charcoal if recent ingestion).",
+      "Heparin: protamine; LMWH: protamine gives partial reversal.",
+      "Antiplatelets: desmopressin may be considered; platelet transfusion mainly for patients going to neurosurgery."
+    ],
+    "url": "https://doi.org/10.1007/s12028-015-0222-x",
+    "pmid": "26714677",
+    "doi": "10.1007/s12028-015-0222-x",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Predates andexanet alfa approval; check for an NCS update."
+      ]
+    }
+  },
+  {
+    "id": "aha-avm-2017",
+    "title": "Management of Brain Arteriovenous Malformations: AHA/ASA Scientific Statement",
+    "org": "American Heart Association / American Stroke Association",
+    "year": 2017,
+    "region": "US",
+    "category": "vascular",
+    "topics": [
+      "avm",
+      "aruba",
+      "radiosurgery",
+      "microsurgery"
+    ],
+    "summary": "Scientific statement (not a formal guideline) reviewing natural history and treatment of brain AVMs, including the ARUBA trial context.",
+    "keyPoints": [
+      "Prior haemorrhage, deep location, deep venous drainage and associated aneurysms raise haemorrhage risk.",
+      "ARUBA favoured medical management for unruptured AVMs at short follow-up, but how far it applies is debated.",
+      "Treatment should be decided by a multidisciplinary team; low-grade lesions often suit microsurgery.",
+      "Radiosurgery obliteration takes years, with residual bleeding risk until then.",
+      "Ruptured AVMs generally warrant treatment."
+    ],
+    "url": "https://doi.org/10.1161/STR.0000000000000134",
+    "pmid": "28642352",
+    "doi": "10.1161/STR.0000000000000134",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Scientific statement rather than graded guideline."
+      ]
+    }
+  },
+  {
+    "id": "aaa-ccm-2017",
+    "title": "Guidelines for the Clinical Management of Cerebral Cavernous Malformations: consensus recommendations",
+    "org": "Angioma Alliance Scientific Advisory Board",
+    "year": 2017,
+    "region": "INT",
+    "category": "vascular",
+    "topics": [
+      "cavernous malformation",
+      "cavernoma",
+      "familial ccm"
+    ],
+    "summary": "Consensus recommendations based on systematic review covering diagnosis, surgery, radiosurgery and genetics of cerebral cavernous malformations.",
+    "keyPoints": [
+      "MRI including susceptibility-weighted or gradient-echo sequences is the diagnostic test of choice.",
+      "Surgery is reasonable for symptomatic, accessible lesions, especially after bleeding.",
+      "Brainstem lesions may be considered for surgery after a second symptomatic bleed.",
+      "Radiosurgery may be considered for symptomatic lesions with prohibitive surgical risk.",
+      "Genetic testing and counselling are advised for familial or multiple lesions."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyx091",
+    "pmid": "28387823",
+    "doi": "10.1093/neuros/nyx091",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Check the statement on antithrombotic use against the full text."
+      ]
+    }
+  },
+  {
+    "id": "aha-cvt-2024",
+    "title": "Diagnosis and Management of Cerebral Venous Thrombosis: AHA Scientific Statement",
+    "org": "American Heart Association",
+    "year": 2024,
+    "region": "US",
+    "category": "vascular",
+    "topics": [
+      "cerebral venous thrombosis",
+      "anticoagulation",
+      "doac"
+    ],
+    "summary": "Updated AHA scientific statement on CVT. Replaces the 2011 AHA/ASA statement (PMID 21293023).",
+    "keyPoints": [
+      "Confirm diagnosis with MR or CT venography.",
+      "Anticoagulate even when there is haemorrhagic venous infarction.",
+      "After initial parenteral anticoagulation, DOACs are a reasonable alternative to warfarin.",
+      "Endovascular therapy is reserved for deterioration despite anticoagulation, not routine use.",
+      "Decompressive craniectomy can be life-saving for large lesions with herniation."
+    ],
+    "url": "https://doi.org/10.1161/STR.0000000000000456",
+    "pmid": "38284265",
+    "doi": "10.1161/STR.0000000000000456",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Scientific statement rather than graded guideline."
+      ]
+    }
+  },
+  {
+    "id": "eso-cvt-2017",
+    "title": "European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis",
+    "org": "European Stroke Organisation (ESO), endorsed by EAN",
+    "year": 2017,
+    "region": "EU",
+    "category": "vascular",
+    "topics": [
+      "cerebral venous thrombosis",
+      "anticoagulation",
+      "decompressive surgery"
+    ],
+    "summary": "GRADE-based European CVT guideline.",
+    "keyPoints": [
+      "LMWH is preferred to unfractionated heparin in the acute phase.",
+      "Oral anticoagulation for 3-12 months; DOACs were not yet recommended at the time.",
+      "Decompressive surgery for parenchymal lesions with impending herniation.",
+      "Steroids are not advised; antiseizure prophylaxis is not advised without seizures; evidence for endovascular treatment is insufficient."
+    ],
+    "url": "https://doi.org/10.1111/ene.13381",
+    "pmid": "28833980",
+    "doi": "10.1111/ene.13381",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "DOAC advice predates ACTION-CVT and RE-SPECT CVT; check for an ESO update."
+      ]
+    }
+  },
+  {
+    "id": "eso-moyamoya-2023",
+    "title": "European Stroke Organisation (ESO) Guidelines on Moyamoya Angiopathy",
+    "org": "European Stroke Organisation (ESO), endorsed by VASCERN",
+    "year": 2023,
+    "region": "EU",
+    "category": "vascular",
+    "topics": [
+      "moyamoya",
+      "revascularisation",
+      "bypass"
+    ],
+    "summary": "First European guideline on moyamoya angiopathy, covering surgery, antiplatelets, haemodynamic work-up and genetics.",
+    "keyPoints": [
+      "Direct bypass is recommended for adults with haemorrhagic presentation.",
+      "For ischaemic adults and children with haemodynamic impairment, direct or combined revascularisation is suggested over indirect, 6-12 weeks after the last event.",
+      "Consensus favours long-term antiplatelet therapy in non-haemorrhagic disease.",
+      "Pre- and postoperative haemodynamic and posterior circulation assessment is useful.",
+      "Systematic RNF213 variant screening is not recommended on current data."
+    ],
+    "url": "https://doi.org/10.1177/23969873221144089",
+    "pmid": "37021176",
+    "doi": "10.1177/23969873221144089",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "eano-glioma-2021",
+    "title": "EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood",
+    "org": "European Association of Neuro-Oncology (EANO)",
+    "year": 2021,
+    "region": "EU",
+    "category": "oncology",
+    "topics": [
+      "diffuse glioma",
+      "glioblastoma",
+      "idh",
+      "who cns5"
+    ],
+    "summary": "EANO guideline aligned with the WHO CNS5 classification for adult diffuse gliomas. Replaces the 2017 EANO glioma guideline (PMID 28483413).",
+    "keyPoints": [
+      "Diagnosis integrates histology with molecular markers (IDH, 1p/19q, CDKN2A/B, TERT, EGFR, +7/-10).",
+      "Maximal safe resection is the first step whenever feasible.",
+      "IDH-wildtype glioblastoma: radiotherapy with concomitant and adjuvant temozolomide; shorter radiotherapy courses for older patients, guided by MGMT status.",
+      "IDH-mutant 1p/19q-codeleted oligodendroglioma: radiotherapy followed by PCV (or temozolomide).",
+      "IDH-mutant astrocytoma: radiotherapy followed by temozolomide; watch-and-wait for selected low-risk grade 2 tumours."
+    ],
+    "url": "https://doi.org/10.1038/s41571-020-00447-z",
+    "pmid": "33293629",
+    "doi": "10.1038/s41571-020-00447-z",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Related EANO molecular-testing guidance updated 2023/2025 (PMIDs 36632791, 39387386)."
+      ]
+    }
+  },
+  {
+    "id": "asco-sno-glioma-2022",
+    "title": "Therapy for Diffuse Astrocytic and Oligodendroglial Tumors in Adults: ASCO-SNO Guideline",
+    "org": "American Society of Clinical Oncology / Society for Neuro-Oncology",
+    "year": 2022,
+    "region": "US",
+    "category": "oncology",
+    "topics": [
+      "glioma",
+      "glioblastoma",
+      "temozolomide",
+      "pcv"
+    ],
+    "summary": "Joint ASCO-SNO recommendations on postoperative therapy for adult diffuse gliomas classified by molecular features.",
+    "keyPoints": [
+      "Glioblastoma: radiotherapy with concurrent and adjuvant temozolomide; tumour-treating fields may be offered.",
+      "Older or frail patients: hypofractionated radiotherapy with or without temozolomide; temozolomide alone is an option when MGMT is methylated.",
+      "Grade 3 IDH-mutant astrocytoma: radiotherapy followed by adjuvant temozolomide.",
+      "Oligodendroglioma: radiotherapy plus PCV chemotherapy.",
+      "Higher-risk grade 2 gliomas: radiotherapy plus chemotherapy rather than observation."
+    ],
+    "url": "https://doi.org/10.1200/JCO.21.02036",
+    "pmid": "34898238",
+    "doi": "10.1200/JCO.21.02036",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Predates vorasidenib (INDIGO) approval; check for ASCO-SNO rapid updates."
+      ]
+    }
+  },
+  {
+    "id": "nccn-cns-cancers",
+    "title": "NCCN Clinical Practice Guidelines in Oncology: Central Nervous System Cancers",
+    "org": "National Comprehensive Cancer Network (NCCN)",
+    "year": 2026,
+    "region": "US",
+    "category": "oncology",
+    "topics": [
+      "glioma",
+      "brain metastases",
+      "meningioma",
+      "pcnsl",
+      "spinal tumours"
+    ],
+    "summary": "Continuously updated US consensus guideline covering adult gliomas, metastases, meningiomas, PCNSL and other CNS tumours. Free registration required.",
+    "keyPoints": [
+      "Updated several times a year; always check the current version number.",
+      "Algorithms are organised by tumour type, with molecular-marker-based pathways for gliomas.",
+      "Covers surgery, radiotherapy, systemic therapy and imaging follow-up schedules.",
+      "Use as a reference; local and European guidance (EANO) may differ."
+    ],
+    "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1425",
+    "pmid": null,
+    "doi": null,
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Year set to 2026 for the current living version; version number not verified.",
+        "URL not checked (network); confirm the guideline id on nccn.org.",
+        "No PMID: published on the organisation's website, not indexed in PubMed."
+      ]
+    }
+  },
+  {
+    "id": "sinch-aino-sin-lgg-2020",
+    "title": "Italian consensus and recommendations on diagnosis and treatment of low-grade gliomas (SINch/AINO/SIN)",
+    "org": "Italian Society of Neurosurgery (SINch) / Italian Association of Neuro-Oncology (AINO) / Italian Society of Neurology (SIN)",
+    "year": 2020,
+    "region": "IT",
+    "category": "oncology",
+    "topics": [
+      "low-grade glioma",
+      "italy",
+      "awake surgery",
+      "intersociety"
+    ],
+    "summary": "Italian intersociety task force recommendations on diagnosis, surgery, adjuvant therapy, supportive care and follow-up of low-grade gliomas.",
+    "keyPoints": [
+      "Multidisciplinary task force divided into diagnosis, surgery, adjuvant treatment, supportive care and follow-up.",
+      "Covers the whole patient pathway along the disease course.",
+      "Evidence-based guidance tailored to the Italian setting."
+    ],
+    "url": "https://doi.org/10.23736/S0390-5616.20.04982-6",
+    "pmid": "32347684",
+    "doi": "10.23736/S0390-5616.20.04982-6",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Predates WHO CNS5 (2021); check terminology.",
+        "Key points summarise the abstract scope; add specific recommendations from the full text."
+      ]
+    }
+  },
+  {
+    "id": "eano-meningioma-2021",
+    "title": "EANO guideline on the diagnosis and management of meningiomas",
+    "org": "European Association of Neuro-Oncology (EANO)",
+    "year": 2021,
+    "region": "EU",
+    "category": "oncology",
+    "topics": [
+      "meningioma",
+      "radiosurgery",
+      "watch and scan"
+    ],
+    "summary": "Updated EANO recommendations on diagnosis and treatment of meningioma, including emerging molecular profiling.",
+    "keyPoints": [
+      "MRI usually gives a provisional diagnosis; many incidental lesions can be followed with serial imaging.",
+      "Surgery aims for gross total resection including involved dura, which is often curative.",
+      "Radiosurgery or fractionated radiotherapy for inoperable or recurrent tumours when size and location allow.",
+      "Molecular profiling (gene panels, methylation) is emerging; systemic and radionuclide therapies remain experimental."
+    ],
+    "url": "https://doi.org/10.1093/neuonc/noab150",
+    "pmid": "34181733",
+    "doi": "10.1093/neuonc/noab150",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Predates WHO CNS5 molecular grading criteria (CDKN2A/B, TERT); check for an EANO update."
+      ]
+    }
+  },
+  {
+    "id": "eano-esmo-brain-mets-2021",
+    "title": "EANO-ESMO Clinical Practice Guidelines for patients with brain metastasis from solid tumours",
+    "org": "European Association of Neuro-Oncology / European Society for Medical Oncology",
+    "year": 2021,
+    "region": "EU",
+    "category": "oncology",
+    "topics": [
+      "brain metastases",
+      "radiosurgery",
+      "whole-brain radiotherapy",
+      "targeted therapy"
+    ],
+    "summary": "Joint European guideline on diagnosis, treatment and follow-up of brain metastases.",
+    "keyPoints": [
+      "Contrast MRI is the standard for diagnosis and follow-up.",
+      "Surgery for large, symptomatic lesions or when tissue is needed; follow with radiotherapy to the cavity.",
+      "Radiosurgery is preferred for limited numbers of metastases; if whole-brain radiotherapy is used, consider hippocampal avoidance and memantine.",
+      "CNS-active systemic therapy may come first in selected asymptomatic patients.",
+      "Use steroids only for symptomatic oedema, at the lowest effective dose; no antiseizure prophylaxis."
+    ],
+    "url": "https://doi.org/10.1016/j.annonc.2021.07.016",
+    "pmid": "34364998",
+    "doi": "10.1016/j.annonc.2021.07.016",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "asco-sno-astro-brain-mets-2022",
+    "title": "Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline",
+    "org": "American Society of Clinical Oncology / Society for Neuro-Oncology / American Society for Radiation Oncology",
+    "year": 2022,
+    "region": "US",
+    "category": "oncology",
+    "topics": [
+      "brain metastases",
+      "radiosurgery",
+      "systemic therapy"
+    ],
+    "summary": "Joint North American guideline on surgery, radiotherapy and systemic therapy for brain metastases.",
+    "keyPoints": [
+      "Offer surgery for large tumours with mass effect.",
+      "Radiosurgery alone is advised for 1-4 unresected metastases (small-cell lung cancer excluded) and for resection cavities.",
+      "When whole-brain radiotherapy is used, add memantine and hippocampal avoidance if feasible.",
+      "In selected asymptomatic patients (e.g. EGFR/ALK lung cancer, melanoma on combined immunotherapy), CNS-active systemic therapy may be offered with local therapy deferred."
+    ],
+    "url": "https://doi.org/10.1200/JCO.21.02314",
+    "pmid": "34932393",
+    "doi": "10.1200/JCO.21.02314",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Online Dec 2021, print 2022."
+      ]
+    }
+  },
+  {
+    "id": "cns-brain-mets-surgery-2019",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines on the Role of Surgery in the Management of Adults With Metastatic Brain Tumors",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2019,
+    "region": "US",
+    "category": "oncology",
+    "topics": [
+      "brain metastases",
+      "surgery",
+      "resection"
+    ],
+    "summary": "Update of the CNS brain metastases surgery chapter.",
+    "keyPoints": [
+      "Surgery plus postoperative radiotherapy is favoured over radiotherapy alone for a single accessible metastasis.",
+      "En bloc resection may be preferred over piecemeal to reduce leptomeningeal spread.",
+      "Surgery may be considered for selected patients with multiple metastases, e.g. for a symptomatic dominant lesion."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyy542",
+    "pmid": "30629227",
+    "doi": "10.1093/neuros/nyy542",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Evidence levels written from memory; check against the full chapter."
+      ]
+    }
+  },
+  {
+    "id": "cns-brain-mets-steroids-2019",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines on the Role of Steroids in the Treatment of Adults With Metastatic Brain Tumors",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2019,
+    "region": "US",
+    "category": "oncology",
+    "topics": [
+      "steroids",
+      "dexamethasone",
+      "brain metastases",
+      "peritumoral oedema"
+    ],
+    "summary": "Update of the CNS guideline on corticosteroid use in brain metastases.",
+    "keyPoints": [
+      "Not enough evidence to give steroids to asymptomatic patients without mass effect.",
+      "Mild symptoms from mass effect: temporary dexamethasone at about 4-8 mg/day.",
+      "Severe symptoms: 16 mg/day or more.",
+      "Dexamethasone is the preferred agent; taper over about 2 weeks where possible."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyy546",
+    "pmid": "30629207",
+    "doi": "10.1093/neuros/nyy546",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Doses written from memory; check against the full chapter."
+      ]
+    }
+  },
+  {
+    "id": "eano-pcnsl-2023",
+    "title": "EANO guidelines for treatment of primary central nervous system lymphoma (PCNSL)",
+    "org": "European Association of Neuro-Oncology (EANO)",
+    "year": 2023,
+    "region": "EU",
+    "category": "oncology",
+    "topics": [
+      "pcnsl",
+      "lymphoma",
+      "methotrexate",
+      "autologous stem cell transplant"
+    ],
+    "summary": "Update of the 2015 EANO PCNSL guideline (PMID 26149884), adding immunosuppressed patients and primary ocular lymphoma.",
+    "keyPoints": [
+      "Stronger evidence supports consolidation with autologous stem cell transplant in first-line treatment of fit patients.",
+      "Prospectively tested chemotherapy combinations exist for both younger and older patients.",
+      "The role of rituximab is clarified, though data remain inconclusive.",
+      "Adds specific guidance for immunosuppressed patients and intraocular lymphoma.",
+      "Neurosurgical role: stereotactic biopsy for diagnosis, ideally before corticosteroids."
+    ],
+    "url": "https://doi.org/10.1093/neuonc/noac196",
+    "pmid": "35953526",
+    "doi": "10.1093/neuonc/noac196",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Last key point (biopsy before steroids) is standard practice; confirm wording in full text."
+      ]
+    }
+  },
+  {
+    "id": "sno-eano-seizure-prophylaxis-2021",
+    "title": "SNO and EANO practice guideline update: Anticonvulsant prophylaxis in patients with newly diagnosed brain tumors",
+    "org": "Society for Neuro-Oncology / European Association of Neuro-Oncology",
+    "year": 2021,
+    "region": "INT",
+    "category": "oncology",
+    "topics": [
+      "seizure prophylaxis",
+      "antiseizure medication",
+      "brain tumour",
+      "perioperative"
+    ],
+    "summary": "Updated guideline on antiseizure prophylaxis in seizure-naive patients with newly diagnosed brain tumours.",
+    "keyPoints": [
+      "Do not use antiseizure prophylaxis in seizure-naive patients with brain tumours.",
+      "Evidence on perioperative prophylaxis is insufficient to recommend for or against it.",
+      "If used around surgery, stop or taper the drug after the first postoperative week in seizure-free patients.",
+      "If prophylaxis is chosen, levetiracetam is preferred to phenytoin."
+    ],
+    "url": "https://doi.org/10.1093/neuonc/noab152",
+    "pmid": "34174071",
+    "doi": "10.1093/neuonc/noab152",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Perioperative and drug-choice points written from memory; check against the full text."
+      ]
+    }
+  },
+  {
+    "id": "eano-vs-2020",
+    "title": "EANO guideline on the diagnosis and treatment of vestibular schwannoma",
+    "org": "European Association of Neuro-Oncology (EANO)",
+    "year": 2020,
+    "region": "EU",
+    "category": "skullbase",
+    "topics": [
+      "vestibular schwannoma",
+      "radiosurgery",
+      "wait and scan",
+      "nf2"
+    ],
+    "summary": "European guideline on diagnosis and treatment of sporadic and NF2-associated vestibular schwannoma.",
+    "keyPoints": [
+      "Diagnose with contrast MRI and audiometry.",
+      "Small asymptomatic tumours can be observed with serial MRI.",
+      "Large tumours compressing the brainstem need microsurgery, with nerve function preservation a key goal.",
+      "Radiosurgery is an option for small to medium growing tumours.",
+      "NF2-related tumours should be managed in specialist centres; bevacizumab is an option for growing tumours."
+    ],
+    "url": "https://doi.org/10.1093/neuonc/noz153",
+    "pmid": "31504802",
+    "doi": "10.1093/neuonc/noz153",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "cns-vs-2018",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines on the Treatment of Adults With Vestibular Schwannomas: Executive Summary",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2018,
+    "region": "US",
+    "category": "skullbase",
+    "topics": [
+      "vestibular schwannoma",
+      "hearing preservation",
+      "radiosurgery",
+      "surgery"
+    ],
+    "summary": "Executive summary of CNS guideline chapters on audiological assessment, imaging, observation, radiosurgery, radiotherapy, surgery, steroids and NF2.",
+    "keyPoints": [
+      "Separate chapters cover hearing assessment, imaging, observation, radiosurgery, fractionated radiotherapy, surgery and NF2.",
+      "For radiosurgery, a marginal dose of 13 Gy or less is advised to help preserve hearing.",
+      "Surgical approach choice depends on tumour size and hearing goals.",
+      "Evidence is largely Class III, so most recommendations are Level 3."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyx586",
+    "pmid": "29309649",
+    "doi": "10.1093/neuros/nyx586",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Radiosurgery dose point written from memory; check against the radiosurgery chapter."
+      ]
+    }
+  },
+  {
+    "id": "cns-nfpa-2016",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines on the Management of Patients With Nonfunctioning Pituitary Adenomas: Executive Summary",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2016,
+    "region": "US",
+    "category": "skullbase",
+    "topics": [
+      "pituitary adenoma",
+      "non-functioning",
+      "transsphenoidal surgery"
+    ],
+    "summary": "Executive summary of CNS chapters on imaging, endocrine and visual assessment, surgery, radiotherapy, medical therapy and follow-up for non-functioning adenomas.",
+    "keyPoints": [
+      "Preoperative endocrine, visual field and MRI assessment is advised.",
+      "Surgery is indicated for symptomatic tumours, especially with visual loss; endoscopic and microscopic routes have similar results.",
+      "Radiotherapy or radiosurgery for residual or recurrent growing tumour.",
+      "Long-term imaging and endocrine follow-up is needed."
+    ],
+    "url": "https://doi.org/10.1227/NEU.0000000000001386",
+    "pmid": "27635956",
+    "doi": "10.1227/NEU.0000000000001386",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Key points written from memory; check against the chapters."
+      ]
+    }
+  },
+  {
+    "id": "endo-acromegaly-2014",
+    "title": "Acromegaly: An Endocrine Society Clinical Practice Guideline",
+    "org": "Endocrine Society",
+    "year": 2014,
+    "region": "US",
+    "category": "skullbase",
+    "topics": [
+      "acromegaly",
+      "growth hormone",
+      "igf-1"
+    ],
+    "summary": "Endocrine Society guideline on diagnosis and treatment of acromegaly.",
+    "keyPoints": [
+      "Screen with IGF-1; confirm with lack of GH suppression on oral glucose tolerance test.",
+      "Transsphenoidal surgery is the primary treatment for most patients.",
+      "Medical therapy (somatostatin receptor ligands, pegvisomant) for persistent disease.",
+      "Radiotherapy for residual tumour or disease not controlled by surgery and drugs."
+    ],
+    "url": "https://doi.org/10.1210/jc.2014-2700",
+    "pmid": "25356808",
+    "doi": "10.1210/jc.2014-2700",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Older guideline; Pituitary Society consensus statements (2020-2024) also apply. Check for an Endocrine Society update."
+      ]
+    }
+  },
+  {
+    "id": "endo-cushing-treatment-2015",
+    "title": "Treatment of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline",
+    "org": "Endocrine Society",
+    "year": 2015,
+    "region": "US",
+    "category": "skullbase",
+    "topics": [
+      "cushing",
+      "cushing disease",
+      "transsphenoidal surgery"
+    ],
+    "summary": "Endocrine Society guideline on treating Cushing's syndrome of any cause.",
+    "keyPoints": [
+      "First-line treatment is resection of the primary lesion unless surgery is not possible.",
+      "Second-line options: repeat surgery, radiotherapy or radiosurgery, medical therapy or bilateral adrenalectomy.",
+      "After surgery, monitor for adrenal insufficiency and give glucocorticoid replacement.",
+      "Treat associated conditions (diabetes, hypertension, VTE risk)."
+    ],
+    "url": "https://doi.org/10.1210/jc.2015-1818",
+    "pmid": "26222757",
+    "doi": "10.1210/jc.2015-1818",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "pituitary-cushing-2021",
+    "title": "Consensus on diagnosis and management of Cushing's disease: a guideline update",
+    "org": "Pituitary Society",
+    "year": 2021,
+    "region": "INT",
+    "category": "skullbase",
+    "topics": [
+      "cushing disease",
+      "pituitary surgery",
+      "medical therapy"
+    ],
+    "summary": "Pituitary Society consensus workshop update on screening, diagnosis, surgery, medical and radiation therapy and complications of Cushing's disease.",
+    "keyPoints": [
+      "Provides algorithms for diagnosing Cushing's syndrome and managing Cushing's disease.",
+      "Transsphenoidal surgery by an experienced pituitary surgeon is first-line.",
+      "Gives recommendations on laboratory tests, imaging and treatment choice.",
+      "Medical therapy and radiotherapy are options for persistent or recurrent disease."
+    ],
+    "url": "https://doi.org/10.1016/S2213-8587(21)00235-7",
+    "pmid": "34687601",
+    "doi": "10.1016/S2213-8587(21)00235-7",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "pituitary-prolactinoma-2023",
+    "title": "Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement",
+    "org": "Pituitary Society",
+    "year": 2023,
+    "region": "INT",
+    "category": "skullbase",
+    "topics": [
+      "prolactinoma",
+      "cabergoline",
+      "dopamine agonist",
+      "pituitary surgery"
+    ],
+    "summary": "International consensus on prolactinoma diagnosis and management, including special populations. Newer than the Endocrine Society 2011 hyperprolactinaemia guideline (PMID 21296991).",
+    "keyPoints": [
+      "Dopamine agonists, mainly cabergoline, remain standard first-line therapy.",
+      "Surgery is an option for intolerance or resistance and for selected patients when done by expert surgeons.",
+      "Covers withdrawal of dopamine agonists, pregnancy, children, giant and aggressive tumours.",
+      "Discusses preoperative medical therapy and radiotherapy indications."
+    ],
+    "url": "https://doi.org/10.1038/s41574-023-00886-5",
+    "pmid": "37670148",
+    "doi": "10.1038/s41574-023-00886-5",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Second key point (wider role for surgery) should be checked against the graded recommendations."
+      ]
+    }
+  },
+  {
+    "id": "aospine-dcm-2017",
+    "title": "A Clinical Practice Guideline for the Management of Patients With Degenerative Cervical Myelopathy",
+    "org": "AO Spine / Cervical Spine Research Society",
+    "year": 2017,
+    "region": "INT",
+    "category": "spine",
+    "topics": [
+      "degenerative cervical myelopathy",
+      "surgery",
+      "mjoa"
+    ],
+    "summary": "AO Spine/CSRS guideline on managing mild, moderate and severe DCM and non-myelopathic cord compression.",
+    "keyPoints": [
+      "Surgery is recommended for moderate and severe DCM.",
+      "For mild DCM, offer surgery or a supervised trial of structured rehabilitation; operate if the patient worsens or fails to improve.",
+      "Prophylactic surgery is not suggested for non-myelopathic cord compression without radiculopathy; counsel and follow up.",
+      "Non-myelopathic compression with radiculopathy carries higher risk; offer surgery or close follow-up and rehabilitation."
+    ],
+    "url": "https://doi.org/10.1177/2192568217701914",
+    "pmid": "29164035",
+    "doi": "10.1177/2192568217701914",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "No formal successor found (Dec 2026); check AO Spine for updates."
+      ]
+    }
+  },
+  {
+    "id": "aans-cns-lumbar-fusion-2014",
+    "title": "Guideline update for the performance of fusion procedures for degenerative disease of the lumbar spine",
+    "org": "AANS/CNS Joint Section on Disorders of the Spine and Peripheral Nerves",
+    "year": 2014,
+    "region": "US",
+    "category": "spine",
+    "topics": [
+      "lumbar fusion",
+      "stenosis",
+      "spondylolisthesis",
+      "disc herniation"
+    ],
+    "summary": "Multi-part update (J Neurosurg Spine 2014;21) of the 2005 lumbar fusion guidelines; Part 1 covers methods.",
+    "keyPoints": [
+      "Fusion is not advised routinely after first-time discectomy for disc herniation without instability.",
+      "Fusion is recommended for stenosis with degenerative spondylolisthesis.",
+      "Fusion is not advised for stenosis without spondylolisthesis or instability.",
+      "Fusion is an option for selected patients with disabling low back pain from 1-2 level degeneration after failed conservative care."
+    ],
+    "url": "https://doi.org/10.3171/2014.4.SPINE14257",
+    "pmid": "24980578",
+    "doi": "10.3171/2014.4.SPINE14257",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "PMID is Part 1 (introduction and methodology); recommendations are in Parts 2-17.",
+        "Key points written from memory; check grades against the relevant parts."
+      ]
+    }
+  },
+  {
+    "id": "nass-lumbar-stenosis-2013",
+    "title": "NASS evidence-based clinical guideline for the diagnosis and treatment of degenerative lumbar spinal stenosis (update)",
+    "org": "North American Spine Society (NASS)",
+    "year": 2013,
+    "region": "US",
+    "category": "spine",
+    "topics": [
+      "lumbar stenosis",
+      "decompression",
+      "neurogenic claudication"
+    ],
+    "summary": "NASS guideline on natural history, diagnosis and treatment of degenerative lumbar stenosis.",
+    "keyPoints": [
+      "Many patients with mild to moderate symptoms stay stable over time.",
+      "MRI is the most appropriate non-invasive test to confirm stenosis.",
+      "Decompression is suggested to improve outcomes in moderate to severe symptoms.",
+      "Fusion is not advised for stenosis alone without instability or spondylolisthesis."
+    ],
+    "url": "https://doi.org/10.1016/j.spinee.2012.11.059",
+    "pmid": "23830297",
+    "doi": "10.1016/j.spinee.2012.11.059",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Key points written from memory; check grades."
+      ]
+    }
+  },
+  {
+    "id": "nass-disc-herniation-2014",
+    "title": "NASS evidence-based clinical guideline for the diagnosis and treatment of lumbar disc herniation with radiculopathy",
+    "org": "North American Spine Society (NASS)",
+    "year": 2014,
+    "region": "US",
+    "category": "spine",
+    "topics": [
+      "lumbar disc herniation",
+      "radiculopathy",
+      "discectomy"
+    ],
+    "summary": "NASS guideline on diagnosis and management of lumbar disc herniation with radiculopathy.",
+    "keyPoints": [
+      "MRI is suggested when history and examination point to disc herniation.",
+      "Many patients improve without surgery.",
+      "Discectomy gives faster relief than medical care in patients whose symptoms warrant surgery; earlier surgery is linked to better results.",
+      "Transforaminal epidural steroid injection can give short-term relief."
+    ],
+    "url": "https://doi.org/10.1016/j.spinee.2013.08.003",
+    "pmid": "24239490",
+    "doi": "10.1016/j.spinee.2013.08.003",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Key points written from memory; check grades."
+      ]
+    }
+  },
+  {
+    "id": "nass-spondylolisthesis-2016",
+    "title": "NASS evidence-based clinical guideline for the diagnosis and treatment of degenerative lumbar spondylolisthesis",
+    "org": "North American Spine Society (NASS)",
+    "year": 2016,
+    "region": "US",
+    "category": "spine",
+    "topics": [
+      "degenerative spondylolisthesis",
+      "fusion",
+      "decompression"
+    ],
+    "summary": "Summary review of the NASS degenerative spondylolisthesis guideline (2nd edition).",
+    "keyPoints": [
+      "Decompression with fusion is suggested for symptomatic spondylolisthesis with stenosis.",
+      "Decompression alone may be considered in selected patients.",
+      "Instrumentation improves fusion rates.",
+      "Evidence on comparing fusion techniques is limited."
+    ],
+    "url": "https://doi.org/10.1016/j.spinee.2015.11.055",
+    "pmid": "26681351",
+    "doi": "10.1016/j.spinee.2015.11.055",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Key points written from memory; check grades."
+      ]
+    }
+  },
+  {
+    "id": "nass-cervical-radiculopathy-2011",
+    "title": "NASS evidence-based clinical guideline for the diagnosis and treatment of cervical radiculopathy from degenerative disorders",
+    "org": "North American Spine Society (NASS)",
+    "year": 2011,
+    "region": "US",
+    "category": "spine",
+    "topics": [
+      "cervical radiculopathy",
+      "acdf",
+      "arthroplasty",
+      "foraminotomy"
+    ],
+    "summary": "NASS guideline on degenerative cervical radiculopathy.",
+    "keyPoints": [
+      "Most patients improve without specific treatment.",
+      "MRI is suggested to confirm compressive lesions.",
+      "Surgery gives faster relief than non-operative care.",
+      "ACDF and cervical disc arthroplasty give comparable short-term results; posterior foraminotomy is an option for foraminal disease."
+    ],
+    "url": "https://doi.org/10.1016/j.spinee.2010.10.023",
+    "pmid": "21168100",
+    "doi": "10.1016/j.spinee.2010.10.023",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Older guideline; key points written from memory; check for NASS updates."
+      ]
+    }
+  },
+  {
+    "id": "sinch-lumbar-stenosis-2021",
+    "title": "Degenerative Lumbar Spine Stenosis Consensus Conference: recommendations of the Spinal Section of the Italian Society of Neurosurgery",
+    "org": "Italian Society of Neurosurgery (SINch) Spinal Section",
+    "year": 2021,
+    "region": "IT",
+    "category": "spine",
+    "topics": [
+      "lumbar stenosis",
+      "italy",
+      "minimally invasive surgery",
+      "consensus"
+    ],
+    "summary": "Italian Delphi consensus adapting the WFNS Spine Committee recommendations on degenerative lumbar stenosis.",
+    "keyPoints": [
+      "Tailored multimodal conservative therapy is a reasonable first option for tolerable moderate symptoms.",
+      "Surgery is reserved for patients failing conservative care or with neurological deficits.",
+      "Minimally invasive decompression is equivalent to open decompression, with some advantages.",
+      "Fusion and motion-preserving surgery have only a marginal role without instability."
+    ],
+    "url": "https://doi.org/10.23736/S0390-5616.20.05042-0",
+    "pmid": "32972117",
+    "doi": "10.23736/S0390-5616.20.05042-0",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "eras-lumbar-fusion-2021",
+    "title": "Consensus statement for perioperative care in lumbar spinal fusion: ERAS Society recommendations",
+    "org": "Enhanced Recovery After Surgery (ERAS) Society",
+    "year": 2021,
+    "region": "INT",
+    "category": "spine",
+    "topics": [
+      "eras",
+      "lumbar fusion",
+      "perioperative care",
+      "multimodal analgesia"
+    ],
+    "summary": "ERAS Society evidence-based perioperative care elements for elective lumbar fusion.",
+    "keyPoints": [
+      "Preoperative education, optimisation and smoking cessation.",
+      "Multimodal opioid-sparing analgesia.",
+      "Tranexamic acid and standard antibiotic prophylaxis.",
+      "Early feeding and early mobilisation after surgery."
+    ],
+    "url": "https://doi.org/10.1016/j.spinee.2021.01.001",
+    "pmid": "33444664",
+    "doi": "10.1016/j.spinee.2021.01.001",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "No ERAS Society guideline for craniotomy found (Dec 2026); cranial ERAS protocols are single-centre only.",
+        "Key points written from memory; check the element list."
+      ]
+    }
+  },
+  {
+    "id": "girft-cauda-equina-2023",
+    "title": "National Suspected Cauda Equina Syndrome Pathway",
+    "org": "NHS England Getting It Right First Time (GIRFT), co-badged by BASS, BOA, SBNS and others",
+    "year": 2023,
+    "region": "UK",
+    "category": "spine",
+    "topics": [
+      "cauda equina syndrome",
+      "emergency mri",
+      "referral pathway"
+    ],
+    "summary": "National UK pathway for suspected cauda equina syndrome from community presentation through imaging, surgery and aftercare.",
+    "keyPoints": [
+      "Back or leg pain with recent (under 2 weeks) red-flag symptoms needs emergency referral.",
+      "Assessment includes lower-limb power and sensation.",
+      "Emergency MRI should be available on the day, with prompt transfer for surgery when CES is confirmed.",
+      "Patients with sudden bilateral leg pain but no other red flags need urgent musculoskeletal review."
+    ],
+    "url": "https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf",
+    "pmid": null,
+    "doi": null,
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Key points from web search summaries; check the red-flag list and MRI timing in the pathway document.",
+        "Official URL found by web search but not opened (network blocked page fetch); confirm the link works.",
+        "No PMID: published on the organisation's website, not indexed in PubMed."
+      ]
+    }
+  },
+  {
+    "id": "aospine-sci-2024",
+    "title": "AO Spine/Praxis Clinical Practice Guidelines for the Management of Acute Spinal Cord Injury (2024 update)",
+    "org": "AO Spine / Praxis Spinal Cord Institute",
+    "year": 2024,
+    "region": "INT",
+    "category": "spinetrauma",
+    "topics": [
+      "acute spinal cord injury",
+      "surgical timing",
+      "decompression"
+    ],
+    "summary": "2024 focus issue updating the 2017 AO Spine SCI guideline; the PMID is the timing-of-decompression guideline.",
+    "keyPoints": [
+      "Offer early surgery (within 24 hours of injury) as the preferred option for adults with acute SCI at any level.",
+      "Decompression within 24 hours roughly doubles the chance of improving 2 or more AIS grades at 6 and 12 months.",
+      "No recommendation on ultra-early surgery (under 12 hours) because evidence is inconsistent.",
+      "Other chapters in the focus issue update haemodynamic management and other topics."
+    ],
+    "url": "https://doi.org/10.1177/21925682231181883",
+    "pmid": "38526922",
+    "doi": "10.1177/21925682231181883",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Focus issue introduction: PMID 38526930. Check the haemodynamic (MAP target) chapter before adding MAP values."
+      ]
+    }
+  },
+  {
+    "id": "aospine-sci-2017",
+    "title": "A Clinical Practice Guideline for the Management of Acute Spinal Cord Injury",
+    "org": "AO Spine / Praxis Spinal Cord Institute",
+    "year": 2017,
+    "region": "INT",
+    "category": "spinetrauma",
+    "topics": [
+      "acute spinal cord injury",
+      "methylprednisolone",
+      "thromboprophylaxis"
+    ],
+    "summary": "2017 AO Spine guideline on timing of surgery, methylprednisolone, anticoagulant prophylaxis and rehabilitation in acute SCI; PMID is the introduction.",
+    "keyPoints": [
+      "Early surgery (within 24 hours) should be considered.",
+      "A 24-hour methylprednisolone infusion started within 8 hours may be offered as an option; not beyond 8 hours or for 48 hours.",
+      "Start anticoagulant thromboprophylaxis within 72 hours.",
+      "Timing recommendation updated by aospine-sci-2024."
+    ],
+    "url": "https://doi.org/10.1177/2192568217703387",
+    "pmid": "29164036",
+    "doi": "10.1177/2192568217703387",
+    "status": "superseded",
+    "supersededBy": "aospine-sci-2024",
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Only partly superseded: the 2024 update replaced the timing recommendation; check whether the methylprednisolone advice was re-evaluated."
+      ]
+    }
+  },
+  {
+    "id": "aans-cns-cervical-sci-2013",
+    "title": "Guidelines for the management of acute cervical spine and spinal cord injuries: 2013 update",
+    "org": "AANS/CNS Joint Section on Disorders of the Spine and Peripheral Nerves",
+    "year": 2013,
+    "region": "US",
+    "category": "spinetrauma",
+    "topics": [
+      "cervical spine injury",
+      "spinal cord injury",
+      "clearance",
+      "map"
+    ],
+    "summary": "Summary of the 2013 AANS/CNS guideline update on cervical spine and cord injury (Neurosurgery 2013;72 Suppl 2).",
+    "keyPoints": [
+      "Awake, asymptomatic, non-intoxicated patients with normal exam and no distracting injury can be cleared without imaging.",
+      "High-quality CT is preferred over plain radiographs when imaging is needed.",
+      "Methylprednisolone is not recommended.",
+      "Keep MAP at 85-90 mmHg for the first 7 days after acute cord injury."
+    ],
+    "url": "https://doi.org/10.1227/01.neu.0000430319.32247.7f",
+    "pmid": "23839357",
+    "doi": "10.1227/01.neu.0000430319.32247.7f",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "PubMed lists volume 60 (Clin Neurosurg) for this summary; the full guideline is Neurosurgery 2013;72 Suppl 2."
+      ]
+    }
+  },
+  {
+    "id": "cns-thoracolumbar-trauma-2019",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines on the Evaluation and Treatment of Patients with Thoracolumbar Spine Trauma: Executive Summary",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2019,
+    "region": "US",
+    "category": "spinetrauma",
+    "topics": [
+      "thoracolumbar trauma",
+      "burst fracture",
+      "classification"
+    ],
+    "summary": "Executive summary of CNS chapters on imaging, classification, neurological assessment, surgery and timing for thoracolumbar injuries.",
+    "keyPoints": [
+      "CT is preferred over plain radiographs to screen for thoracolumbar injury.",
+      "Validated classification systems (TLICS, AO) can guide treatment.",
+      "Neurologically intact burst fractures may be treated surgically or non-operatively with similar outcomes.",
+      "Early stabilisation in polytrauma may reduce complications.",
+      "Evidence is heterogeneous and mostly low quality."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyy394",
+    "pmid": "30202985",
+    "doi": "10.1093/neuros/nyy394",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Chapter-level key points written from memory; check against the chapters."
+      ]
+    }
+  },
+  {
+    "id": "nice-spinal-injury-ng41-2016",
+    "title": "Spinal injury: assessment and initial management (NG41)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "region": "UK",
+    "category": "spinetrauma",
+    "topics": [
+      "spinal injury",
+      "cervical spine imaging",
+      "immobilisation"
+    ],
+    "summary": "UK guideline on pre-hospital and hospital assessment, immobilisation and imaging of suspected spinal injury.",
+    "keyPoints": [
+      "Use the Canadian C-spine rule to assess adults for imaging.",
+      "CT is the first-line imaging for adults with suspected cervical spine injury.",
+      "MRI for suspected cord injury or neurological signs.",
+      "Gives guidance on immobilisation and transfer to specialist centres."
+    ],
+    "url": "https://www.nice.org.uk/guidance/ng41",
+    "pmid": null,
+    "doi": null,
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Key points written from memory; check against the guideline.",
+        "URL follows the NICE pattern but was not checked (network).",
+        "No PMID: published on the organisation's website, not indexed in PubMed."
+      ]
+    }
+  },
+  {
+    "id": "nice-mscc-ng234-2023",
+    "title": "Spinal metastases and metastatic spinal cord compression (NG234)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2023,
+    "region": "UK",
+    "category": "spineonc",
+    "topics": [
+      "metastatic spinal cord compression",
+      "spinal metastases",
+      "radiotherapy",
+      "spinal stability"
+    ],
+    "summary": "UK guideline on recognising, imaging and treating spinal metastases and MSCC. Replaces CG75 (2008).",
+    "keyPoints": [
+      "Do whole-spine MRI as soon as possible, always within 24 hours, for suspected MSCC; within 1 week for suspected spinal metastases without neurology.",
+      "Offer 16 mg oral dexamethasone (or parenteral equivalent) promptly for MSCC with neurological symptoms, continuing while awaiting definitive treatment.",
+      "Assess spinal stability with a validated tool before deciding on mobilisation and surgery or radiotherapy.",
+      "Commissioners should set up clear MSCC pathways with senior advice available at all times."
+    ],
+    "url": "https://www.nice.org.uk/guidance/ng234",
+    "pmid": null,
+    "doi": null,
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Key points from web search summaries of NICE visual summaries; check exact wording and SINS use.",
+        "Official URL found by web search but not opened (network blocked page fetch); confirm the link works.",
+        "No PMID: published on the organisation's website, not indexed in PubMed."
+      ]
+    }
+  },
+  {
+    "id": "cns-peds-hydrocephalus-2020",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines on the Treatment of Pediatric Hydrocephalus: Update of the 2014 Guidelines",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2020,
+    "region": "US",
+    "category": "hydrocephalus",
+    "topics": [
+      "pediatric hydrocephalus",
+      "shunt",
+      "etv",
+      "ivh of prematurity"
+    ],
+    "summary": "Planned 5-year update of the 2014 paediatric hydrocephalus guideline, adding literature to November 2019.",
+    "keyPoints": [
+      "Neuro-endoscopic lavage is a feasible, safe way to remove intraventricular clot and may lower shunt rates (Level III).",
+      "Antibiotic-impregnated shunt tubing lowers shunt infection compared with standard silicone and should be considered.",
+      "Other 2014 recommendations remain largely unchanged."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyaa434",
+    "pmid": "34791462",
+    "doi": "10.1093/neuros/nyaa434",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "cns-peds-hydrocephalus-2014",
+    "title": "Pediatric hydrocephalus: systematic literature review and evidence-based guidelines",
+    "org": "Congress of Neurological Surgeons / AANS Joint Section on Pediatric Neurosurgery",
+    "year": 2014,
+    "region": "US",
+    "category": "hydrocephalus",
+    "topics": [
+      "pediatric hydrocephalus",
+      "posthaemorrhagic hydrocephalus",
+      "shunt",
+      "etv"
+    ],
+    "summary": "Original multi-part guideline (J Neurosurg Pediatr 2014;14 Suppl 1); PMID is Part 1 (introduction and methods).",
+    "keyPoints": [
+      "Preterm posthaemorrhagic hydrocephalus: reservoir, subgaleal shunt or EVD are options; serial lumbar taps, acetazolamide/furosemide and fibrinolytics are not advised.",
+      "ETV and shunting give similar outcomes in selected patients.",
+      "Antibiotic-impregnated catheters reduce shunt infection.",
+      "Updated by cns-peds-hydrocephalus-2020."
+    ],
+    "url": "https://doi.org/10.3171/2014.7.PEDS14321",
+    "pmid": "25988777",
+    "doi": "10.3171/2014.7.PEDS14321",
+    "status": "superseded",
+    "supersededBy": "cns-peds-hydrocephalus-2020",
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Partly superseded: the 2020 update amends chapters but most 2014 recommendations still stand.",
+        "Key points written from memory; check against the chapters."
+      ]
+    }
+  },
+  {
+    "id": "jsnph-inph-2021",
+    "title": "Guidelines for Management of Idiopathic Normal Pressure Hydrocephalus (Third Edition)",
+    "org": "Japanese Society of Normal Pressure Hydrocephalus",
+    "year": 2021,
+    "region": "JP",
+    "category": "hydrocephalus",
+    "topics": [
+      "inph",
+      "desh",
+      "tap test",
+      "shunt"
+    ],
+    "summary": "Third edition of the Japanese iNPH guideline (previous editions 2004 and 2012, PMID 23183074), with a new NPH classification and a diagnostic and shunt algorithm.",
+    "keyPoints": [
+      "New classification separates iNPH from congenital/developmental and acquired NPH.",
+      "DESH on imaging is central to diagnosis and management decisions.",
+      "Gives an algorithm for diagnosis and for deciding on shunt surgery, including the CSF tap test.",
+      "Introduces biomarkers to help predict prognosis."
+    ],
+    "url": "https://doi.org/10.2176/nmc.st.2020-0292",
+    "pmid": "33455998",
+    "doi": "10.2176/nmc.st.2020-0292",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "aan-inph-2015",
+    "title": "Practice guideline: Idiopathic normal pressure hydrocephalus: response to shunting and predictors of response",
+    "org": "American Academy of Neurology (AAN)",
+    "year": 2015,
+    "region": "US",
+    "category": "hydrocephalus",
+    "topics": [
+      "inph",
+      "shunt",
+      "lumbar drain",
+      "outflow resistance"
+    ],
+    "summary": "AAN evidence review on shunt effectiveness in iNPH and on predictors of response.",
+    "keyPoints": [
+      "Shunting may be offered for subjective symptoms and gait (Level C).",
+      "Serious adverse events occur in about 1 in 9, so weigh risks and benefits carefully (Level B).",
+      "High CSF outflow resistance predicts a better chance of response (Level B).",
+      "A positive response to external lumbar drainage or repeated taps raises the chance of shunt response; age alone does not lower it (Level C)."
+    ],
+    "url": "https://doi.org/10.1212/WNL.0000000000002193",
+    "pmid": "26644048",
+    "doi": "10.1212/WNL.0000000000002193",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Predates the PENS trial (2025)."
+      ]
+    }
+  },
+  {
+    "id": "chiari-adult-consensus-2021",
+    "title": "Diagnosis and treatment of Chiari malformation and syringomyelia in adults: international consensus document",
+    "org": "Chiari and Syringomyelia Consortium (international jury, Milan consensus conference 2019)",
+    "year": 2021,
+    "region": "INT",
+    "category": "hydrocephalus",
+    "topics": [
+      "chiari malformation",
+      "syringomyelia",
+      "adult",
+      "consensus"
+    ],
+    "summary": "Italian-led international Delphi consensus (63 statements) on definition, planning, surgery and isolated syringomyelia in adult Chiari 1.",
+    "keyPoints": [
+      "63 statements across definition/classification, planning, surgery and isolated syringomyelia.",
+      "Consensus reached through a 3-round Delphi with a final face-to-face round in Milan (2019).",
+      "Jury included neurosurgeons, neurologists, neuroradiologists and patient representatives.",
+      "Addresses the lack of agreed diagnostic criteria and case definition."
+    ],
+    "url": "https://doi.org/10.1007/s10072-021-05347-3",
+    "pmid": "34129128",
+    "doi": "10.1007/s10072-021-05347-3",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Published online 2021, print Neurol Sci 2022;43:1327-1342.",
+        "Key points summarise the abstract; add specific statements from the full text."
+      ]
+    }
+  },
+  {
+    "id": "cns-chiari-2023",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines for Patients With Chiari Malformation",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2023,
+    "region": "US",
+    "category": "hydrocephalus",
+    "topics": [
+      "chiari malformation",
+      "posterior fossa decompression",
+      "duraplasty",
+      "syrinx"
+    ],
+    "summary": "CNS guideline series on diagnosis, symptoms, surgery and follow-up of Chiari I malformation in children and adults; PMID is the diagnosis chapter.",
+    "keyPoints": [
+      "Diagnosis chapter makes three Grade C recommendations on imaging.",
+      "Bone decompression with or without duraplasty or tonsillar reduction are all treatment options.",
+      "Dural grafting may improve syrinx resolution; symptom and syrinx improvement do not correlate closely.",
+      "Reoperation may help if a syrinx has not improved 6-12 months after surgery; neuromonitoring showed no clear benefit or harm."
+    ],
+    "url": "https://doi.org/10.1227/neu.0000000000002633",
+    "pmid": "37646512",
+    "doi": "10.1227/neu.0000000000002633",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Surgical points are from the surgical interventions chapter: PMID 37646504, doi 10.1227/neu.0000000000002635."
+      ]
+    }
+  },
+  {
+    "id": "chiari-peds-consensus-2021",
+    "title": "Diagnosis and treatment of Chiari malformation type 1 in children: the International Consensus Document",
+    "org": "Chiari and Syringomyelia Consortium (international experts, Milan consensus conference 2019)",
+    "year": 2021,
+    "region": "INT",
+    "category": "pediatric",
+    "topics": [
+      "chiari malformation",
+      "pediatric",
+      "syringomyelia",
+      "consensus"
+    ],
+    "summary": "Italian-led international Delphi consensus (58 statements) on diagnosis and treatment of paediatric Chiari 1.",
+    "keyPoints": [
+      "58 agreed statements: 24 on diagnosis and 34 on treatment.",
+      "Sections cover definition and classification, planning, surgery and isolated syringomyelia.",
+      "No consensus on how to define radiological failure 24 months after surgery.",
+      "Calls for an international registry and collaborative studies."
+    ],
+    "url": "https://doi.org/10.1007/s10072-021-05317-9",
+    "pmid": "34097175",
+    "doi": "10.1007/s10072-021-05317-9",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Published online 2021, print Neurol Sci 2022;43:1311-1326.",
+        "Key points summarise the abstract; add specific statements from the full text."
+      ]
+    }
+  },
+  {
+    "id": "cns-myelomeningocele-2019",
+    "title": "CNS Systematic Review and Evidence-Based Guidelines for Pediatric Myelomeningocele: Executive Summary",
+    "org": "Congress of Neurological Surgeons (CNS)",
+    "year": 2019,
+    "region": "US",
+    "category": "pediatric",
+    "topics": [
+      "myelomeningocele",
+      "spina bifida",
+      "fetal surgery",
+      "hydrocephalus"
+    ],
+    "summary": "CNS guideline on timing of closure, hydrocephalus, prenatal repair, ambulation, tethered cord and ventriculomegaly in myelomeningocele (5 recommendations).",
+    "keyPoints": [
+      "Prenatal repair reduces the need for shunting compared with postnatal repair.",
+      "Prenatal repair may improve ambulation.",
+      "Evidence is insufficient that closure within 48 hours lowers wound infection or ventriculitis; give antibiotics if closure is delayed beyond 48 hours.",
+      "Insufficient evidence that persistent ventriculomegaly affects neurocognitive development."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyz261",
+    "pmid": "31418038",
+    "doi": "10.1093/neuros/nyz261",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Recommendation levels for prenatal repair written from memory; check against chapters (PMIDs 31418039, 31418040, 31418037)."
+      ]
+    }
+  },
+  {
+    "id": "cns-dbs-pd-2018",
+    "title": "CNS Systematic Review and Evidence-Based Guideline on Subthalamic Nucleus and Globus Pallidus Internus DBS for Parkinson's Disease",
+    "org": "Congress of Neurological Surgeons (CNS) / ASSFN",
+    "year": 2018,
+    "region": "US",
+    "category": "functional",
+    "topics": [
+      "deep brain stimulation",
+      "parkinson disease",
+      "stn",
+      "gpi"
+    ],
+    "summary": "Executive summary of the CNS/ASSFN guideline comparing STN and GPi DBS in Parkinson's disease.",
+    "keyPoints": [
+      "STN and GPi DBS give similar improvement in motor symptoms.",
+      "STN is preferred when reducing dopaminergic medication is a priority.",
+      "GPi may be preferred when reducing dyskinesia is the main goal or when cognitive and mood effects are a concern.",
+      "Target choice should be individualised."
+    ],
+    "url": "https://doi.org/10.1093/neuros/nyy037",
+    "pmid": "29538685",
+    "doi": "10.1093/neuros/nyy037",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Key points written from memory; check levels against the full text."
+      ]
+    }
+  },
+  {
+    "id": "ean-trigeminal-neuralgia-2019",
+    "title": "European Academy of Neurology guideline on trigeminal neuralgia",
+    "org": "European Academy of Neurology (EAN)",
+    "year": 2019,
+    "region": "EU",
+    "category": "functional",
+    "topics": [
+      "trigeminal neuralgia",
+      "microvascular decompression",
+      "carbamazepine"
+    ],
+    "summary": "EAN guideline on diagnosis, imaging and medical and surgical treatment of trigeminal neuralgia.",
+    "keyPoints": [
+      "MRI with dedicated sequences is advised to look for secondary causes and neurovascular compression.",
+      "Carbamazepine or oxcarbazepine are first-line drugs.",
+      "Microvascular decompression is the first-choice surgery for classical neuralgia with neurovascular compression and morphological change.",
+      "Neuroablative procedures (radiofrequency, balloon, glycerol, radiosurgery) are options when MVD is not suitable."
+    ],
+    "url": "https://doi.org/10.1111/ene.13950",
+    "pmid": "30860637",
+    "doi": "10.1111/ene.13950",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "aan-botulinum-spasticity-2016",
+    "title": "Practice guideline update summary: Botulinum neurotoxin for blepharospasm, cervical dystonia, adult spasticity, and headache",
+    "org": "American Academy of Neurology (AAN)",
+    "year": 2016,
+    "region": "US",
+    "category": "functional",
+    "topics": [
+      "spasticity",
+      "botulinum toxin",
+      "adult"
+    ],
+    "summary": "AAN update on botulinum toxin efficacy, including adult upper and lower limb spasticity.",
+    "keyPoints": [
+      "Abobotulinum, incobotulinum and onabotulinum toxin A are effective for adult upper limb spasticity (Level A).",
+      "Abobotulinum and onabotulinum toxin A are effective for adult lower limb spasticity (Level A).",
+      "Evidence covers focal spasticity; intrathecal baclofen and selective dorsal rhizotomy are not addressed."
+    ],
+    "url": "https://doi.org/10.1212/WNL.0000000000002560",
+    "pmid": "27164716",
+    "doi": "10.1212/WNL.0000000000002560",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Not a neurosurgical guideline; no current neurosurgical spasticity guideline (ITB/SDR) was verified."
+      ]
+    }
+  },
+  {
+    "id": "aan-epilepsy-surgery-2003",
+    "title": "Practice parameter: temporal lobe and localized neocortical resections for epilepsy",
+    "org": "American Academy of Neurology (AAN), with American Epilepsy Society and AANS",
+    "year": 2003,
+    "region": "US",
+    "category": "epilepsy",
+    "topics": [
+      "epilepsy surgery",
+      "temporal lobectomy",
+      "drug-resistant epilepsy"
+    ],
+    "summary": "AAN practice parameter based on the first RCT of temporal lobe surgery.",
+    "keyPoints": [
+      "Patients with disabling focal seizures failing first-line drugs should be referred to an epilepsy surgery centre.",
+      "Anteromesial temporal resection benefits mesial temporal lobe epilepsy (Level A).",
+      "Evidence for localised neocortical resections was insufficient at the time."
+    ],
+    "url": "https://doi.org/10.1212/01.wnl.0000055086.35806.2d",
+    "pmid": "12601090",
+    "doi": "10.1212/01.wnl.0000055086.35806.2d",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Old practice parameter; check AAN status (may be retired or reaffirmed)."
+      ]
+    }
+  },
+  {
+    "id": "ilae-mri-epilepsy-2019",
+    "title": "Recommendations for the use of structural MRI in the care of patients with epilepsy: ILAE Neuroimaging Task Force consensus",
+    "org": "International League Against Epilepsy (ILAE)",
+    "year": 2019,
+    "region": "INT",
+    "category": "epilepsy",
+    "topics": [
+      "epilepsy",
+      "mri protocol",
+      "harness-mri",
+      "presurgical evaluation"
+    ],
+    "summary": "ILAE consensus on a core structural MRI protocol (HARNESS-MRI) for patients with epilepsy, including presurgical work-up.",
+    "keyPoints": [
+      "Use a core protocol of 3D T1, 3D FLAIR and high-resolution coronal T2 sequences.",
+      "Acquire isotropic millimetric 3D sequences where possible.",
+      "Applies to both adults and children, with or without drug resistance.",
+      "Images should be read by trained readers with epilepsy expertise."
+    ],
+    "url": "https://doi.org/10.1111/epi.15612",
+    "pmid": "31135062",
+    "doi": "10.1111/epi.15612",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "No ILAE presurgical evaluation guideline with a verified PMID was added; ILAE paediatric referral criteria (Cross 2006, PMID 16822241) is an option."
+      ]
+    }
+  },
+  {
+    "id": "aaos-carpal-tunnel-2024",
+    "title": "Management of Carpal Tunnel Syndrome: Evidence-Based Clinical Practice Guideline",
+    "org": "American Academy of Orthopaedic Surgeons (AAOS)",
+    "year": 2024,
+    "region": "US",
+    "category": "peripheral",
+    "topics": [
+      "carpal tunnel syndrome",
+      "carpal tunnel release",
+      "cts-6"
+    ],
+    "summary": "AAOS updated guideline for adults with carpal tunnel syndrome. Replaces the 2016 edition.",
+    "keyPoints": [
+      "The CTS-6 clinical tool is strongly supported for diagnosis; MRI and upper limb neurodynamic tests are not advised.",
+      "Corticosteroid and PRP injections and hydrodissection do not give long-term benefit.",
+      "Mini-open and endoscopic release give similar patient-reported outcomes; local anaesthesia alone is acceptable.",
+      "Routine postoperative therapy and splinting are not advised; prophylactic antibiotics appear unnecessary."
+    ],
+    "url": "https://www.aaos.org/cts2cpg",
+    "pmid": null,
+    "doi": null,
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Key points from web search summaries of the AAOS guideline; check strength ratings.",
+        "Official URL found by web search but not opened (network blocked page fetch); confirm the link works.",
+        "No PMID: published on the organisation's website, not indexed in PubMed."
+      ]
+    }
+  },
+  {
+    "id": "esa-vte-neurosurgery-2024",
+    "title": "European guidelines on peri-operative venous thromboembolism prophylaxis: first update. Chapter 6: Neurosurgery",
+    "org": "European Society of Anaesthesiology and Intensive Care (ESAIC)",
+    "year": 2024,
+    "region": "EU",
+    "category": "critical",
+    "topics": [
+      "vte prophylaxis",
+      "neurosurgery",
+      "lmwh",
+      "intermittent pneumatic compression"
+    ],
+    "summary": "Neurosurgery chapter of the first update of the ESAIC perioperative VTE guidelines. Replaces the 2018 chapter (PMID 29112542).",
+    "keyPoints": [
+      "Mechanical prophylaxis (intermittent pneumatic compression) is the base for cranial and spinal surgery.",
+      "Postoperative pharmacological prophylaxis (LMWH or UFH) is considered for higher-risk patients once bleeding risk is acceptable.",
+      "Timing should balance VTE risk against the risk of intracranial or spinal haematoma."
+    ],
+    "url": "https://doi.org/10.1097/EJA.0000000000002009",
+    "pmid": "38957025",
+    "doi": "10.1097/EJA.0000000000002009",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "No abstract in PubMed; key points reflect the 2018 chapter and general principles. Check against the 2024 text."
+      ]
+    }
+  },
+  {
+    "id": "ashp-antibiotic-prophylaxis-2013",
+    "title": "Clinical practice guidelines for antimicrobial prophylaxis in surgery",
+    "org": "ASHP / IDSA / SIS / SHEA",
+    "year": 2013,
+    "region": "US",
+    "category": "critical",
+    "topics": [
+      "antibiotic prophylaxis",
+      "surgical site infection",
+      "cefazolin",
+      "shunt surgery"
+    ],
+    "summary": "Multisociety guideline on surgical antimicrobial prophylaxis, with sections on craniotomy, CSF shunts and spine surgery.",
+    "keyPoints": [
+      "Cefazolin is the usual agent for craniotomy, CSF shunt and spine procedures; vancomycin for MRSA colonisation or beta-lactam allergy.",
+      "Give within 60 minutes before incision (120 minutes for vancomycin).",
+      "Re-dose during long procedures (cefazolin about every 4 hours) and weight-adjust the dose.",
+      "Stop prophylaxis within 24 hours after surgery."
+    ],
+    "url": "https://doi.org/10.2146/ajhp120568",
+    "pmid": "23327981",
+    "doi": "10.2146/ajhp120568",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "aan-brain-death-2023",
+    "title": "Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline",
+    "org": "AAN / American Academy of Pediatrics / Child Neurology Society / Society of Critical Care Medicine",
+    "year": 2023,
+    "region": "US",
+    "category": "critical",
+    "topics": [
+      "brain death",
+      "death by neurologic criteria",
+      "apnoea test"
+    ],
+    "summary": "Unified US guideline for determining brain death in adults and children, replacing the 2010 adult and 2011 paediatric guidelines.",
+    "keyPoints": [
+      "Prerequisites: known irreversible cause, adequate observation, confounders excluded, normothermia and adequate blood pressure.",
+      "Exam must show coma, absent brainstem reflexes and apnoea (target PaCO2 at least 60 mmHg and 20 above baseline).",
+      "One exam is enough in adults; two exams are required in infants and children.",
+      "Ancillary tests only when the exam or apnoea test cannot be completed; blood-flow studies are preferred, not EEG."
+    ],
+    "url": "https://doi.org/10.1212/WNL.0000000000207740",
+    "pmid": "37821233",
+    "doi": "10.1212/WNL.0000000000207740",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Check paediatric interval and exam details against the full text."
+      ]
+    }
+  },
+  {
+    "id": "wbdp-brain-death-2020",
+    "title": "Determination of Brain Death/Death by Neurologic Criteria: The World Brain Death Project",
+    "org": "World Brain Death Project (international multisociety)",
+    "year": 2020,
+    "region": "INT",
+    "category": "critical",
+    "topics": [
+      "brain death",
+      "death by neurologic criteria",
+      "international standards"
+    ],
+    "summary": "International consensus setting minimum clinical standards for brain death determination across countries.",
+    "keyPoints": [
+      "Sets minimum clinical criteria for brain death in adults and children.",
+      "Addresses prerequisites, the clinical exam, apnoea testing and ancillary tests.",
+      "Covers special situations such as ECMO and hypothermia.",
+      "Local law (e.g. Italian legislation) still governs practice."
+    ],
+    "url": "https://doi.org/10.1001/jama.2020.11586",
+    "pmid": "32761206",
+    "doi": "10.1001/jama.2020.11586",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Italy follows national law (DM 11 April 2008) for death determination; an Italian-specific entry could be added after checking official sources."
+      ]
+    }
+  }
+]

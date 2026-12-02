@@ -44,8 +44,15 @@ for (const s of scores) {
     // interpretation should cover reachable range
     const min = (s.items || []).reduce((a, it) => a + (it.check ? Math.min(0, it.points || 0) : Math.min(...(it.options || [{ points: 0 }]).map((o) => o.points))), 0);
     const max = (s.items || []).reduce((a, it) => a + (it.check ? Math.max(0, it.points || 0) : Math.max(...(it.options || [{ points: 0 }]).map((o) => o.points))), 0);
+    // reachable totals: every combination of one option per item and each checkbox on/off
+    let reach = new Set([0]);
+    for (const it of s.items || []) {
+      const vals = it.check ? [0, it.points || 0] : (it.options || []).map((o) => o.points);
+      const next = new Set(); for (const r of reach) for (const v of vals) next.add(Math.round((r + v) * 1000) / 1000);
+      reach = next.size > 20000 ? new Set([...next].slice(0, 20000)) : next;
+    }
     if ((s.interpretation || []).length) {
-      for (let v = Math.ceil(min); v <= Math.floor(max); v++) {
+      for (const v of [...reach].sort((a, b) => a - b)) {
         const hits = s.interpretation.filter((b) => (b.min == null || v >= b.min) && (b.max == null || v <= b.max)).length;
         if (hits === 0) warn(id, `total ${v} not covered by interpretation`);
         if (hits > 1) warn(id, `total ${v} matches ${hits} interpretation bands`);
@@ -87,8 +94,20 @@ if (existsSync(gf)) {
   for (const g of guidelines) if (g.supersededBy && !gs.has(g.supersededBy)) warn('guideline ' + g.id, 'supersededBy points to unknown id ' + g.supersededBy);
 }
 
+let events = [];
+const ef = join(root, 'events.json');
+if (existsSync(ef)) {
+  try { events = JSON.parse(readFileSync(ef, 'utf8')); } catch (e) { err('events.json', e.message); }
+  const es = new Set();
+  for (const e of events) {
+    if (es.has(e.id)) err('event ' + e.id, 'duplicate id'); es.add(e.id);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(e.start || '')) err('event ' + e.id, 'bad start date ' + e.start);
+    if (e.end && !/^\d{4}-\d{2}-\d{2}$/.test(e.end)) err('event ' + e.id, 'bad end date ' + e.end);
+  }
+}
+
 scores.sort((a, b) => a.name.localeCompare(b.name));
-const out = { built: new Date().toISOString().slice(0, 10), scores, guidelines };
+const out = { built: new Date().toISOString().slice(0, 10), scores, guidelines, events };
 writeFileSync(join(root, 'content.json'), JSON.stringify(out));
 const flagged = scores.filter((s) => (s.review.flags || []).length).length;
 console.log(`scores: ${scores.length} (${flagged} with review flags), guidelines: ${guidelines.length}`);

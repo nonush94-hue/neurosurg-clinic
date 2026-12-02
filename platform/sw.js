@@ -1,5 +1,5 @@
 // Offline cache for the app shell and content. Bump VERSION whenever a cached file changes.
-const VERSION = 'nsp-v1';
+const VERSION = 'nsp-v2';
 const CORE = [
   './', 'index.html', 'css/app.css', 'manifest.webmanifest', 'data/content.json',
   'js/app.js', 'js/calc.js', 'js/dom.js', 'js/expr.js', 'js/i18n.js', 'js/pubmed.js', 'js/search.js', 'js/store.js', 'js/trials.js', 'js/validate.js', 'js/stats.js',

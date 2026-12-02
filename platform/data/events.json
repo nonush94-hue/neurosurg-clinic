@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "ao-davos-2026",
+    "name": "AO Davos Courses 2026 (incl. AO Spine courses)",
+    "org": "AO Foundation / AO Spine",
+    "start": "2026-11-29",
+    "end": "2026-12-11",
+    "city": "Davos",
+    "country": "Switzerland",
+    "url": "https://www.aofoundation.org/aodavoscourses",
+    "topics": [
+      "spine"
+    ],
+    "type": "course",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "aofoundation.org AO Davos Courses page; efort.org event calendar (AO Spine courses 29 Nov-2 Dec, deformity 11-12 Dec)"
+  },
+  {
+    "id": "csrs-2026",
+    "name": "CSRS 54th Annual Meeting & 31st Instructional Course",
+    "org": "Cervical Spine Research Society",
+    "start": "2026-12-02",
+    "end": "2026-12-05",
+    "city": "Austin",
+    "country": "USA",
+    "url": "https://www.csrs.org/meetings/am26",
+    "topics": [
+      "spine"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "csrs.org AM26 meeting pages"
+  },
+  {
+    "id": "aans-cns-peds-2026",
+    "name": "2026 AANS/CNS Joint Pediatric Section Annual Meeting",
+    "org": "AANS/CNS Section on Pediatric Neurological Surgery",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "city": "San Francisco",
+    "country": "USA",
+    "url": "https://peds.cns.org/",
+    "topics": [
+      "pediatric"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "peds.cns.org and cns.org meeting listing (Hilton Union Square)"
+  },
+  {
+    "id": "aans-cns-tumor-2027",
+    "name": "18th Biennial AANS/CNS Tumor Section Symposium",
+    "org": "AANS/CNS Section on Tumors",
+    "start": "2027-01-01",
+    "end": null,
+    "city": null,
+    "country": "USA",
+    "url": "https://tumorsection.org/",
+    "topics": [
+      "oncology"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Inferred from biennial pattern (2023 DC, 2025 LA)",
+    "note": "date to be announced"
+  },
+  {
+    "id": "csrs-europe-2027",
+    "name": "42nd CSRS-Europe Annual Meeting",
+    "org": "Cervical Spine Research Society – European Section",
+    "start": "2027-01-01",
+    "end": null,
+    "city": null,
+    "country": null,
+    "url": "https://www.csrs-europe.org/events",
+    "topics": [
+      "spine"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Aggregator lists dates/venue TBD; usually late May",
+    "note": "date to be announced"
+  },
+  {
+    "id": "eano-2027",
+    "name": "22nd EANO Meeting",
+    "org": "European Association of Neuro-Oncology",
+    "start": "2027-01-01",
+    "end": null,
+    "city": "Athens",
+    "country": "Greece",
+    "url": "https://www.eano.eu/",
+    "topics": [
+      "oncology"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Aggregator lists dates TBD; Athens mentioned only in a LinkedIn post",
+    "note": "date to be announced; usually Sept/Oct"
+  },
+  {
+    "id": "eans-training-2027",
+    "name": "EANS Training Courses 2027 (European Training Programme)",
+    "org": "European Association of Neurosurgical Societies",
+    "start": "2027-01-01",
+    "end": null,
+    "city": null,
+    "country": null,
+    "url": "https://www.eans.org/",
+    "topics": [
+      "general"
+    ],
+    "type": "course",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "2027 course calendar not yet indexed; 2026 courses ran Cranial/Spinal Step I-II, CSDH etc.",
+    "note": "date to be announced"
+  },
+  {
+    "id": "essfn-2027",
+    "name": "XXVII ESSFN Congress",
+    "org": "European Society for Stereotactic and Functional Neurosurgery",
+    "start": "2027-01-01",
+    "end": null,
+    "city": null,
+    "country": null,
+    "url": "https://www.essfncongress.org/",
+    "topics": [
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Inferred from biennial cycle (XXVI Budapest Sept 2025)",
+    "note": "date to be announced"
+  },
+  {
+    "id": "jns-2027",
+    "name": "86th Annual Meeting of the Japan Neurosurgical Society",
+    "org": "Japan Neurosurgical Society",
+    "start": "2027-01-01",
+    "end": null,
+    "city": null,
+    "country": "Japan",
+    "url": "https://www.jns.or.jp/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Not found; meeting usually held in October",
+    "note": "date to be announced"
+  },
+  {
+    "id": "linnc-2027",
+    "name": "LINNC Paris 2027",
+    "org": "LINNC",
+    "start": "2027-01-01",
+    "end": null,
+    "city": "Paris",
+    "country": "France",
+    "url": "https://www.linnc.com/",
+    "topics": [
+      "vascular"
+    ],
+    "type": "course",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Not found; course usually June at Carrousel du Louvre",
+    "note": "date to be announced"
+  },
+  {
+    "id": "sfnc-2027",
+    "name": "SFNC 2027 Annual Congress",
+    "org": "Société Française de Neurochirurgie",
+    "start": "2027-01-01",
+    "end": null,
+    "city": null,
+    "country": "France",
+    "url": "https://www.sfnc.info/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Not found; congress usually held in March",
+    "note": "date to be announced"
+  },
+  {
+    "id": "sinch-2027",
+    "name": "76° Congresso Nazionale SINch",
+    "org": "Società Italiana di Neurochirurgia",
+    "start": "2027-01-01",
+    "end": null,
+    "city": "Padova",
+    "country": "Italy",
+    "url": "https://sinch.it/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "SINch board minutes (Jan 2025) indicate Padova for 2027; dates not published",
+    "note": "date to be announced; usually late September"
+  },
+  {
+    "id": "sno-2027",
+    "name": "32nd SNO Annual Meeting & Education Day",
+    "org": "Society for Neuro-Oncology",
+    "start": "2027-01-01",
+    "end": null,
+    "city": null,
+    "country": "USA",
+    "url": "https://www.soc-neuro-onc.org/meetings-education/sno-conferences",
+    "topics": [
+      "oncology"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Not announced; meeting traditionally mid-November",
+    "note": "date to be announced"
+  },
+  {
+    "id": "cans-2027",
+    "name": "CANS 2027 Annual Meeting",
+    "org": "California Association of Neurological Surgeons",
+    "start": "2027-01-15",
+    "end": "2027-01-18",
+    "city": "Santa Barbara",
+    "country": "USA",
+    "url": "https://membership.cans1.org/event-6787531",
+    "topics": [
+      "general"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "cans1.org exhibitor/sponsorship event page"
+  },
+  {
+    "id": "brss-2027",
+    "name": "BRSS Annual Meeting 2027",
+    "org": "British Radiosurgery Society",
+    "start": "2027-01-28",
+    "end": "2027-01-29",
+    "city": "Cardiff",
+    "country": "UK",
+    "url": "https://brss.org.uk/",
+    "topics": [
+      "oncology",
+      "functional"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "brss.org.uk (via search snippet)"
+  },
+  {
+    "id": "spine-summit-2027",
+    "name": "Spine Summit 2027",
+    "org": "AANS/CNS Section on Disorders of the Spine and Peripheral Nerves",
+    "start": "2027-02-18",
+    "end": "2027-02-21",
+    "city": "Orlando (Lake Buena Vista)",
+    "country": "USA",
+    "url": "https://spinesection.org/",
+    "topics": [
+      "spine",
+      "peripheral"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Event aggregators (orthobullets, showsbee); AANS LinkedIn abstract call; no official page seen"
+  },
+  {
+    "id": "cleveland-sbrt-srs-2027",
+    "name": "19th International Symposium on SBRT and Stereotactic Radiosurgery",
+    "org": "Cleveland Clinic",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
+    "city": "Florida",
+    "country": "USA",
+    "url": "https://www.clevelandclinicmeded.com/live/courses/SBRT/default.asp",
+    "topics": [
+      "oncology"
+    ],
+    "type": "course",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Cleveland Clinic CME listing / emedevents snippet"
+  },
+  {
+    "id": "eortc-eano-cnsmets-2027",
+    "name": "EORTC-EANO CNS Metastasis Meeting 2027",
+    "org": "EANO / EORTC",
+    "start": "2027-02-26",
+    "end": "2027-02-27",
+    "city": "Brussels",
+    "country": "Belgium",
+    "url": "https://www.eano.eu/eanomeetings/cns-metastasis-meeting-2027/cns-generalinfo/",
+    "topics": [
+      "oncology"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "eortc.org and eano.eu event pages"
+  },
+  {
+    "id": "nasbs-2027",
+    "name": "NASBS 2027 – 36th Annual Meeting",
+    "org": "North American Skull Base Society",
+    "start": "2027-02-26",
+    "end": "2027-02-28",
+    "city": "Nashville",
+    "country": "USA",
+    "url": "https://www.nasbs.org/",
+    "topics": [
+      "skullbase"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Aggregators (emedevents, cantonfair, luminik) agree; Omni Nashville; pre-meeting day 25 Feb in one listing; not seen on nasbs.org"
+  },
+  {
+    "id": "snis-venous-csf-2027",
+    "name": "SNIS Cerebral Venous and CSF Disorders Summit 2027",
+    "org": "Society of NeuroInterventional Surgery",
+    "start": "2027-03-03",
+    "end": "2027-03-05",
+    "city": "Honolulu",
+    "country": "USA",
+    "url": "https://snisonline.org/meetings/",
+    "topics": [
+      "vascular"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "snisonline.org meetings page"
+  },
+  {
+    "id": "rss-2027",
+    "name": "RSS Scientific Meeting 2027",
+    "org": "Radiosurgery Society",
+    "start": "2027-03-18",
+    "end": "2027-03-20",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "url": "https://therss.org/2027-rss-scientific-meeting",
+    "topics": [
+      "oncology",
+      "functional"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "therss.org event page"
+  },
+  {
+    "id": "aans-2027",
+    "name": "95th AANS Annual Scientific Meeting",
+    "org": "American Association of Neurological Surgeons",
+    "start": "2027-04-09",
+    "end": "2027-04-12",
+    "city": "San Diego",
+    "country": "USA",
+    "url": "https://annualmeeting.aans.org/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "aans.org homepage/meetings list; AN27 exhibitor prospectus (San Diego Convention Center)"
+  },
+  {
+    "id": "sbns-spring-2027",
+    "name": "SBNS Glasgow 2027",
+    "org": "Society of British Neurological Surgeons",
+    "start": "2027-04-27",
+    "end": "2027-04-30",
+    "city": "Glasgow",
+    "country": "UK",
+    "url": "https://www.sbns.org.uk/",
+    "topics": [
+      "general"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "sbns.org.uk event calendar"
+  },
+  {
+    "id": "aassfn-2027",
+    "name": "15th AASSFN Meeting (with 6th TNS meeting)",
+    "org": "Asian Australasian Society for Stereotactic and Functional Neurosurgery",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "city": "Mumbai",
+    "country": "India",
+    "url": "https://www.wssfn.org/meetings/wssfn-events/",
+    "topics": [
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "wssfn.org events page"
+  },
+  {
+    "id": "espn-2027",
+    "name": "30th Biennial Congress of the ESPN",
+    "org": "European Society for Paediatric Neurosurgery",
+    "start": "2027-05-23",
+    "end": "2027-05-26",
+    "city": "Vienna",
+    "country": "Austria",
+    "url": "https://www.erasmus.gr/",
+    "topics": [
+      "pediatric"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "Erasmus Conferences microsite listing; Medical University of Vienna neurosurgery news"
+  },
+  {
+    "id": "bern-clipping-2027",
+    "name": "Bern Hands-on Aneurysm Clipping Course 2027",
+    "org": "Inselspital Bern, Dept. of Neurosurgery",
+    "start": "2027-05-25",
+    "end": "2027-05-26",
+    "city": "Bern",
+    "country": "Switzerland",
+    "url": "https://neurochirurgie.insel.ch/veranstaltungen/bern-hands-on-aneurysm-clipping-course",
+    "topics": [
+      "vascular"
+    ],
+    "type": "course",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "neurochirurgie.insel.ch registration page (10% discount for EANS members)"
+  },
+  {
+    "id": "dgnc-2027",
+    "name": "78. Jahrestagung der DGNC (with D-A-CH meeting)",
+    "org": "Deutsche Gesellschaft für Neurochirurgie",
+    "start": "2027-06-06",
+    "end": "2027-06-09",
+    "city": "Erfurt",
+    "country": "Germany",
+    "url": "https://portal.conventus.de/en/events/dgnc-2027",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "Conventus DGNC 2027 portal; dgkn.de event calendar; dgnc-kongress.de welcome letter (Messe Erfurt)"
+  },
+  {
+    "id": "gsc-2027",
+    "name": "Global Spine Congress 2027",
+    "org": "AO Spine",
+    "start": "2027-06-09",
+    "end": "2027-06-12",
+    "city": "Yokohama",
+    "country": "Japan",
+    "url": "https://www.aofoundation.org/spine/about-aospine/global-spine-congress",
+    "topics": [
+      "spine"
+    ],
+    "type": "congress",
+    "abstractDeadline": "2026-09-21",
+    "confirmed": true,
+    "source": "AO Spine news (aofoundation.org)"
+  },
+  {
+    "id": "neurotrauma-2027",
+    "name": "Neurotrauma 2027 – 44th Annual NNS Symposium",
+    "org": "National Neurotrauma Society",
+    "start": "2027-06-13",
+    "end": "2027-06-16",
+    "city": "Portland",
+    "country": "USA",
+    "url": "https://www.neurotrauma.org/",
+    "topics": [
+      "trauma",
+      "critical"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "NNS President's message (neurotrauma.org); Pitt SAFAR announcement (Oregon Convention Center)"
+  },
+  {
+    "id": "sno-eano-peds-2027",
+    "name": "SNO/EANO Joint Meeting on Pediatric Neuro-Oncology",
+    "org": "Society for Neuro-Oncology / EANO",
+    "start": "2027-06-24",
+    "end": "2027-06-26",
+    "city": "Miami",
+    "country": "USA",
+    "url": "https://www.soc-neuro-onc.org/news/sno-and-eano-announce-inaugural-joint-meeting-on-pediatric-neuro-oncology",
+    "topics": [
+      "oncology",
+      "pediatric"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "soc-neuro-onc.org news release (JW Marriott Miami Turnberry)"
+  },
+  {
+    "id": "snis-2027",
+    "name": "SNIS 24th Annual Meeting and Fellows Course",
+    "org": "Society of NeuroInterventional Surgery",
+    "start": "2027-07-12",
+    "end": "2027-07-16",
+    "city": "Colorado Springs",
+    "country": "USA",
+    "url": "https://snisonline.org/meetings/",
+    "topics": [
+      "vascular"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Single aggregator listing (showsbee); others show TBD; not on snisonline.org"
+  },
+  {
+    "id": "iec-2027",
+    "name": "37th International Epilepsy Congress",
+    "org": "ILAE / IBE",
+    "start": "2027-08-28",
+    "end": "2027-09-01",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "url": "https://www.ilae.org/iec2027",
+    "topics": [
+      "epilepsy",
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "ilae.org IEC 2027 page; epi.ch event list (RAI Amsterdam)"
+  },
+  {
+    "id": "esmint-2027",
+    "name": "ESMINT Congress 2027",
+    "org": "European Society of Minimally Invasive Neurological Therapy",
+    "start": "2027-09-08",
+    "end": "2027-09-10",
+    "city": "Marseille",
+    "country": "France",
+    "url": "https://www.esmint.eu/",
+    "topics": [
+      "vascular"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Aggregator only (luminik, Palais du Pharo); not confirmed on esmint.eu"
+  },
+  {
+    "id": "sno-italia-2027",
+    "name": "66° Congresso Nazionale SNO",
+    "org": "SNO – Scienze Neurologiche Ospedaliere",
+    "start": "2027-09-15",
+    "end": "2027-09-18",
+    "city": "Napoli",
+    "country": "Italy",
+    "url": "https://snocongresso.it/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "snocongresso.it via search snippet; not re-verified"
+  },
+  {
+    "id": "nass-2027",
+    "name": "NASS 2027 Annual Meeting",
+    "org": "North American Spine Society",
+    "start": "2027-09-23",
+    "end": "2027-09-25",
+    "city": "Boston",
+    "country": "USA",
+    "url": "https://www.spine.org/am",
+    "topics": [
+      "spine"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "spine.org annual meeting page (abstract submission opens 2 Dec 2026)",
+    "note": "Abstract submission opens 2026-12-02; deadline not yet published"
+  },
+  {
+    "id": "eans-2027",
+    "name": "EANS 2027 Annual Congress",
+    "org": "European Association of Neurosurgical Societies",
+    "start": "2027-09-25",
+    "end": "2027-09-30",
+    "city": "Basel",
+    "country": "Switzerland",
+    "url": "https://www.eans.org/page/EANS_Congress",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "eans.org homepage and congress page (26-30 Sep), EANS 'Save the dates' news (25-30 Sep)",
+    "note": "EANS sources give 25 or 26 Sep start; scientific programme likely 26-30 Sep"
+  },
+  {
+    "id": "mds-2027",
+    "name": "MDS International Congress of Parkinson's Disease and Movement Disorders 2027",
+    "org": "International Parkinson and Movement Disorder Society",
+    "start": "2027-09-26",
+    "end": "2027-09-30",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "url": "https://www.movementdisorders.org/Events",
+    "topics": [
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "movementdisorders.org events page; sponsorship form"
+  },
+  {
+    "id": "ncs-2027",
+    "name": "NCS 25th Annual Meeting",
+    "org": "Neurocritical Care Society",
+    "start": "2027-09-27",
+    "end": "2027-09-30",
+    "city": "New Orleans",
+    "country": "USA",
+    "url": "https://www.neurocriticalcare.org/Events/Annual-Meeting",
+    "topics": [
+      "critical",
+      "trauma"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "neurocriticalcare.org event calendar (Hyatt Regency New Orleans)"
+  },
+  {
+    "id": "wssfn-interim-2027",
+    "name": "WSSFN 2027 Interim Meeting",
+    "org": "World Society for Stereotactic and Functional Neurosurgery",
+    "start": "2027-09-29",
+    "end": "2027-10-02",
+    "city": null,
+    "country": null,
+    "url": "https://www.wssfn.org/meetings/agenda/",
+    "topics": [
+      "functional"
+    ],
+    "type": "meeting",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "wssfn.org listing gives dates; host city not found"
+  },
+  {
+    "id": "eurospine-2027",
+    "name": "EUROSPINE 2027",
+    "org": "EUROSPINE",
+    "start": "2027-10-06",
+    "end": "2027-10-08",
+    "city": "Barcelona",
+    "country": "Spain",
+    "url": "https://www.eurospine.org/events/annual-meeting/2027/",
+    "topics": [
+      "spine"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "eurospine.org 2027 annual meeting page (CCIB)"
+  },
+  {
+    "id": "cns-2027",
+    "name": "77th CNS Annual Meeting",
+    "org": "Congress of Neurological Surgeons",
+    "start": "2027-10-23",
+    "end": "2027-10-27",
+    "city": "Phoenix",
+    "country": "USA",
+    "url": "https://www.cns.org/annualmeeting",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "cns.org annual meeting page"
+  },
+  {
+    "id": "ispn-2027",
+    "name": "ISPN 2027 – 53rd Annual Meeting",
+    "org": "International Society for Pediatric Neurosurgery",
+    "start": "2027-10-31",
+    "end": "2027-11-04",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "url": "https://www.ispneurosurgery.org/",
+    "topics": [
+      "pediatric"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "emedevents and showsbee listings (citing ispnmeeting.org future congresses); one other site listed Bali 5-8 Dec 2027"
+  },
+  {
+    "id": "wfns-2027",
+    "name": "20th WFNS World Congress of Neurosurgery",
+    "org": "World Federation of Neurosurgical Societies",
+    "start": "2027-11-16",
+    "end": "2027-11-20",
+    "city": "Bali (Nusa Dua)",
+    "country": "Indonesia",
+    "url": "https://wfns2027bali.org/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "wfns.org events page; wfns2027bali.org; WFNS AC meeting presentation July 2026"
+  },
+  {
+    "id": "ao-davos-2027",
+    "name": "AO Davos Courses 2027 (incl. AO Spine courses)",
+    "org": "AO Foundation / AO Spine",
+    "start": "2027-11-29",
+    "end": "2027-12-11",
+    "city": "Davos",
+    "country": "Switzerland",
+    "url": "https://www.aofoundation.org/aodavoscourses",
+    "topics": [
+      "spine"
+    ],
+    "type": "course",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "aofoundation.org 'AO Davos Courses 2027' page; dates identical to 2026 so may be stale"
+  },
+  {
+    "id": "csrs-2027",
+    "name": "CSRS 55th Annual Meeting",
+    "org": "Cervical Spine Research Society",
+    "start": "2027-12-08",
+    "end": "2027-12-11",
+    "city": "San Diego",
+    "country": "USA",
+    "url": "https://www.csrs.org/meetings",
+    "topics": [
+      "spine"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Aggregator listings (showsbee); Marriott Marquis San Diego Marina"
+  },
+  {
+    "id": "aacns-2028",
+    "name": "Asian Australasian Congress of Neurological Surgeons 2028",
+    "org": "Asian Australasian Society of Neurological Surgeons",
+    "start": "2028-01-01",
+    "end": null,
+    "city": "Wellington",
+    "country": "New Zealand",
+    "url": "https://kongres-magazine.eu/2025/06/wellington-will-host-the-asian-australasian-congress-of-neurological-surgeons/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Kongres Magazine (June 2025)",
+    "note": "date to be announced"
+  },
+  {
+    "id": "csrs-2028",
+    "name": "CSRS 56th Annual Meeting",
+    "org": "Cervical Spine Research Society",
+    "start": "2028-01-01",
+    "end": null,
+    "city": "Washington, DC",
+    "country": "USA",
+    "url": "https://www.csrs.org/meetings",
+    "topics": [
+      "spine"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Aggregator mentions Washington DC, late Nov/early Dec 2028",
+    "note": "date to be announced"
+  },
+  {
+    "id": "eano-2028",
+    "name": "EANO 2028 Meeting",
+    "org": "European Association of Neuro-Oncology",
+    "start": "2028-01-01",
+    "end": null,
+    "city": null,
+    "country": null,
+    "url": "https://www.eano.eu/",
+    "topics": [
+      "oncology"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "EANO call for host bids",
+    "note": "date to be announced"
+  },
+  {
+    "id": "eans-2028",
+    "name": "EANS 2028 Annual Congress",
+    "org": "European Association of Neurosurgical Societies",
+    "start": "2028-01-01",
+    "end": null,
+    "city": "Kraków",
+    "country": "Poland",
+    "url": "https://www.eans.org/page/EANS_Congress",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "eans.org congress page lists '2028 October, Krakow'",
+    "note": "date to be announced; October 2028"
+  },
+  {
+    "id": "ncs-2028",
+    "name": "NCS 26th Annual Meeting",
+    "org": "Neurocritical Care Society",
+    "start": "2028-01-01",
+    "end": null,
+    "city": "Denver",
+    "country": "USA",
+    "url": "https://www.neurocriticalcare.org/Events/Annual-Meeting",
+    "topics": [
+      "critical",
+      "trauma"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "healthmanagement.org listing (Denver; start 19 Oct 2028 unconfirmed)",
+    "note": "date to be announced"
+  },
+  {
+    "id": "sinch-2028",
+    "name": "77° Congresso Nazionale SINch",
+    "org": "Società Italiana di Neurochirurgia",
+    "start": "2028-01-01",
+    "end": null,
+    "city": null,
+    "country": "Italy",
+    "url": "https://sinch.it/",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Not announced",
+    "note": "date to be announced"
+  },
+  {
+    "id": "nasbs-2028",
+    "name": "NASBS 2028 Annual Meeting",
+    "org": "North American Skull Base Society",
+    "start": "2028-02-18",
+    "end": "2028-02-20",
+    "city": "Austin",
+    "country": "USA",
+    "url": "https://www.nasbs.org/",
+    "topics": [
+      "skullbase"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "Single aggregator listing (luminik; JW Marriott Austin)"
+  },
+  {
+    "id": "assfn-2028",
+    "name": "ASSFN 2028 Biennial Meeting",
+    "org": "American Society for Stereotactic and Functional Neurosurgery",
+    "start": "2028-03-25",
+    "end": "2028-03-28",
+    "city": "Tucson",
+    "country": "USA",
+    "url": "https://assfn.org/meetings/upcoming-meetings/",
+    "topics": [
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "ASSFN announcement (via wssfn.org/assfn.org search snippets)"
+  },
+  {
+    "id": "aans-2028",
+    "name": "96th AANS Annual Scientific Meeting",
+    "org": "American Association of Neurological Surgeons",
+    "start": "2028-04-21",
+    "end": "2028-04-24",
+    "city": "Washington, DC",
+    "country": "USA",
+    "url": "https://aans.org/meetings",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "aans.org meetings list"
+  },
+  {
+    "id": "isrs-2028",
+    "name": "18th ISRS Congress",
+    "org": "International Stereotactic Radiosurgery Society",
+    "start": "2028-06-04",
+    "end": "2028-06-07",
+    "city": "Toronto",
+    "country": "Canada",
+    "url": "https://isrscongress.org/",
+    "topics": [
+      "oncology",
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "TROG report on ISRS 2026 announcing next congress"
+  },
+  {
+    "id": "mds-2028",
+    "name": "MDS International Congress 2028",
+    "org": "International Parkinson and Movement Disorder Society",
+    "start": "2028-09-10",
+    "end": "2028-09-14",
+    "city": "Montreal",
+    "country": "Canada",
+    "url": "https://www.movementdisorders.org/Events",
+    "topics": [
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "movementdisorders.org events page"
+  },
+  {
+    "id": "cns-2028",
+    "name": "CNS 2028 Annual Meeting",
+    "org": "Congress of Neurological Surgeons",
+    "start": "2028-09-16",
+    "end": "2028-09-20",
+    "city": "Nashville",
+    "country": "USA",
+    "url": "https://www.cns.org/annualmeeting",
+    "topics": [
+      "general"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": false,
+    "source": "congressagenda.com and showsbee (showsbee gives 16-18 Sep); not on cns.org"
+  },
+  {
+    "id": "eec-2028",
+    "name": "17th European Epilepsy Congress",
+    "org": "International League Against Epilepsy",
+    "start": "2028-09-23",
+    "end": "2028-09-27",
+    "city": "London",
+    "country": "UK",
+    "url": "https://www.ilae.org/eec2028",
+    "topics": [
+      "epilepsy",
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "ILAE EEC 2026 closing message; ilae.org/eec2028",
+    "note": "Session proposal deadline 2026-12-23"
+  },
+  {
+    "id": "wssfn-2028",
+    "name": "WSSFN 2028 Congress",
+    "org": "World Society for Stereotactic and Functional Neurosurgery",
+    "start": "2028-10-11",
+    "end": "2028-10-14",
+    "city": "Toronto",
+    "country": "Canada",
+    "url": "https://www.wssfn.org/",
+    "topics": [
+      "functional"
+    ],
+    "type": "congress",
+    "abstractDeadline": null,
+    "confirmed": true,
+    "source": "wssfn.org news/agenda"
+  }
+]

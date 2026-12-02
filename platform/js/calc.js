@@ -49,7 +49,7 @@ function sumCalc(entry, root, onResult) {
     const answered = radios.filter((it, i) => state[it.id || 'i' + items.indexOf(it)] != null).length;
     const total = items.reduce((s, it, i) => { const v = state[it.id || 'i' + i]; return s + (v == null ? 0 : typeof v === 'object' ? v.p : v); }, 0);
     const complete = answered === radios.length;
-    const b = band(entry, total);
+    const b = complete ? band(entry, total) : null;
     const parts = items.filter((it) => !it.check && it.abbr).map((it, i) => it.abbr + (state[it.id] ? state[it.id].p : '?'));
     const text = `${entry.abbr || entry.name} ${total}${parts.length ? ' (' + parts.join(' ') + ')' : ''}${b ? ' · ' + b.label : ''}`;
     onResult({ value: total, complete, band: b, text, partial: !complete && radios.length > 0 });

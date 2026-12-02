@@ -1,0 +1,4814 @@
+[
+  {
+    "id": "mjoa",
+    "name": "Modified Japanese Orthopaedic Association Score",
+    "abbr": "mJOA",
+    "aliases": [
+      "modified JOA",
+      "Benzel mJOA",
+      "mJOA 18-point"
+    ],
+    "category": "spine",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Clinician-rated 18-point severity score for degenerative cervical myelopathy covering upper- and lower-limb motor function, upper-limb sensation and micturition. Lower scores mean worse myelopathy.",
+    "items": [
+      {
+        "id": "ue_motor",
+        "label": "Motor dysfunction, upper extremities",
+        "options": [
+          {
+            "label": "Unable to move hands",
+            "points": 0
+          },
+          {
+            "label": "Unable to eat with a spoon, but able to move hands",
+            "points": 1
+          },
+          {
+            "label": "Unable to button shirt, but able to eat with a spoon",
+            "points": 2
+          },
+          {
+            "label": "Able to button shirt with great difficulty",
+            "points": 3
+          },
+          {
+            "label": "Able to button shirt with slight difficulty",
+            "points": 4
+          },
+          {
+            "label": "No dysfunction",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "id": "le_motor",
+        "label": "Motor dysfunction, lower extremities",
+        "options": [
+          {
+            "label": "Complete loss of motor and sensory function",
+            "points": 0
+          },
+          {
+            "label": "Sensory preservation without ability to move legs",
+            "points": 1
+          },
+          {
+            "label": "Able to move legs, but unable to walk",
+            "points": 2
+          },
+          {
+            "label": "Able to walk on flat floor with a walking aid (cane or crutch)",
+            "points": 3
+          },
+          {
+            "label": "Able to walk up and/or down stairs with hand rail",
+            "points": 4
+          },
+          {
+            "label": "Moderate-to-significant lack of stability, but able to walk up and/or down stairs without hand rail",
+            "points": 5
+          },
+          {
+            "label": "Mild lack of stability but walks unaided with smooth reciprocation",
+            "points": 6
+          },
+          {
+            "label": "No dysfunction",
+            "points": 7
+          }
+        ]
+      },
+      {
+        "id": "ue_sensory",
+        "label": "Sensory dysfunction, upper extremities",
+        "options": [
+          {
+            "label": "Complete loss of hand sensation",
+            "points": 0
+          },
+          {
+            "label": "Severe sensory loss or pain",
+            "points": 1
+          },
+          {
+            "label": "Mild sensory loss",
+            "points": 2
+          },
+          {
+            "label": "No sensory loss",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "sphincter",
+        "label": "Sphincter dysfunction",
+        "options": [
+          {
+            "label": "Unable to micturate voluntarily",
+            "points": 0
+          },
+          {
+            "label": "Marked difficulty with micturition",
+            "points": 1
+          },
+          {
+            "label": "Mild to moderate difficulty with micturition",
+            "points": 2
+          },
+          {
+            "label": "Normal micturition",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 18,
+        "max": 18,
+        "label": "Normal"
+      },
+      {
+        "min": 15,
+        "max": 17,
+        "label": "Mild myelopathy",
+        "detail": "Severity bands from Tetreault et al. 2017 (AO Spine DCM cohorts)."
+      },
+      {
+        "min": 12,
+        "max": 14,
+        "label": "Moderate myelopathy"
+      },
+      {
+        "min": 0,
+        "max": 11,
+        "label": "Severe myelopathy"
+      }
+    ],
+    "notes": "Benzel's Western adaptation of the JOA score (replaces chopstick use with spoon/buttoning). Several mJOA versions exist (e.g. 17-point variants); state which version is used. Recovery rate can be calculated with the Hirabayashi formula using a maximum of 18. Typical MCID cited around 1-2 points, varying with baseline severity.",
+    "tags": [
+      "myelopathy",
+      "cervical",
+      "dcm",
+      "outcome"
+    ],
+    "references": [
+      {
+        "citation": "Benzel EC, Lancon J, Kesterson L, Hadden T. Cervical laminectomy and dentate ligament section for cervical spondylotic myelopathy. J Spinal Disord. 1991;4(3):286-295.",
+        "pmid": "1802159",
+        "doi": "10.1097/00002517-199109000-00005",
+        "role": "original"
+      },
+      {
+        "citation": "Tetreault L, Kopjar B, Nouri A, et al. The modified Japanese Orthopaedic Association scale: establishing criteria for mild, moderate and severe impairment in patients with degenerative cervical myelopathy. Eur Spine J. 2017;26(1):78-84.",
+        "pmid": "27342612",
+        "doi": "10.1007/s00586-016-4660-8",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Item wording paraphrased from the Benzel 1991 table as commonly reproduced (AO Spine/Tetreault version); verify against the original article."
+      ]
+    }
+  },
+  {
+    "id": "joa-cervical",
+    "name": "Japanese Orthopaedic Association Score for Cervical Myelopathy",
+    "abbr": "JOA",
+    "aliases": [
+      "JOA score",
+      "JOA 17-point score",
+      "C-JOA"
+    ],
+    "category": "spine",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Original 17-point Japanese clinician-rated score for cervical compressive myelopathy (upper/lower limb motor, sensory, bladder). Widely used in Asian literature and for recovery-rate calculation.",
+    "items": [
+      {
+        "id": "ue_motor",
+        "label": "Motor function, upper extremity (fingers)",
+        "options": [
+          {
+            "label": "Unable to feed oneself with chopsticks or spoon",
+            "points": 0
+          },
+          {
+            "label": "Can use a spoon but not chopsticks",
+            "points": 1
+          },
+          {
+            "label": "Can use chopsticks with great difficulty",
+            "points": 2
+          },
+          {
+            "label": "Can use chopsticks with slight difficulty",
+            "points": 3
+          },
+          {
+            "label": "Normal",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "le_motor",
+        "label": "Motor function, lower extremity (gait)",
+        "options": [
+          {
+            "label": "Unable to walk",
+            "points": 0
+          },
+          {
+            "label": "Needs a cane or walking aid on flat ground",
+            "points": 1
+          },
+          {
+            "label": "Needs a walking aid or handrail on stairs only",
+            "points": 2
+          },
+          {
+            "label": "Can walk without aid but slowly/clumsily",
+            "points": 3
+          },
+          {
+            "label": "Normal",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "sens_ue",
+        "label": "Sensory function, upper extremity",
+        "options": [
+          {
+            "label": "Apparent sensory loss",
+            "points": 0
+          },
+          {
+            "label": "Minimal sensory loss",
+            "points": 1
+          },
+          {
+            "label": "Normal",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "sens_le",
+        "label": "Sensory function, lower extremity",
+        "options": [
+          {
+            "label": "Apparent sensory loss",
+            "points": 0
+          },
+          {
+            "label": "Minimal sensory loss",
+            "points": 1
+          },
+          {
+            "label": "Normal",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "sens_trunk",
+        "label": "Sensory function, trunk",
+        "options": [
+          {
+            "label": "Apparent sensory loss",
+            "points": 0
+          },
+          {
+            "label": "Minimal sensory loss",
+            "points": 1
+          },
+          {
+            "label": "Normal",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "bladder",
+        "label": "Bladder function",
+        "options": [
+          {
+            "label": "Urinary retention or incontinence",
+            "points": 0
+          },
+          {
+            "label": "Severe disturbance (inadequate evacuation, straining, dribbling)",
+            "points": 1
+          },
+          {
+            "label": "Mild disturbance (frequency, hesitancy)",
+            "points": 2
+          },
+          {
+            "label": "Normal",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 17,
+        "max": 17,
+        "label": "Normal"
+      },
+      {
+        "min": 0,
+        "max": 16,
+        "label": "Impaired",
+        "detail": "No universally accepted severity bands for the 17-point JOA; lower scores indicate more severe myelopathy."
+      }
+    ],
+    "notes": "Max 17. The 1994 JOA revision modified the upper-limb motor item (adding shoulder/elbow grading with negative points in some versions); state the version used. For a patient-reported Japanese instrument see JOACMEQ. Recovery rate (Hirabayashi) = (post - pre)/(17 - pre) x 100.",
+    "tags": [
+      "myelopathy",
+      "cervical",
+      "dcm",
+      "outcome"
+    ],
+    "references": [
+      {
+        "citation": "Japanese Orthopaedic Association. Scoring system for cervical myelopathy. J Jpn Orthop Assoc. 1994;68:490-503 (original 1975 version).",
+        "role": "original"
+      },
+      {
+        "citation": "Yonenobu K, Abumi K, Nagata K, Taketomi E, Ueyama K. Interobserver and intraobserver reliability of the Japanese Orthopaedic Association scoring system for evaluation of cervical compression myelopathy. Spine (Phila Pa 1976). 2001;26(17):1890-1894.",
+        "pmid": "11568701",
+        "doi": "10.1097/00007632-200109010-00014",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Original JOA publications are Japanese-language and not in PubMed; item wording reproduced from secondary English sources (1975 version) and should be checked against the original.",
+        "Confirm the citation details of the 1994 JOA revision."
+      ]
+    }
+  },
+  {
+    "id": "joa-recovery-rate",
+    "name": "JOA Recovery Rate (Hirabayashi method)",
+    "abbr": "RR",
+    "aliases": [
+      "Hirabayashi recovery rate",
+      "mJOA recovery rate"
+    ],
+    "category": "spine",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "Percentage of the possible improvement in JOA (or mJOA) score achieved after surgery for cervical myelopathy.",
+    "inputs": [
+      {
+        "id": "pre",
+        "label": "Preoperative score",
+        "min": 0,
+        "max": 18
+      },
+      {
+        "id": "post",
+        "label": "Postoperative score",
+        "min": 0,
+        "max": 18
+      },
+      {
+        "id": "maxs",
+        "label": "Scale maximum",
+        "options": [
+          {
+            "label": "JOA (17)",
+            "value": 17
+          },
+          {
+            "label": "mJOA (18)",
+            "value": 18
+          }
+        ]
+      }
+    ],
+    "formula": "(post - pre) / (maxs - pre) * 100",
+    "unit": "%",
+    "decimals": 0,
+    "interpretation": [
+      {
+        "min": -1000,
+        "max": -1,
+        "label": "Deterioration"
+      },
+      {
+        "min": 0,
+        "max": 49,
+        "label": "Fair/poor recovery",
+        "detail": "Commonly used descriptive bands: <50% fair/poor, 50-74% good, >=75% excellent; bands vary between studies."
+      },
+      {
+        "min": 50,
+        "max": 74,
+        "label": "Good recovery"
+      },
+      {
+        "min": 75,
+        "max": 100,
+        "label": "Excellent recovery"
+      }
+    ],
+    "notes": "Undefined when the preoperative score equals the maximum. Recovery-rate category cut-offs are not standardised; the bands shown are a common convention, not from Hirabayashi 1981.",
+    "tags": [
+      "myelopathy",
+      "cervical",
+      "outcome",
+      "recovery"
+    ],
+    "references": [
+      {
+        "citation": "Hirabayashi K, Miyakawa J, Satomi K, Maruyama T, Wakano K. Operative results and postoperative progression of ossification among patients with ossification of cervical posterior longitudinal ligament. Spine (Phila Pa 1976). 1981;6(4):354-364.",
+        "pmid": "6792717",
+        "doi": "10.1097/00007632-198107000-00005",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Recovery-rate interpretation bands are a literature convention; confirm the preferred bands for the platform."
+      ]
+    }
+  },
+  {
+    "id": "nurick",
+    "name": "Nurick Grade",
+    "abbr": "Nurick",
+    "aliases": [
+      "Nurick scale",
+      "Nurick myelopathy grade"
+    ],
+    "category": "spine",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Six-grade (0-5) disability scale for cervical spondylotic myelopathy based mainly on gait and employment.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "Root signs only",
+        "description": "Signs or symptoms of root involvement but without evidence of spinal cord disease."
+      },
+      {
+        "value": "1",
+        "label": "Cord signs, normal gait",
+        "description": "Signs of spinal cord disease but no difficulty in walking."
+      },
+      {
+        "value": "2",
+        "label": "Slight gait difficulty",
+        "description": "Slight difficulty in walking which does not prevent full-time employment."
+      },
+      {
+        "value": "3",
+        "label": "Gait limits employment",
+        "description": "Difficulty in walking which prevents full-time employment or the ability to do all housework, but not so severe as to require someone else's help to walk."
+      },
+      {
+        "value": "4",
+        "label": "Walks with help",
+        "description": "Able to walk only with someone else's help or with the aid of a frame."
+      },
+      {
+        "value": "5",
+        "label": "Chair-bound or bedridden",
+        "description": "Chair-bound or bedridden."
+      }
+    ],
+    "notes": "Insensitive to upper-limb dysfunction and small changes; heavily weighted to gait. Often used as an anchor for mJOA severity.",
+    "tags": [
+      "myelopathy",
+      "cervical",
+      "gait"
+    ],
+    "references": [
+      {
+        "citation": "Nurick S. The pathogenesis of the spinal cord disorder associated with cervical spondylosis. Brain. 1972;95(1):87-100.",
+        "pmid": "5023093",
+        "doi": "10.1093/brain/95.1.87",
+        "role": "original"
+      },
+      {
+        "citation": "Nurick S. The natural history and the results of surgical treatment of the spinal cord disorder associated with cervical spondylosis. Brain. 1972;95(1):101-108.",
+        "pmid": "5023079",
+        "doi": "10.1093/brain/95.1.101",
+        "role": "related"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "ranawat",
+    "name": "Ranawat Classification of Rheumatoid Cervical Myelopathy",
+    "abbr": "Ranawat",
+    "aliases": [
+      "Ranawat grade",
+      "Ranawat neurological classification"
+    ],
+    "category": "spine",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Neurological classification of patients with rheumatoid arthritis of the cervical spine, used for surgical decision-making and prognosis.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Pain only",
+        "description": "Pain, no neurological deficit."
+      },
+      {
+        "value": "II",
+        "label": "Subjective deficit",
+        "description": "Subjective weakness, hyperreflexia, dysaesthesia."
+      },
+      {
+        "value": "IIIA",
+        "label": "Objective deficit, ambulatory",
+        "description": "Objective weakness and long-tract signs; patient ambulatory."
+      },
+      {
+        "value": "IIIB",
+        "label": "Objective deficit, non-ambulatory",
+        "description": "Objective weakness and long-tract signs; patient quadriparetic and non-ambulatory.",
+        "detail": "Poorest surgical outcome and survival."
+      }
+    ],
+    "notes": "Applies to rheumatoid cervical instability (atlantoaxial subluxation, cranial settling, subaxial subluxation).",
+    "tags": [
+      "rheumatoid",
+      "cervical",
+      "myelopathy",
+      "atlantoaxial"
+    ],
+    "references": [
+      {
+        "citation": "Ranawat CS, O'Leary P, Pellicci P, Tsairis P, Marchisello P, Dorr L. Cervical spine fusion in rheumatoid arthritis. J Bone Joint Surg Am. 1979;61(7):1003-1010.",
+        "pmid": "489640",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "cooper-myelopathy-scale",
+    "name": "Cooper Myelopathy Scale",
+    "abbr": "CMS",
+    "aliases": [
+      "Cooper scale"
+    ],
+    "category": "spine",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Clinician-rated functional scale for cervical spondylotic myelopathy that grades upper-limb and lower-limb function separately on ordinal scales (higher = worse).",
+    "notes": "Upper and lower extremities are graded separately and are not summed. Upper limb ranges from no deficit through sensory symptoms only, mild motor deficit, severe impairment, to no useful function. Lower limb ranges from intact through abnormal but independent gait, walking with support, to unable to walk. Exact grade wording and the number of lower-limb grades differ between secondary sources, so item text is not reproduced here. Used in comparisons with Nurick, JOA, Prolo and EMS.",
+    "tags": [
+      "myelopathy",
+      "cervical",
+      "outcome"
+    ],
+    "references": [
+      {
+        "citation": "Chiles BW, Leonard MA, Choudhri HF, Cooper PR. Cervical spondylotic myelopathy: patterns of neurological deficit and recovery after anterior cervical decompression. Neurosurgery. 1999;44(4):762-769.",
+        "pmid": "10201301",
+        "doi": "10.1097/00006123-199904000-00041",
+        "role": "application"
+      },
+      {
+        "citation": "Vitzthum HE, Dalitz K. Analysis of five specific scores for cervical spondylogenic myelopathy. Eur Spine J. 2007;16(12):2096-2103.",
+        "pmid": "17922150",
+        "doi": "10.1007/s00586-007-0512-x",
+        "role": "review"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Original description of the Cooper Myelopathy Scale not identified in PubMed (secondary sources attribute it to Cooper/Epstein, 1980s); grades left unreproduced until the primary source is obtained.",
+        "Secondary sources disagree on whether the lower-limb scale is 0-4 or 0-5."
+      ]
+    }
+  },
+  {
+    "id": "odi",
+    "name": "Oswestry Disability Index",
+    "abbr": "ODI",
+    "aliases": [
+      "Oswestry",
+      "Oswestry Low Back Pain Disability Questionnaire",
+      "ODI 2.1a"
+    ],
+    "category": "spine",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Patient-reported questionnaire of disability due to low back pain, reported as a percentage (0-100%). Copyrighted; item wording not reproduced.",
+    "grades": [
+      {
+        "value": "0-20%",
+        "label": "Minimal disability",
+        "description": "Can cope with most activities of daily living; usually no treatment needed beyond advice."
+      },
+      {
+        "value": "21-40%",
+        "label": "Moderate disability",
+        "description": "More pain and difficulty with sitting, lifting and standing; conservative treatment usually sufficient."
+      },
+      {
+        "value": "41-60%",
+        "label": "Severe disability",
+        "description": "Pain is the main problem; detailed investigation required."
+      },
+      {
+        "value": "61-80%",
+        "label": "Crippled",
+        "description": "Back pain impinges on all aspects of life; positive intervention required."
+      },
+      {
+        "value": "81-100%",
+        "label": "Bed-bound or exaggerating",
+        "description": "Bed-bound or exaggerating symptoms."
+      }
+    ],
+    "notes": "10 sections (pain intensity, personal care, lifting, walking, sitting, standing, sleeping, sex life, social life, travelling), each scored 0-5. ODI (%) = total score / (5 x number of sections answered) x 100; a section may be omitted (e.g. sex life) and the denominator reduced accordingly. Use the licensed version (ODI 2.1a, Mapi Research Trust / ePROVIDE). MCID commonly cited around 10 points (range 4-15 across studies).",
+    "tags": [
+      "low back pain",
+      "disability",
+      "prom",
+      "lumbar"
+    ],
+    "references": [
+      {
+        "citation": "Fairbank JC, Couper J, Davies JB, O'Brien JP. The Oswestry low back pain disability questionnaire. Physiotherapy. 1980;66(8):271-273.",
+        "pmid": "6450426",
+        "role": "original"
+      },
+      {
+        "citation": "Fairbank JC, Pynsent PB. The Oswestry Disability Index. Spine (Phila Pa 1976). 2000;25(22):2940-2952.",
+        "pmid": "11074683",
+        "doi": "10.1097/00007632-200011150-00017",
+        "role": "review"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Severity bands are from the 1980 original as reproduced in Fairbank & Pynsent 2000; confirm against the licensed manual."
+      ]
+    }
+  },
+  {
+    "id": "ndi",
+    "name": "Neck Disability Index",
+    "abbr": "NDI",
+    "aliases": [
+      "Vernon-Mior Neck Disability Index"
+    ],
+    "category": "spine",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Patient-reported 10-item questionnaire of disability due to neck pain, adapted from the ODI. Copyrighted; item wording not reproduced.",
+    "grades": [
+      {
+        "value": "0-4",
+        "label": "No disability",
+        "description": "Raw score out of 50."
+      },
+      {
+        "value": "5-14",
+        "label": "Mild disability",
+        "description": "Raw score out of 50."
+      },
+      {
+        "value": "15-24",
+        "label": "Moderate disability",
+        "description": "Raw score out of 50."
+      },
+      {
+        "value": "25-34",
+        "label": "Severe disability",
+        "description": "Raw score out of 50."
+      },
+      {
+        "value": ">=35",
+        "label": "Complete disability",
+        "description": "Raw score out of 50."
+      }
+    ],
+    "notes": "10 items (pain intensity, personal care, lifting, reading, headaches, concentration, work, driving, sleeping, recreation), each 0-5; raw total 0-50, often doubled to a percentage (0-100%). With missing items: % = total / (5 x items answered) x 100. Copyright held by the author (H. Vernon); use the official form. MCID commonly cited 5-10 raw points (10-20%).",
+    "tags": [
+      "neck pain",
+      "disability",
+      "prom",
+      "cervical"
+    ],
+    "references": [
+      {
+        "citation": "Vernon H, Mior S. The Neck Disability Index: a study of reliability and validity. J Manipulative Physiol Ther. 1991;14(7):409-415.",
+        "pmid": "1834753",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Severity bands (0-4/5-14/15-24/25-34/>=35) are from Vernon's later scoring guidance as commonly reproduced, not the 1991 abstract; verify against the official NDI manual."
+      ]
+    }
+  },
+  {
+    "id": "pain-nrs-vas",
+    "name": "Numeric Rating Scale / Visual Analogue Scale for Pain",
+    "abbr": "NRS / VAS",
+    "aliases": [
+      "VAS pain",
+      "NRS pain",
+      "pain score",
+      "NPRS"
+    ],
+    "category": "spine",
+    "kind": "scale",
+    "type": "sum",
+    "summary": "Single-item pain intensity rating: NRS 0-10 (0 = no pain, 10 = worst imaginable) or VAS on a 100 mm line. Used for back, leg, neck and arm pain separately.",
+    "items": [
+      {
+        "id": "nrs",
+        "label": "Pain intensity (NRS 0-10)",
+        "options": [
+          {
+            "label": "0",
+            "points": 0
+          },
+          {
+            "label": "1",
+            "points": 1
+          },
+          {
+            "label": "2",
+            "points": 2
+          },
+          {
+            "label": "3",
+            "points": 3
+          },
+          {
+            "label": "4",
+            "points": 4
+          },
+          {
+            "label": "5",
+            "points": 5
+          },
+          {
+            "label": "6",
+            "points": 6
+          },
+          {
+            "label": "7",
+            "points": 7
+          },
+          {
+            "label": "8",
+            "points": 8
+          },
+          {
+            "label": "9",
+            "points": 9
+          },
+          {
+            "label": "10",
+            "points": 10
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0,
+        "label": "No pain"
+      },
+      {
+        "min": 1,
+        "max": 3,
+        "label": "Mild pain"
+      },
+      {
+        "min": 4,
+        "max": 6,
+        "label": "Moderate pain"
+      },
+      {
+        "min": 7,
+        "max": 10,
+        "label": "Severe pain"
+      }
+    ],
+    "notes": "VAS (100 mm) cut-points reported by Hawker et al.: 0-4 mm no pain, 5-44 mild, 45-74 moderate, 75-100 severe. Record back and leg (or neck and arm) pain separately and state the recall period. MCID commonly cited around 2 points NRS / 15-20 mm VAS, depending on population.",
+    "tags": [
+      "pain",
+      "prom",
+      "outcome"
+    ],
+    "references": [
+      {
+        "citation": "Hawker GA, Mian S, Kendzerska T, French M. Measures of adult pain: Visual Analog Scale for Pain (VAS Pain), Numeric Rating Scale for Pain (NRS Pain), McGill Pain Questionnaire (MPQ), Short-Form McGill Pain Questionnaire (SF-MPQ), Chronic Pain Grade Scale (CPGS), Short Form-36 Bodily Pain Scale (SF-36 BPS), and Measure of Intermittent and Constant Osteoarthritis Pain (ICOAP). Arthritis Care Res (Hoboken). 2011;63 Suppl 11:S240-S252.",
+        "pmid": "22588748",
+        "doi": "10.1002/acr.20543",
+        "role": "review"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "NRS severity bands (1-3/4-6/7-10) are a widely used convention; confirm against Hawker 2011 full text."
+      ]
+    }
+  },
+  {
+    "id": "modic",
+    "name": "Modic Classification of Vertebral Endplate Changes",
+    "abbr": "Modic",
+    "aliases": [
+      "Modic changes",
+      "MC type 1 2 3",
+      "endplate signal changes"
+    ],
+    "category": "spine",
+    "kind": "classification",
+    "type": "select",
+    "summary": "MRI classification of vertebral body marrow signal changes adjacent to degenerated discs.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Oedema/inflammatory",
+        "description": "Low signal on T1, high signal on T2.",
+        "detail": "Histology: endplate fissuring and vascularised fibrous tissue. Often converts to type 2; associated with low back pain in some studies."
+      },
+      {
+        "value": "2",
+        "label": "Fatty",
+        "description": "High signal on T1, iso- or slightly high signal on T2.",
+        "detail": "Histology: yellow (fatty) marrow replacement; tends to be stable."
+      },
+      {
+        "value": "3",
+        "label": "Sclerotic",
+        "description": "Low signal on both T1 and T2.",
+        "detail": "Corresponds to subchondral bony sclerosis on radiographs."
+      }
+    ],
+    "notes": "Types 1 and 2 were defined by Modic et al. 1988 (Radiology 166); type 3 was described in the companion review the same year. Mixed types (e.g. 1/2) are reported. Exclude infection (discitis) when type 1 change is present with disc T2 hyperintensity and endplate erosion.",
+    "tags": [
+      "mri",
+      "lumbar",
+      "degeneration",
+      "endplate"
+    ],
+    "references": [
+      {
+        "citation": "Modic MT, Steinberg PM, Ross JS, Masaryk TJ, Carter JR. Degenerative disk disease: assessment of changes in vertebral body marrow with MR imaging. Radiology. 1988;166(1 Pt 1):193-199.",
+        "pmid": "3336678",
+        "doi": "10.1148/radiology.166.1.3336678",
+        "role": "original"
+      },
+      {
+        "citation": "Modic MT, Masaryk TJ, Ross JS, Carter JR. Imaging of degenerative disk disease. Radiology. 1988;168(1):177-186.",
+        "pmid": "3289089",
+        "doi": "10.1148/radiology.168.1.3289089",
+        "role": "related"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Type 3 attribution to the Radiology 168 review is from secondary sources (no abstract in PubMed); verify."
+      ]
+    }
+  },
+  {
+    "id": "pfirrmann",
+    "name": "Pfirrmann Grading of Lumbar Disc Degeneration",
+    "abbr": "Pfirrmann",
+    "aliases": [
+      "Pfirrmann grade",
+      "disc degeneration grade"
+    ],
+    "category": "spine",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Five-grade MRI (sagittal T2) classification of lumbar intervertebral disc degeneration.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Normal",
+        "description": "Homogeneous, bright white disc; clear nucleus/annulus distinction; signal hyperintense, isointense to CSF; normal disc height."
+      },
+      {
+        "value": "II",
+        "label": "Inhomogeneous, bright",
+        "description": "Inhomogeneous with or without horizontal bands; clear nucleus/annulus distinction; hyperintense, isointense to CSF; normal height."
+      },
+      {
+        "value": "III",
+        "label": "Grey",
+        "description": "Inhomogeneous, grey; unclear nucleus/annulus distinction; intermediate signal; normal to slightly decreased height."
+      },
+      {
+        "value": "IV",
+        "label": "Grey to black",
+        "description": "Inhomogeneous, grey to black; lost nucleus/annulus distinction; intermediate to hypointense signal; normal to moderately decreased height."
+      },
+      {
+        "value": "V",
+        "label": "Black, collapsed",
+        "description": "Inhomogeneous, black; lost distinction; hypointense signal; collapsed disc space."
+      }
+    ],
+    "notes": "An 8-grade modification (Griffith 2007) exists for elderly spines with more advanced degeneration.",
+    "tags": [
+      "mri",
+      "lumbar",
+      "disc",
+      "degeneration"
+    ],
+    "references": [
+      {
+        "citation": "Pfirrmann CW, Metzdorf A, Zanetti M, Hodler J, Boos N. Magnetic resonance classification of lumbar intervertebral disc degeneration. Spine (Phila Pa 1976). 2001;26(17):1873-1878.",
+        "pmid": "11568697",
+        "doi": "10.1097/00007632-200109010-00011",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "schizas",
+    "name": "Schizas Grading of Lumbar Central Canal Stenosis",
+    "abbr": "Schizas",
+    "aliases": [
+      "Schizas classification",
+      "morphological grading of lumbar stenosis"
+    ],
+    "category": "spine",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Seven-grade qualitative MRI grading of lumbar central stenosis based on the rootlet-to-CSF ratio within the dural sac on axial T2 images.",
+    "grades": [
+      {
+        "value": "A1",
+        "label": "No or minor stenosis",
+        "description": "Rootlets lie dorsally and occupy less than half of the dural sac area."
+      },
+      {
+        "value": "A2",
+        "label": "No or minor stenosis",
+        "description": "Rootlets lie dorsally in contact with the dura but in a horseshoe configuration."
+      },
+      {
+        "value": "A3",
+        "label": "No or minor stenosis",
+        "description": "Rootlets lie dorsally and occupy more than half of the dural sac area."
+      },
+      {
+        "value": "A4",
+        "label": "No or minor stenosis",
+        "description": "Rootlets lie centrally and occupy the majority of the dural sac area."
+      },
+      {
+        "value": "B",
+        "label": "Moderate stenosis",
+        "description": "Rootlets occupy the whole dural sac but can still be individualised; some CSF present, giving a grainy appearance."
+      },
+      {
+        "value": "C",
+        "label": "Severe stenosis",
+        "description": "No rootlets recognisable; dural sac homogeneous grey with no CSF signal; epidural fat present posteriorly.",
+        "detail": "More likely to fail conservative treatment."
+      },
+      {
+        "value": "D",
+        "label": "Extreme stenosis",
+        "description": "As C, plus no epidural fat visible posteriorly."
+      }
+    ],
+    "notes": "Grade at the level of maximal narrowing. Morphological grade correlated poorly with ODI but C/D grades predicted failure of conservative care.",
+    "tags": [
+      "mri",
+      "lumbar",
+      "stenosis"
+    ],
+    "references": [
+      {
+        "citation": "Schizas C, Theumann N, Burn A, et al. Qualitative grading of severity of lumbar spinal stenosis based on the morphology of the dural sac on magnetic resonance images. Spine (Phila Pa 1976). 2010;35(21):1919-1924.",
+        "pmid": "20671589",
+        "doi": "10.1097/BRS.0b013e3181d359bd",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Sub-grade A1-A4 wording taken from commonly reproduced table; abstract confirms A/B (CSF present) vs C/D (no CSF). Verify A1-A4 wording against the full text."
+      ]
+    }
+  },
+  {
+    "id": "lee-foraminal-stenosis",
+    "name": "Lee Grading of Lumbar Foraminal Stenosis",
+    "abbr": "Lee grade",
+    "aliases": [
+      "Lee foraminal grading",
+      "foraminal stenosis MRI grade"
+    ],
+    "category": "spine",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Four-grade sagittal MRI grading of lumbar foraminal stenosis based on perineural fat obliteration and nerve-root morphology.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "Normal",
+        "description": "No foraminal stenosis."
+      },
+      {
+        "value": "1",
+        "label": "Mild",
+        "description": "Perineural fat obliteration in two opposing directions (vertical or transverse)."
+      },
+      {
+        "value": "2",
+        "label": "Moderate",
+        "description": "Perineural fat obliteration in all four directions (vertical and transverse) without morphological change of the nerve root."
+      },
+      {
+        "value": "3",
+        "label": "Severe",
+        "description": "Nerve root collapse or morphological change."
+      }
+    ],
+    "notes": "Assessed on sagittal T1-weighted images through the foramen. Showed near-perfect inter- and intraobserver agreement.",
+    "tags": [
+      "mri",
+      "lumbar",
+      "foraminal stenosis",
+      "radiculopathy"
+    ],
+    "references": [
+      {
+        "citation": "Lee S, Lee JW, Yeom JS, et al. A practical MRI grading system for lumbar foraminal stenosis. AJR Am J Roentgenol. 2010;194(4):1095-1098.",
+        "pmid": "20308517",
+        "doi": "10.2214/AJR.09.2772",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "meyerding",
+    "name": "Meyerding Grade of Spondylolisthesis",
+    "abbr": "Meyerding",
+    "aliases": [
+      "spondylolisthesis grade",
+      "Meyerding classification"
+    ],
+    "category": "spine",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Grades the severity of anterior vertebral slip on a lateral radiograph by the percentage of translation relative to the AP width of the vertebra below.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Low grade",
+        "description": "Slip up to 25%."
+      },
+      {
+        "value": "II",
+        "label": "Low grade",
+        "description": "Slip 26-50%."
+      },
+      {
+        "value": "III",
+        "label": "High grade",
+        "description": "Slip 51-75%."
+      },
+      {
+        "value": "IV",
+        "label": "High grade",
+        "description": "Slip 76-100%."
+      },
+      {
+        "value": "V",
+        "label": "Spondyloptosis",
+        "description": "Slip greater than 100% (vertebral body completely anterior to the one below)."
+      }
+    ],
+    "notes": "Grades I-II are low-grade, III-V high-grade. Grade V (spondyloptosis) was added after Meyerding's original four grades. Measure on standing lateral radiographs where possible; supine MRI can underestimate dynamic slips. See also meyerding-slip-percentage.",
+    "tags": [
+      "spondylolisthesis",
+      "lumbar",
+      "radiograph"
+    ],
+    "references": [
+      {
+        "citation": "Meyerding HW. Spondylolisthesis. Surg Gynecol Obstet. 1932;54:371-377.",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Original 1932 article is not indexed in PubMed; citation not PMID-verifiable.",
+        "Boundaries (25/50/75/100%) as conventionally used; Meyerding's original method divided the S1 endplate into quarters."
+      ]
+    }
+  },
+  {
+    "id": "meyerding-slip-percentage",
+    "name": "Spondylolisthesis Slip Percentage",
+    "abbr": "Slip %",
+    "aliases": [
+      "percentage slip",
+      "Taillard index"
+    ],
+    "category": "spine",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "Calculates percentage anterior translation of the upper vertebra relative to the AP width of the superior endplate of the vertebra below, mapped to Meyerding grade.",
+    "inputs": [
+      {
+        "id": "slip",
+        "label": "Anterior translation (posterior edge of upper body to posterior edge of lower body)",
+        "unit": "mm",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "id": "width",
+        "label": "AP width of superior endplate of the lower vertebra",
+        "unit": "mm",
+        "min": 1,
+        "max": 100
+      }
+    ],
+    "formula": "slip / width * 100",
+    "unit": "%",
+    "decimals": 0,
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 25,
+        "label": "Meyerding I"
+      },
+      {
+        "min": 26,
+        "max": 50,
+        "label": "Meyerding II"
+      },
+      {
+        "min": 51,
+        "max": 75,
+        "label": "Meyerding III"
+      },
+      {
+        "min": 76,
+        "max": 100,
+        "label": "Meyerding IV"
+      },
+      {
+        "min": 101,
+        "max": 1000,
+        "label": "Meyerding V (spondyloptosis)"
+      }
+    ],
+    "notes": "At L5-S1, use the S1 superior endplate width. Dome-shaped S1 and remodelling make measurement less reliable in high-grade dysplastic slips.",
+    "tags": [
+      "spondylolisthesis",
+      "lumbar",
+      "radiograph"
+    ],
+    "references": [
+      {
+        "citation": "Meyerding HW. Spondylolisthesis. Surg Gynecol Obstet. 1932;54:371-377.",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Original 1932 article is not indexed in PubMed; citation not PMID-verifiable."
+      ]
+    }
+  },
+  {
+    "id": "wiltse-spondylolisthesis",
+    "name": "Wiltse-Newman-Macnab Classification of Spondylolisthesis",
+    "abbr": "Wiltse",
+    "aliases": [
+      "Wiltse classification",
+      "aetiological spondylolisthesis classification"
+    ],
+    "category": "spine",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Aetiological classification of spondylolysis and spondylolisthesis.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Dysplastic",
+        "description": "Congenital dysplasia of the upper sacrum or L5 neural arch allowing slip."
+      },
+      {
+        "value": "IIA",
+        "label": "Isthmic - lytic",
+        "description": "Fatigue (stress) fracture of the pars interarticularis."
+      },
+      {
+        "value": "IIB",
+        "label": "Isthmic - elongated",
+        "description": "Elongated but intact pars (repeated healed microfractures)."
+      },
+      {
+        "value": "IIC",
+        "label": "Isthmic - acute fracture",
+        "description": "Acute fracture of the pars."
+      },
+      {
+        "value": "III",
+        "label": "Degenerative",
+        "description": "Long-standing segmental instability and facet arthrosis; intact pars; most common at L4-L5."
+      },
+      {
+        "value": "IV",
+        "label": "Traumatic",
+        "description": "Acute fracture of posterior elements other than the pars."
+      },
+      {
+        "value": "V",
+        "label": "Pathological",
+        "description": "Generalised or local bone disease (e.g. tumour, osteogenesis imperfecta, Paget)."
+      }
+    ],
+    "notes": "A sixth type, post-surgical (iatrogenic), was added in later revisions. Marchetti-Bartolozzi is an alternative developmental/acquired classification.",
+    "tags": [
+      "spondylolisthesis",
+      "lumbar",
+      "pars"
+    ],
+    "references": [
+      {
+        "citation": "Wiltse LL, Newman PH, Macnab I. Classification of spondylolisis and spondylolisthesis. Clin Orthop Relat Res. 1976;(117):23-29.",
+        "pmid": "1277669",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "msu-disc-herniation",
+    "name": "Michigan State University Classification of Lumbar Disc Herniation",
+    "abbr": "MSU",
+    "aliases": [
+      "MSU classification",
+      "Mysliwiec classification"
+    ],
+    "category": "spine",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Axial T2 MRI classification of lumbar disc herniation by size (1-3) and location (A-C) relative to the intra-facet line, intended to give objective criteria for discectomy.",
+    "grades": [
+      {
+        "value": "Size 1",
+        "label": "Small",
+        "description": "Herniation extends up to 50% of the distance from the disc margin to the intra-facet line."
+      },
+      {
+        "value": "Size 2",
+        "label": "Medium",
+        "description": "Herniation extends more than 50% of that distance, up to the intra-facet line."
+      },
+      {
+        "value": "Size 3",
+        "label": "Large",
+        "description": "Herniation extends beyond the intra-facet line."
+      },
+      {
+        "value": "Location A",
+        "label": "Central",
+        "description": "Central zone (central portion of the intra-facet line)."
+      },
+      {
+        "value": "Location B",
+        "label": "Lateral/subarticular",
+        "description": "Lateral to zone A, up to the medial border of the facet joint (right or left)."
+      },
+      {
+        "value": "Location C",
+        "label": "Far lateral/foraminal",
+        "description": "Beyond the facet edge (foraminal/extraforaminal)."
+      },
+      {
+        "value": "Location AB",
+        "label": "Straddling",
+        "description": "Herniation straddling zones A and B."
+      }
+    ],
+    "notes": "Measured on the axial T2 slice of maximal herniation; the intra-facet line joins the medial edges of the facet joints. Combined types (e.g. 2-B, 2-AB) were most often selected for surgery; size-1 lesions were excluded from surgery in the validation series.",
+    "tags": [
+      "mri",
+      "lumbar",
+      "disc herniation",
+      "discectomy"
+    ],
+    "references": [
+      {
+        "citation": "Mysliwiec LW, Cholewicki J, Winkelpleck MD, Eis GP. MSU classification for herniated lumbar discs on MRI: toward developing objective criteria for surgical selection. Eur Spine J. 2010;19(7):1087-1093.",
+        "pmid": "20084410",
+        "doi": "10.1007/s00586-009-1274-4",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Exact size thresholds and zone boundaries were reconstructed from secondary sources; PMC full text was unavailable. Verify against the original figure before clinical use."
+      ]
+    }
+  },
+  {
+    "id": "fardon-disc-nomenclature",
+    "name": "Lumbar Disc Nomenclature (Fardon, version 2.0)",
+    "abbr": "NASS/ASSR/ASNR nomenclature",
+    "aliases": [
+      "Fardon nomenclature",
+      "disc herniation terminology",
+      "protrusion extrusion sequestration"
+    ],
+    "category": "spine",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Consensus terminology for lumbar disc pathology (NASS, ASSR, ASNR), including definitions of bulge, protrusion, extrusion and sequestration.",
+    "grades": [
+      {
+        "value": "Bulge",
+        "label": "Bulging disc",
+        "description": "Disc tissue extends beyond the ring apophyses over more than 25% (>90 degrees) of the disc circumference; not a herniation."
+      },
+      {
+        "value": "Herniation",
+        "label": "Localised displacement",
+        "description": "Localised displacement of disc material beyond the disc space limits, involving less than 25% of the circumference (focal <25%; broad-based 25-50%)."
+      },
+      {
+        "value": "Protrusion",
+        "label": "Herniation - protrusion",
+        "description": "Greatest distance between the edges of displaced material beyond the disc space is less than the distance between the edges of its base, in any plane."
+      },
+      {
+        "value": "Extrusion",
+        "label": "Herniation - extrusion",
+        "description": "In at least one plane, distance between edges of displaced material is greater than the base, or no continuity exists between displaced material and the parent disc."
+      },
+      {
+        "value": "Sequestration",
+        "label": "Extrusion subtype",
+        "description": "Displaced material has lost all continuity with the parent disc."
+      },
+      {
+        "value": "Migration",
+        "label": "Displacement away from the site of extrusion",
+        "description": "Displacement away from the opening in the annulus, sequestered or not."
+      }
+    ],
+    "notes": "Also defines zones (central, subarticular, foraminal, extraforaminal) and levels (discal, infrapedicular, pedicular, suprapedicular), annular fissure (preferred over 'tear'), and containment. Reference document; see full paper for the glossary.",
+    "tags": [
+      "mri",
+      "lumbar",
+      "disc herniation",
+      "terminology"
+    ],
+    "references": [
+      {
+        "citation": "Fardon DF, Williams AL, Dohring EJ, Murtagh FR, Gabriel Rothman SL, Sze GK. Lumbar disc nomenclature: version 2.0: Recommendations of the combined task forces of the North American Spine Society, the American Society of Spine Radiology and the American Society of Neuroradiology. Spine J. 2014;14(11):2525-2545.",
+        "pmid": "24768732",
+        "doi": "10.1016/j.spinee.2014.04.022",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "castellvi",
+    "name": "Castellvi Classification of Lumbosacral Transitional Vertebrae",
+    "abbr": "Castellvi",
+    "aliases": [
+      "LSTV classification",
+      "sacralisation",
+      "lumbarisation"
+    ],
+    "category": "spine",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Radiographic classification of lumbosacral transitional vertebrae by transverse process morphology and articulation/fusion with the sacrum.",
+    "grades": [
+      {
+        "value": "Ia",
+        "label": "Dysplastic TP, unilateral",
+        "description": "Enlarged triangular transverse process at least 19 mm craniocaudal height, unilateral."
+      },
+      {
+        "value": "Ib",
+        "label": "Dysplastic TP, bilateral",
+        "description": "As Ia, bilateral."
+      },
+      {
+        "value": "IIa",
+        "label": "Incomplete, unilateral",
+        "description": "Pseudoarticulation (diarthrodial joint) between enlarged transverse process and sacrum, unilateral."
+      },
+      {
+        "value": "IIb",
+        "label": "Incomplete, bilateral",
+        "description": "As IIa, bilateral."
+      },
+      {
+        "value": "IIIa",
+        "label": "Complete fusion, unilateral",
+        "description": "Complete osseous fusion of transverse process with sacrum, unilateral."
+      },
+      {
+        "value": "IIIb",
+        "label": "Complete fusion, bilateral",
+        "description": "As IIIa, bilateral."
+      },
+      {
+        "value": "IV",
+        "label": "Mixed",
+        "description": "Type IIa on one side and type IIIa on the other."
+      }
+    ],
+    "notes": "Correct level numbering (count from C2 or use whole-spine imaging) is essential to avoid wrong-level surgery. Bertolotti syndrome refers to LSTV-associated pain.",
+    "tags": [
+      "lumbar",
+      "anatomy",
+      "transitional vertebra",
+      "wrong level"
+    ],
+    "references": [
+      {
+        "citation": "Castellvi AE, Goldstein LA, Chan DP. Lumbosacral transitional vertebrae and their relationship with lumbar extradural defects. Spine (Phila Pa 1976). 1984;9(5):493-495.",
+        "pmid": "6495013",
+        "doi": "10.1097/00007632-198407000-00014",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "torg-pavlov-ratio",
+    "name": "Torg-Pavlov Ratio",
+    "abbr": "Torg ratio",
+    "aliases": [
+      "Pavlov ratio",
+      "canal-to-body ratio",
+      "cervical stenosis ratio"
+    ],
+    "category": "spine",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "Ratio of sagittal spinal canal diameter to vertebral body AP diameter on lateral cervical radiograph, independent of magnification, used to identify developmental cervical stenosis.",
+    "inputs": [
+      {
+        "id": "canal",
+        "label": "Sagittal canal diameter (posterior vertebral body to spinolaminar line)",
+        "unit": "mm",
+        "min": 1,
+        "max": 40
+      },
+      {
+        "id": "body",
+        "label": "AP diameter of vertebral body at the same level (midpoint)",
+        "unit": "mm",
+        "min": 1,
+        "max": 40
+      }
+    ],
+    "formula": "canal / body",
+    "decimals": 2,
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0.79,
+        "label": "Suggests significant cervical stenosis (<0.80)"
+      },
+      {
+        "min": 0.8,
+        "max": 5,
+        "label": "Not stenotic by ratio (>=0.80); normal approx. 1.0"
+      }
+    ],
+    "notes": "High sensitivity but low positive predictive value, particularly in athletes with large vertebral bodies; confirm with MRI (space available for the cord).",
+    "tags": [
+      "cervical",
+      "stenosis",
+      "radiograph",
+      "athlete"
+    ],
+    "references": [
+      {
+        "citation": "Pavlov H, Torg JS, Robie B, Jahre C. Cervical spinal stenosis: determination with vertebral body ratio method. Radiology. 1987;164(3):771-775.",
+        "pmid": "3615879",
+        "doi": "10.1148/radiology.164.3.3615879",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "asia-impairment-scale",
+    "name": "ASIA Impairment Scale (ISNCSCI)",
+    "abbr": "AIS",
+    "aliases": [
+      "ASIA scale",
+      "ISNCSCI",
+      "International Standards for Neurological Classification of Spinal Cord Injury",
+      "AIS grade"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Grades completeness and severity of spinal cord injury from the standardised ISNCSCI motor and sensory examination; sacral sparing defines incompleteness.",
+    "grades": [
+      {
+        "value": "A",
+        "label": "Complete",
+        "description": "No sensory or motor function preserved in the sacral segments S4-S5."
+      },
+      {
+        "value": "B",
+        "label": "Sensory incomplete",
+        "description": "Sensory but not motor function preserved below the neurological level, including the sacral segments S4-S5 (light touch or pin prick at S4-S5, or deep anal pressure), AND no motor function preserved more than three levels below the motor level on either side."
+      },
+      {
+        "value": "C",
+        "label": "Motor incomplete",
+        "description": "Motor function preserved at the most caudal sacral segments for voluntary anal contraction, OR sensory incomplete with motor function preserved more than three levels below the ipsilateral motor level (key or non-key muscles); less than half of key muscle functions below the single neurological level of injury have muscle grade 3 or more."
+      },
+      {
+        "value": "D",
+        "label": "Motor incomplete",
+        "description": "Motor incomplete as defined for C, with at least half (half or more) of key muscle functions below the single neurological level of injury having muscle grade 3 or more."
+      },
+      {
+        "value": "E",
+        "label": "Normal",
+        "description": "Sensation and motor function as tested with ISNCSCI graded normal in all segments, in a patient who had prior deficits. Without an initial SCI, AIS is not assigned."
+      }
+    ],
+    "notes": "Motor: 10 key muscles per side graded 0-5 (C5 elbow flexors, C6 wrist extensors, C7 elbow extensors, C8 finger flexors of the middle finger distal phalanx, T1 little finger abductors; L2 hip flexors, L3 knee extensors, L4 ankle dorsiflexors, L5 long toe extensors, S1 ankle plantar flexors); UEMS 0-50, LEMS 0-50, total 0-100. Sensory: light touch and pin prick at 28 dermatomes per side graded 0-2 (0 absent, 1 altered, 2 normal), each total 0-112. Neurological level = most caudal segment with normal sensory and antigravity (>=3) motor function with normal rostral function. Zone of partial preservation is reported for AIS A (and since 2019 in some incomplete injuries). Classify after spinal shock and ideally at 72 h; use the official ISNCSCI worksheet and calculators.",
+    "tags": [
+      "spinal cord injury",
+      "neurological examination",
+      "asia"
+    ],
+    "references": [
+      {
+        "citation": "Kirshblum SC, Burns SP, Biering-Sorensen F, et al. International standards for neurological classification of spinal cord injury (revised 2011). J Spinal Cord Med. 2011;34(6):535-546.",
+        "pmid": "22330108",
+        "doi": "10.1179/204577211X13207446293695",
+        "role": "revision"
+      },
+      {
+        "citation": "Rupp R, Biering-Sørensen F, Burns SP, et al. International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019. Top Spinal Cord Inj Rehabil. 2021;27(2):1-22.",
+        "pmid": "34108832",
+        "doi": "10.46292/sci2702-1",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "frankel",
+    "name": "Frankel Grade",
+    "abbr": "Frankel",
+    "aliases": [
+      "Frankel classification",
+      "Frankel scale"
+    ],
+    "category": "spinetrauma",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Historic five-grade functional classification of spinal cord injury, the precursor of the ASIA Impairment Scale.",
+    "grades": [
+      {
+        "value": "A",
+        "label": "Complete",
+        "description": "Complete motor and sensory loss below the level of the lesion."
+      },
+      {
+        "value": "B",
+        "label": "Sensory only",
+        "description": "Some sensation preserved below the level, no motor function."
+      },
+      {
+        "value": "C",
+        "label": "Motor useless",
+        "description": "Some motor power preserved below the level but of no practical use."
+      },
+      {
+        "value": "D",
+        "label": "Motor useful",
+        "description": "Useful motor power below the level; patients can move the lower limbs and many can walk, with or without aids."
+      },
+      {
+        "value": "E",
+        "label": "Recovery",
+        "description": "Free of neurological symptoms (no weakness, sensory loss or sphincter disturbance); abnormal reflexes may persist."
+      }
+    ],
+    "notes": "Superseded by the ASIA/ISNCSCI AIS, which adds sacral sparing and muscle-grade thresholds. Still used in spinal metastasis scores (e.g. Tokuhashi).",
+    "tags": [
+      "spinal cord injury",
+      "neurological examination"
+    ],
+    "references": [
+      {
+        "citation": "Frankel HL, Hancock DO, Hyslop G, et al. The value of postural reduction in the initial management of closed injuries of the spine with paraplegia and tetraplegia. I. Paraplegia. 1969;7(3):179-192.",
+        "pmid": "5360915",
+        "doi": "10.1038/sc.1969.30",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "tlics",
+    "name": "Thoracolumbar Injury Classification and Severity Score",
+    "abbr": "TLICS",
+    "aliases": [
+      "TLISS",
+      "thoracolumbar injury severity score"
+    ],
+    "category": "spinetrauma",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Scores thoracolumbar injuries by morphology, neurological status and posterior ligamentous complex integrity to guide operative versus non-operative management.",
+    "items": [
+      {
+        "id": "morph",
+        "label": "Injury morphology (most severe)",
+        "options": [
+          {
+            "label": "Compression",
+            "points": 1
+          },
+          {
+            "label": "Burst (compression + 1)",
+            "points": 2
+          },
+          {
+            "label": "Translational / rotational",
+            "points": 3
+          },
+          {
+            "label": "Distraction",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "neuro",
+        "label": "Neurological status",
+        "options": [
+          {
+            "label": "Intact",
+            "points": 0
+          },
+          {
+            "label": "Nerve root injury",
+            "points": 2
+          },
+          {
+            "label": "Complete cord or conus medullaris injury",
+            "points": 2
+          },
+          {
+            "label": "Incomplete cord or conus medullaris injury",
+            "points": 3
+          },
+          {
+            "label": "Cauda equina syndrome",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "plc",
+        "label": "Posterior ligamentous complex",
+        "options": [
+          {
+            "label": "Intact",
+            "points": 0
+          },
+          {
+            "label": "Suspected / indeterminate",
+            "points": 2
+          },
+          {
+            "label": "Injured",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 3,
+        "label": "Non-operative"
+      },
+      {
+        "min": 4,
+        "max": 4,
+        "label": "Operative or non-operative (surgeon judgement)"
+      },
+      {
+        "min": 5,
+        "max": 10,
+        "label": "Operative"
+      }
+    ],
+    "notes": "Score the single most severe morphology at each level; for multiple injuries score each separately. Patient-specific modifiers (e.g. ankylosing spondylitis, severe chest injury, osteoporosis) are not scored but may influence decisions. Largely superseded by AO Spine TL classification in many centres.",
+    "tags": [
+      "thoracolumbar",
+      "fracture",
+      "surgical decision"
+    ],
+    "references": [
+      {
+        "citation": "Vaccaro AR, Lehman RA, Hurlbert RJ, et al. A new classification of thoracolumbar injuries: the importance of injury morphology, the integrity of the posterior ligamentous complex, and neurologic status. Spine (Phila Pa 1976). 2005;30(20):2325-2333.",
+        "pmid": "16227897",
+        "doi": "10.1097/01.brs.0000182986.43345.cb",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "ao-spine-thoracolumbar",
+    "name": "AO Spine Thoracolumbar Injury Classification",
+    "abbr": "AO Spine TL",
+    "aliases": [
+      "AOSpine TL classification",
+      "AO thoracolumbar",
+      "Vaccaro 2013"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Morphology-based classification of thoracolumbar injuries (types A compression, B tension band, C translation) with neurological status and modifiers.",
+    "grades": [
+      {
+        "value": "A0",
+        "label": "Minor, non-structural",
+        "description": "Fractures not compromising structural integrity (e.g. transverse or spinous process fractures)."
+      },
+      {
+        "value": "A1",
+        "label": "Wedge-compression",
+        "description": "Fracture of a single endplate without involvement of the posterior vertebral wall."
+      },
+      {
+        "value": "A2",
+        "label": "Split / pincer",
+        "description": "Fracture of both endplates without involvement of the posterior wall."
+      },
+      {
+        "value": "A3",
+        "label": "Incomplete burst",
+        "description": "Fracture of a single endplate with involvement of the posterior wall; tension band intact."
+      },
+      {
+        "value": "A4",
+        "label": "Complete burst",
+        "description": "Fracture of both endplates with involvement of the posterior wall; tension band intact."
+      },
+      {
+        "value": "B1",
+        "label": "Posterior tension band - transosseous",
+        "description": "Monosegmental osseous failure of the posterior tension band extending into the body (Chance fracture)."
+      },
+      {
+        "value": "B2",
+        "label": "Posterior tension band disruption",
+        "description": "Bony and/or ligamentous failure of the posterior tension band, together with a type A fracture (classify the A component separately)."
+      },
+      {
+        "value": "B3",
+        "label": "Anterior tension band (hyperextension)",
+        "description": "Injury through disc or body leading to hyperextension; posterior elements prevent gross displacement; common in ankylosed spines."
+      },
+      {
+        "value": "C",
+        "label": "Displacement / translation",
+        "description": "Displacement or dislocation of the cranial relative to the caudal segment in any plane (includes disruption of all elements)."
+      }
+    ],
+    "notes": "Hierarchical: C > B > A. Neurological status: N0 intact; N1 transient deficit, resolved; N2 radicular symptoms; N3 incomplete spinal cord or any cauda equina injury; N4 complete spinal cord injury; NX cannot be examined. Modifiers: M1 indeterminate tension band (PLC) injury on imaging; M2 patient-specific comorbidity relevant to treatment (e.g. ankylosing spondylitis, burns over the surgical site). Written as e.g. T12-L1 B2 (L1 A3) N3 M1. Point-based treatment guidance: see tl-aosis.",
+    "tags": [
+      "thoracolumbar",
+      "fracture",
+      "ao spine"
+    ],
+    "references": [
+      {
+        "citation": "Vaccaro AR, Oner C, Kepler CK, et al. AOSpine thoracolumbar spine injury classification system: fracture description, neurological status, and key modifiers. Spine (Phila Pa 1976). 2013;38(23):2028-2037.",
+        "pmid": "23970107",
+        "doi": "10.1097/BRS.0b013e3182a8a381",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "tl-aosis",
+    "name": "Thoracolumbar AO Spine Injury Score",
+    "abbr": "TL AOSIS",
+    "aliases": [
+      "AOSpine TL injury score",
+      "TL AO Spine Injury Score"
+    ],
+    "category": "spinetrauma",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Point score derived from the AO Spine thoracolumbar classification (morphology, neurology, M1 modifier) to support operative decision-making.",
+    "items": [
+      {
+        "id": "morph",
+        "label": "Morphology (highest)",
+        "options": [
+          {
+            "label": "A0",
+            "points": 0
+          },
+          {
+            "label": "A1",
+            "points": 1
+          },
+          {
+            "label": "A2",
+            "points": 2
+          },
+          {
+            "label": "A3",
+            "points": 3
+          },
+          {
+            "label": "A4",
+            "points": 5
+          },
+          {
+            "label": "B1",
+            "points": 5
+          },
+          {
+            "label": "B2",
+            "points": 6
+          },
+          {
+            "label": "B3",
+            "points": 7
+          },
+          {
+            "label": "C",
+            "points": 8
+          }
+        ]
+      },
+      {
+        "id": "neuro",
+        "label": "Neurological status",
+        "options": [
+          {
+            "label": "N0 intact",
+            "points": 0
+          },
+          {
+            "label": "N1 transient deficit",
+            "points": 1
+          },
+          {
+            "label": "N2 radicular",
+            "points": 2
+          },
+          {
+            "label": "N3 incomplete cord / cauda equina",
+            "points": 4
+          },
+          {
+            "label": "N4 complete cord",
+            "points": 4
+          },
+          {
+            "label": "NX not examinable",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "m1",
+        "label": "M1: indeterminate posterior ligamentous complex injury",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "m2",
+        "label": "M2: patient-specific modifier (scored 0, consider in decision)",
+        "check": true,
+        "points": 0
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 3,
+        "label": "Non-operative management usually indicated"
+      },
+      {
+        "min": 4,
+        "max": 5,
+        "label": "Operative or non-operative (surgeon judgement)"
+      },
+      {
+        "min": 6,
+        "max": 14,
+        "label": "Operative management usually indicated"
+      }
+    ],
+    "notes": "Developed from a survey of 100 surgeons worldwide. The original paper states surgical thresholds were not yet established; later AO Spine work suggested >5 favours surgery. Treat as decision support only.",
+    "tags": [
+      "thoracolumbar",
+      "fracture",
+      "ao spine",
+      "surgical decision"
+    ],
+    "references": [
+      {
+        "citation": "Kepler CK, Vaccaro AR, Schroeder GD, et al. The Thoracolumbar AOSpine Injury Score. Global Spine J. 2016;6(4):329-334.",
+        "pmid": "27190734",
+        "doi": "10.1055/s-0035-1563610",
+        "role": "original"
+      },
+      {
+        "citation": "Vaccaro AR, Oner C, Kepler CK, et al. AOSpine thoracolumbar spine injury classification system: fracture description, neurological status, and key modifiers. Spine (Phila Pa 1976). 2013;38(23):2028-2037.",
+        "pmid": "23970107",
+        "doi": "10.1097/BRS.0b013e3182a8a381",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Points for A1-A4, B1, N0-N3 and M1 confirmed in the abstract; A0, B2 (6), B3 (7), C (8), N4 (4), NX (3) and M2 (0) taken from secondary sources.",
+        "Treatment bands (0-3 / 4-5 / >5) are not established in the original paper; verify the platform's preferred algorithm."
+      ]
+    }
+  },
+  {
+    "id": "ao-spine-subaxial-cervical",
+    "name": "AO Spine Subaxial Cervical Spine Injury Classification",
+    "abbr": "AO Spine SCS",
+    "aliases": [
+      "AOSpine subaxial classification",
+      "AO cervical C3-C7"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Morphology-based classification of C3-C7 injuries (A compression, B tension band, C translation) with facet injury descriptors, neurology and modifiers.",
+    "grades": [
+      {
+        "value": "A0",
+        "label": "No bony / minor injury",
+        "description": "No bony injury, or minor injury such as isolated lamina or spinous process fracture."
+      },
+      {
+        "value": "A1",
+        "label": "Wedge-compression",
+        "description": "Compression fracture of a single endplate without posterior wall involvement."
+      },
+      {
+        "value": "A2",
+        "label": "Split / pincer",
+        "description": "Coronal split or pincer fracture involving both endplates without posterior wall involvement."
+      },
+      {
+        "value": "A3",
+        "label": "Incomplete burst",
+        "description": "Burst fracture involving a single endplate and the posterior wall."
+      },
+      {
+        "value": "A4",
+        "label": "Complete burst",
+        "description": "Burst fracture or sagittal split involving both endplates and the posterior wall."
+      },
+      {
+        "value": "B1",
+        "label": "Posterior tension band - bony",
+        "description": "Physical separation through fractured bony structures only (transosseous)."
+      },
+      {
+        "value": "B2",
+        "label": "Posterior tension band - ligamentous",
+        "description": "Complete disruption of the posterior capsuloligamentous or bony-capsuloligamentous structures with a vertebral body, disc and/or type A injury."
+      },
+      {
+        "value": "B3",
+        "label": "Anterior tension band",
+        "description": "Disruption of the anterior structures (bone/disc) with tethering of the posterior elements preventing displacement (hyperextension)."
+      },
+      {
+        "value": "C",
+        "label": "Translation",
+        "description": "Translation or displacement of one vertebral body relative to another in any direction."
+      }
+    ],
+    "notes": "Facet injuries (described separately, per side; BL if bilateral): F1 non-displaced facet fracture (fragment <1 cm, <40% of lateral mass); F2 facet fracture with potential for instability (fragment >1 cm, >40% of lateral mass, or displaced); F3 floating lateral mass; F4 pathological subluxation or perched/dislocated facet. Neurological status: N0 intact; N1 transient deficit, resolved; N2 radicular symptoms; N3 incomplete spinal cord or any cauda equina injury; N4 complete spinal cord injury; NX cannot be examined. '+' denotes continuous cord compression with deficit. Modifiers: M1 posterior capsuloligamentous complex injury without complete disruption; M2 critical disc herniation; M3 stiffening/metabolic bone disease (DISH, AS, OPLL); M4 vertebral artery abnormality.",
+    "tags": [
+      "cervical",
+      "subaxial",
+      "fracture",
+      "ao spine"
+    ],
+    "references": [
+      {
+        "citation": "Vaccaro AR, Koerner JD, Radcliff KE, et al. AOSpine subaxial cervical spine injury classification system. Eur Spine J. 2016;25(7):2173-2184.",
+        "pmid": "25716661",
+        "doi": "10.1007/s00586-015-3831-3",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Facet subtype size thresholds (1 cm, 40% lateral mass) and modifier definitions from commonly reproduced AO Spine material; verify against the full text."
+      ]
+    }
+  },
+  {
+    "id": "ao-spine-upper-cervical",
+    "name": "AO Spine Upper Cervical Injury Classification",
+    "abbr": "AO Spine UCS",
+    "aliases": [
+      "AO upper cervical",
+      "AO Spine occiput-C2 classification"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Unified classification of injuries from the occiput to the C2-C3 joint by anatomical location (I-III) and injury type (A-C), with neurology and modifiers.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Location: occipital condyle / craniocervical junction",
+        "description": "Injuries of the occipital condyles and occipitocervical junction."
+      },
+      {
+        "value": "II",
+        "label": "Location: C1 ring / C1-C2 joint",
+        "description": "Atlas fractures and atlantoaxial joint injuries (including transverse ligament)."
+      },
+      {
+        "value": "III",
+        "label": "Location: C2 / C2-C3 joint",
+        "description": "Odontoid, C2 body, pars/hangman-type injuries and C2-C3 joint injuries."
+      },
+      {
+        "value": "A",
+        "label": "Type A: bony injury only",
+        "description": "Isolated bony injury without tension band or ligamentous injury; stable ligaments."
+      },
+      {
+        "value": "B",
+        "label": "Type B: tension band / ligamentous injury",
+        "description": "Injury to the tension band or key ligaments (e.g. transverse ligament), without translation."
+      },
+      {
+        "value": "C",
+        "label": "Type C: translation",
+        "description": "Translation or displacement in any plane (dislocation/dissociation)."
+      }
+    ],
+    "notes": "Classified as location + type (e.g. II B). Neurological status uses the AO N0-N4/NX scheme. Case-specific modifiers address nonunion risk, patient factors and vascular injury; see the original description for definitions.",
+    "tags": [
+      "cervical",
+      "craniocervical junction",
+      "atlas",
+      "axis",
+      "ao spine"
+    ],
+    "references": [
+      {
+        "citation": "Vaccaro AR, Lambrechts MJ, Karamian BA, et al. AO Spine upper cervical injury classification system: a description and reliability study. Spine J. 2022;22(12):2042-2049.",
+        "pmid": "35964830",
+        "doi": "10.1016/j.spinee.2022.08.005",
+        "role": "original"
+      },
+      {
+        "citation": "Vaccaro AR, Karamian BA, Levy HA, et al. Update on Upper Cervical Injury Classifications: The New AO Upper Cervical Spine Classification System. Clin Spine Surg. 2022;35(6):249-255.",
+        "pmid": "34232156",
+        "doi": "10.1097/BSD.0000000000001215",
+        "role": "review"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Type A/B/C definitions summarised from secondary sources; modifier definitions intentionally omitted pending full-text review."
+      ]
+    }
+  },
+  {
+    "id": "ao-spine-sacral",
+    "name": "AO Spine Sacral Classification",
+    "abbr": "AO Spine Sacral",
+    "aliases": [
+      "AOSpine sacral fracture classification"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Classification of sacral fractures into lower sacrococcygeal (A), posterior pelvic (B) and spinopelvic (C) injuries with subtypes, neurology and modifiers.",
+    "grades": [
+      {
+        "value": "A",
+        "label": "Lower sacrococcygeal injuries",
+        "description": "Injuries below the sacroiliac joints with no impact on posterior pelvic or spinopelvic stability. A1 coccygeal/compression injury; A2 non-displaced transverse fracture below the SI joint; A3 displaced transverse fracture below the SI joint."
+      },
+      {
+        "value": "B",
+        "label": "Posterior pelvic injuries",
+        "description": "Unilateral longitudinal fractures affecting posterior pelvic ring stability without spinopelvic dissociation. B1 central (involving the spinal canal); B2 transalar (not involving foramina or canal); B3 transforaminal."
+      },
+      {
+        "value": "C",
+        "label": "Spinopelvic injuries",
+        "description": "Injuries causing spinopelvic instability. C0 non-displaced sacral U-type variant; C1 U-type variant without posterior pelvic instability; C2 bilateral complete type B injuries without transverse fracture; C3 displaced U-type fracture."
+      }
+    ],
+    "notes": "Neurological status (N0-N4, NX) and case-specific modifiers (soft tissue, metabolic bone disease, anterior pelvic ring injury, SI joint injury) are added. Intrarater reproducibility was excellent for A/B/C and substantial for subtypes.",
+    "tags": [
+      "sacrum",
+      "pelvis",
+      "fracture",
+      "ao spine"
+    ],
+    "references": [
+      {
+        "citation": "Vaccaro AR, Schroeder GD, Divi SN, et al. Description and Reliability of the AOSpine Sacral Classification System. J Bone Joint Surg Am. 2020;102(16):1454-1463.",
+        "pmid": "32816418",
+        "doi": "10.2106/JBJS.19.01153",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Subtype (A1-C3) and modifier definitions reconstructed from secondary sources; abstract confirms only A/B/C and A1-A3 existence. Verify against the full text before clinical use."
+      ]
+    }
+  },
+  {
+    "id": "slic",
+    "name": "Subaxial Cervical Spine Injury Classification",
+    "abbr": "SLIC",
+    "aliases": [
+      "SLICS",
+      "subaxial injury classification and severity score"
+    ],
+    "category": "spinetrauma",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Scores subaxial (C3-C7) cervical injuries by morphology, disco-ligamentous complex integrity and neurological status to guide management.",
+    "items": [
+      {
+        "id": "morph",
+        "label": "Morphology",
+        "options": [
+          {
+            "label": "No abnormality",
+            "points": 0
+          },
+          {
+            "label": "Compression",
+            "points": 1
+          },
+          {
+            "label": "Burst",
+            "points": 2
+          },
+          {
+            "label": "Distraction (e.g. facet perch, hyperextension)",
+            "points": 3
+          },
+          {
+            "label": "Rotation / translation (e.g. facet dislocation, unstable teardrop, advanced flexion-compression)",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "Disco-ligamentous complex",
+        "options": [
+          {
+            "label": "Intact",
+            "points": 0
+          },
+          {
+            "label": "Indeterminate (e.g. isolated interspinous widening, MRI signal change only)",
+            "points": 1
+          },
+          {
+            "label": "Disrupted (e.g. widened anterior disc space, facet perch or dislocation)",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "neuro",
+        "label": "Neurological status",
+        "options": [
+          {
+            "label": "Intact",
+            "points": 0
+          },
+          {
+            "label": "Root injury",
+            "points": 1
+          },
+          {
+            "label": "Complete cord injury",
+            "points": 2
+          },
+          {
+            "label": "Incomplete cord injury",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "compress",
+        "label": "Continuous cord compression in the setting of a neurological deficit",
+        "check": true,
+        "points": 1
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 3,
+        "label": "Non-operative"
+      },
+      {
+        "min": 4,
+        "max": 4,
+        "label": "Operative or non-operative (surgeon judgement)"
+      },
+      {
+        "min": 5,
+        "max": 10,
+        "label": "Operative"
+      }
+    ],
+    "notes": "Score the most severe level. Burst = compression + 1. Ankylosing conditions, DISH and other modifiers are considered but not scored.",
+    "tags": [
+      "cervical",
+      "subaxial",
+      "fracture",
+      "surgical decision"
+    ],
+    "references": [
+      {
+        "citation": "Vaccaro AR, Hulbert RJ, Patel AA, et al. The subaxial cervical spine injury classification system: a novel approach to recognize the importance of morphology, neurology, and integrity of the disco-ligamentous complex. Spine (Phila Pa 1976). 2007;32(21):2365-2374.",
+        "pmid": "17906580",
+        "doi": "10.1097/BRS.0b013e3181557b92",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "denis-three-column",
+    "name": "Denis Three-Column Classification",
+    "abbr": "Denis",
+    "aliases": [
+      "three-column theory",
+      "Denis classification"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies thoracolumbar injuries by failure of the anterior, middle and posterior columns; middle-column involvement implies instability.",
+    "grades": [
+      {
+        "value": "Compression",
+        "label": "Compression fracture",
+        "description": "Anterior column fails in compression; middle column intact (acts as hinge); posterior column may fail in tension in severe cases.",
+        "detail": "Subtypes A-D by endplate involvement. Usually stable."
+      },
+      {
+        "value": "Burst",
+        "label": "Burst fracture",
+        "description": "Anterior and middle columns fail under axial compression, with retropulsion and interpedicular widening.",
+        "detail": "Subtypes A-E (A both endplates, B superior, C inferior, D burst-rotation, E burst-lateral flexion)."
+      },
+      {
+        "value": "Seat-belt",
+        "label": "Flexion-distraction (seat-belt) injury",
+        "description": "Middle and posterior columns fail in tension; anterior column acts as hinge.",
+        "detail": "One-level (bony Chance or ligamentous) or two-level patterns."
+      },
+      {
+        "value": "Fracture-dislocation",
+        "label": "Fracture-dislocation",
+        "description": "All three columns fail under compression, tension, rotation or shear, with subluxation or dislocation.",
+        "detail": "Flexion-rotation, shear, and flexion-distraction subtypes; unstable."
+      }
+    ],
+    "notes": "Columns: anterior = ALL, anterior half of body and annulus; middle = posterior half of body and annulus, PLL; posterior = neural arch, facets and posterior ligamentous complex. Minor injuries (transverse/spinous process, pars, articular process fractures) are separate.",
+    "tags": [
+      "thoracolumbar",
+      "fracture",
+      "stability"
+    ],
+    "references": [
+      {
+        "citation": "Denis F. The three column spine and its significance in the classification of acute thoracolumbar spinal injuries. Spine (Phila Pa 1976). 1983;8(8):817-831.",
+        "pmid": "6670016",
+        "doi": "10.1097/00007632-198311000-00003",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "allen-ferguson",
+    "name": "Allen-Ferguson Classification of Subaxial Cervical Injuries",
+    "abbr": "Allen-Ferguson",
+    "aliases": [
+      "mechanistic classification of lower cervical spine injuries"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Mechanistic classification of closed indirect subaxial cervical fractures and dislocations into six phylogenies with progressive stages.",
+    "grades": [
+      {
+        "value": "CF",
+        "label": "Compressive flexion",
+        "description": "Stages 1-5, from blunting of the anterosuperior body to teardrop with posterior displacement."
+      },
+      {
+        "value": "VC",
+        "label": "Vertical compression",
+        "description": "Stages 1-3, central endplate cupping to burst with displacement."
+      },
+      {
+        "value": "DF",
+        "label": "Distractive flexion",
+        "description": "Stages 1-4, from facet subluxation (flexion sprain) through unilateral and bilateral facet dislocation to full-width displacement."
+      },
+      {
+        "value": "CE",
+        "label": "Compressive extension",
+        "description": "Stages 1-5, from unilateral posterior arch fracture to bilateral arch fractures with full anterior displacement."
+      },
+      {
+        "value": "DE",
+        "label": "Distractive extension",
+        "description": "Stages 1-2, anterior ligamentous failure/disc widening, then posterior displacement of the upper body."
+      },
+      {
+        "value": "LF",
+        "label": "Lateral flexion",
+        "description": "Stages 1-2, asymmetric compression of the body with ipsilateral arch fracture, then displacement."
+      }
+    ],
+    "notes": "Historically important; does not incorporate neurology and has limited reliability. Largely replaced by SLIC and AO Spine subaxial classifications.",
+    "tags": [
+      "cervical",
+      "subaxial",
+      "fracture",
+      "mechanism"
+    ],
+    "references": [
+      {
+        "citation": "Allen BL, Ferguson RL, Lehmann TR, O'Brien RP. A mechanistic classification of closed, indirect fractures and dislocations of the lower cervical spine. Spine (Phila Pa 1976). 1982;7(1):1-27.",
+        "pmid": "7071658",
+        "doi": "10.1097/00007632-198200710-00001",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "anderson-dalonzo",
+    "name": "Anderson and D'Alonzo Classification of Odontoid Fractures",
+    "abbr": "Anderson-D'Alonzo",
+    "aliases": [
+      "odontoid fracture type",
+      "dens fracture classification"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies odontoid (dens) fractures by the level of the fracture line.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Tip avulsion",
+        "description": "Oblique fracture through the upper part of the odontoid (alar ligament avulsion).",
+        "detail": "Usually stable; exclude atlanto-occipital dislocation."
+      },
+      {
+        "value": "II",
+        "label": "Base of dens",
+        "description": "Fracture at the junction of the odontoid process with the body of C2.",
+        "detail": "Highest nonunion risk (displacement, angulation, age); see Grauer subtypes."
+      },
+      {
+        "value": "IIA",
+        "label": "Comminuted base (Hadley)",
+        "description": "Type II with comminution and free fragments at the base of the dens.",
+        "detail": "Markedly unstable; early surgery suggested."
+      },
+      {
+        "value": "III",
+        "label": "Into C2 body",
+        "description": "Fracture extends into the cancellous body of C2.",
+        "detail": "Usually heals with external immobilisation."
+      }
+    ],
+    "notes": "Type IIA was added by Hadley et al. 1988. The Grauer modification redefines type III as involving the C1-C2 facet.",
+    "tags": [
+      "cervical",
+      "c2",
+      "odontoid",
+      "fracture"
+    ],
+    "references": [
+      {
+        "citation": "Anderson LD, D'Alonzo RT. Fractures of the odontoid process of the axis. J Bone Joint Surg Am. 1974;56(8):1663-1674.",
+        "pmid": "4434035",
+        "role": "original"
+      },
+      {
+        "citation": "Hadley MN, Browner CM, Liu SS, Sonntag VK. New subtype of acute odontoid fractures (type IIA). Neurosurgery. 1988;22(1 Pt 1):67-71.",
+        "pmid": "3344089",
+        "doi": "10.1227/00006123-198801010-00010",
+        "role": "modification"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "grauer-odontoid",
+    "name": "Grauer Modification of Odontoid Fracture Classification",
+    "abbr": "Grauer",
+    "aliases": [
+      "Grauer subtypes",
+      "type IIA IIB IIC odontoid"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Treatment-oriented modification of the Anderson-D'Alonzo classification, subdividing type II fractures by displacement, fracture-line obliquity and comminution.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Tip",
+        "description": "Avulsion of the odontoid tip.",
+        "detail": "Collar."
+      },
+      {
+        "value": "IIA",
+        "label": "Non/minimally displaced",
+        "description": "Transverse fracture with minimal or no displacement (<1 mm) and no comminution.",
+        "detail": "External immobilisation."
+      },
+      {
+        "value": "IIB",
+        "label": "Displaced, favourable line",
+        "description": "Displaced fracture with line from anterior-superior to posterior-inferior, or displaced transverse fracture.",
+        "detail": "Amenable to anterior odontoid screw if reducible."
+      },
+      {
+        "value": "IIC",
+        "label": "Unfavourable line or comminuted",
+        "description": "Fracture line from anterior-inferior to posterior-superior, or significant comminution.",
+        "detail": "Posterior C1-C2 fixation/fusion."
+      },
+      {
+        "value": "III",
+        "label": "Into C1-C2 facet",
+        "description": "Fracture extends into the C1-C2 articular facet (distinguishes from 'shallow' type II).",
+        "detail": "Usually external immobilisation."
+      }
+    ],
+    "notes": "Treatment suggestions are those proposed by the authors; patient age, osteoporosis and ability to tolerate a halo also matter.",
+    "tags": [
+      "cervical",
+      "c2",
+      "odontoid",
+      "fracture"
+    ],
+    "references": [
+      {
+        "citation": "Grauer JN, Shafi B, Hilibrand AS, et al. Proposal of a modified, treatment-oriented classification of odontoid fractures. Spine J. 2005;5(2):123-129.",
+        "pmid": "15749611",
+        "doi": "10.1016/j.spinee.2004.09.014",
+        "role": "original"
+      },
+      {
+        "citation": "Anderson LD, D'Alonzo RT. Fractures of the odontoid process of the axis. J Bone Joint Surg Am. 1974;56(8):1663-1674.",
+        "pmid": "4434035",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "The <1 mm displacement threshold for IIA comes from secondary sources; confirm against the full text."
+      ]
+    }
+  },
+  {
+    "id": "levine-edwards",
+    "name": "Levine-Edwards Classification of Hangman's Fractures",
+    "abbr": "Levine-Edwards",
+    "aliases": [
+      "traumatic spondylolisthesis of the axis",
+      "hangman fracture classification"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies traumatic spondylolisthesis of C2 (bilateral pars/pedicle fractures) by translation, angulation and facet dislocation, with mechanism and treatment implications.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Minimally displaced",
+        "description": "Translation <3 mm, no angulation.",
+        "detail": "Hyperextension-axial load. Stable; collar."
+      },
+      {
+        "value": "II",
+        "label": "Translation and angulation",
+        "description": "Translation >3 mm with significant angulation.",
+        "detail": "Hyperextension-axial load then flexion. Reduce in traction, then halo."
+      },
+      {
+        "value": "IIA",
+        "label": "Angulation without translation",
+        "description": "Severe angulation with minimal translation; disruption of C2-C3 disc and PLL.",
+        "detail": "Flexion-distraction. Traction contraindicated (worsens displacement); reduce with gentle extension and compression in halo."
+      },
+      {
+        "value": "III",
+        "label": "With facet dislocation",
+        "description": "Type I-like pars fracture with uni- or bilateral C2-C3 facet dislocation.",
+        "detail": "Flexion-compression. Grossly unstable; surgical stabilisation."
+      }
+    ],
+    "notes": "Modification of Effendi's classification. Identifying IIA before applying traction is critical.",
+    "tags": [
+      "cervical",
+      "c2",
+      "hangman",
+      "fracture"
+    ],
+    "references": [
+      {
+        "citation": "Levine AM, Edwards CC. The management of traumatic spondylolisthesis of the axis. J Bone Joint Surg Am. 1985;67(2):217-226.",
+        "pmid": "3968113",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "The 3 mm translation threshold and angulation criteria are from the full text as commonly reproduced; abstract confirms types, mechanisms and treatment."
+      ]
+    }
+  },
+  {
+    "id": "effendi",
+    "name": "Effendi Classification of Fractures of the Ring of the Axis",
+    "abbr": "Effendi",
+    "aliases": [
+      "Effendi hangman classification"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Original classification of hangman's (C2 ring) fractures based on displacement of the C2 body and C2-C3 disc/facet involvement.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Stable, minimal displacement",
+        "description": "Isolated hairline fracture of the ring with minimal displacement of the C2 body; C2-C3 disc intact.",
+        "detail": "Stable."
+      },
+      {
+        "value": "II",
+        "label": "Displaced anterior fragment",
+        "description": "Displacement of the anterior fragment (C2 body) with C2-C3 disc disruption; body may be flexed, extended or anterolisthesed.",
+        "detail": "Potentially unstable."
+      },
+      {
+        "value": "III",
+        "label": "With facet dislocation",
+        "description": "Displaced anterior fragment with the C2-C3 facets dislocated (locked).",
+        "detail": "Unstable; usually surgical."
+      }
+    ],
+    "notes": "Based on 131 cases. The Levine-Edwards modification is more widely used for treatment selection.",
+    "tags": [
+      "cervical",
+      "c2",
+      "hangman",
+      "fracture"
+    ],
+    "references": [
+      {
+        "citation": "Effendi B, Roy D, Cornish B, Dussault RG, Laurin CA. Fractures of the ring of the axis. A classification based on the analysis of 131 cases. J Bone Joint Surg Br. 1981;63-B(3):319-327.",
+        "pmid": "7263741",
+        "doi": "10.1302/0301-620X.63B3.7263741",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "traynelis-aod",
+    "name": "Traynelis Classification of Atlanto-occipital Dislocation",
+    "abbr": "Traynelis",
+    "aliases": [
+      "AOD classification",
+      "craniocervical dissociation types"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies traumatic atlanto-occipital dislocation by the direction of displacement of the occiput relative to the atlas.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Anterior",
+        "description": "Anterior displacement of the occiput relative to the atlas."
+      },
+      {
+        "value": "II",
+        "label": "Longitudinal (distraction)",
+        "description": "Vertical distraction of the occiput from the atlas.",
+        "detail": "Traction contraindicated."
+      },
+      {
+        "value": "III",
+        "label": "Posterior",
+        "description": "Posterior displacement of the occiput relative to the atlas."
+      }
+    ],
+    "notes": "Descriptive only; does not grade severity or guide treatment beyond avoiding traction. Fusion (occipitocervical) is favoured for long-term stability. Diagnosis typically uses BDI/BAI, condyle-C1 interval on CT and MRI.",
+    "tags": [
+      "craniocervical junction",
+      "aod",
+      "dislocation"
+    ],
+    "references": [
+      {
+        "citation": "Traynelis VC, Marano GD, Dunker RO, Kaufman HH. Traumatic atlanto-occipital dislocation. Case report. J Neurosurg. 1986;65(6):863-870.",
+        "pmid": "3772485",
+        "doi": "10.3171/jns.1986.65.6.0863",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "powers-ratio",
+    "name": "Powers Ratio",
+    "abbr": "BC/OA",
+    "aliases": [
+      "Powers ratio atlanto-occipital dislocation"
+    ],
+    "category": "spinetrauma",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "Radiographic ratio for anterior atlanto-occipital dislocation: basion-to-posterior arch of atlas distance divided by opisthion-to-anterior arch of atlas distance.",
+    "inputs": [
+      {
+        "id": "bc",
+        "label": "BC: basion to posterior arch (spinolaminar line) of C1",
+        "unit": "mm",
+        "min": 1,
+        "max": 80
+      },
+      {
+        "id": "oa",
+        "label": "OA: opisthion to posterior cortex of anterior arch of C1",
+        "unit": "mm",
+        "min": 1,
+        "max": 80
+      }
+    ],
+    "formula": "bc / oa",
+    "decimals": 2,
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0.99,
+        "label": "Normal (<1)"
+      },
+      {
+        "min": 1,
+        "max": 10,
+        "label": "Suggests anterior atlanto-occipital dislocation (>=1)"
+      }
+    ],
+    "notes": "Detects only anterior dislocation; insensitive to longitudinal or posterior AOD and to associated C1 fractures. Opisthion is often not visible; Harris et al. found the ratio applicable in only about half of cases. Prefer BDI/BAI and CT condyle-C1 interval.",
+    "tags": [
+      "craniocervical junction",
+      "aod",
+      "radiograph"
+    ],
+    "references": [
+      {
+        "citation": "Powers B, Miller MD, Kramer RS, Martinez S, Gehweiler JA. Traumatic anterior atlanto-occipital dislocation. Neurosurgery. 1979;4(1):12-17.",
+        "pmid": "450210",
+        "doi": "10.1227/00006123-197901000-00004",
+        "role": "original"
+      },
+      {
+        "citation": "Harris JH, Carson GC, Wagner LK, Kerr N. Radiologic diagnosis of traumatic occipitovertebral dissociation: 2. Comparison of three methods of detecting occipitovertebral relationships on lateral radiographs of supine subjects. AJR Am J Roentgenol. 1994;162(4):887-892.",
+        "pmid": "8141013",
+        "doi": "10.2214/ajr.162.4.8141013",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "harris-bdi-bai",
+    "name": "Harris Rule of 12 (Basion-Dens and Basion-Axial Intervals)",
+    "abbr": "BDI / BAI",
+    "aliases": [
+      "rule of 12",
+      "basion-dens interval",
+      "basion-axial interval",
+      "Harris lines"
+    ],
+    "category": "spinetrauma",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Lateral radiograph criteria for occipitovertebral dissociation: basion-dens interval (BDI) and basion-axial interval (BAI, to the posterior axial line) should each be 12 mm or less in adults.",
+    "grades": [
+      {
+        "value": "BDI",
+        "label": "Basion-dens interval",
+        "description": "Distance from the basion to the tip of the dens. Normal <=12 mm in adults; unreliable under 13 years (incomplete dens ossification)."
+      },
+      {
+        "value": "BAI",
+        "label": "Basion-axial interval",
+        "description": "Distance from the basion to the posterior axial line (rostral extension of the posterior cortex of C2 body). Normal <=12 mm anterior to the line; up to 4 mm posterior to the line in a minority of normal adults."
+      },
+      {
+        "value": "Abnormal",
+        "label": "Suggests AOD",
+        "description": "BDI or BAI >12 mm, or basion >4 mm posterior to the posterior axial line."
+      }
+    ],
+    "notes": "Derived from supine lateral radiographs at 1 m target-film distance. Correctly identified all patterns of AOD in Harris part 2, outperforming the Powers ratio and X-line. CT-based thresholds are lower (BDI on CT approximately 8.5-10 mm in published series); use CT/MRI and the condyle-C1 interval in practice.",
+    "tags": [
+      "craniocervical junction",
+      "aod",
+      "radiograph"
+    ],
+    "references": [
+      {
+        "citation": "Harris JH, Carson GC, Wagner LK. Radiologic diagnosis of traumatic occipitovertebral dissociation: 1. Normal occipitovertebral relationships on lateral radiographs of supine subjects. AJR Am J Roentgenol. 1994;162(4):881-886.",
+        "pmid": "8141012",
+        "doi": "10.2214/ajr.162.4.8141012",
+        "role": "original"
+      },
+      {
+        "citation": "Harris JH, Carson GC, Wagner LK, Kerr N. Radiologic diagnosis of traumatic occipitovertebral dissociation: 2. Comparison of three methods of detecting occipitovertebral relationships on lateral radiographs of supine subjects. AJR Am J Roentgenol. 1994;162(4):887-892.",
+        "pmid": "8141013",
+        "doi": "10.2214/ajr.162.4.8141013",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "CT BDI threshold range quoted without a verified reference; add a PMID-verified CT source (e.g. Rojas et al. 2007) or remove."
+      ]
+    }
+  },
+  {
+    "id": "gehweiler-atlas",
+    "name": "Gehweiler Classification of Atlas Fractures",
+    "abbr": "Gehweiler",
+    "aliases": [
+      "Jefferson fracture",
+      "atlas fracture classification",
+      "C1 fracture"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Morphological classification of atlas (C1) fractures; type 3 is the Jefferson burst fracture, subdivided by transverse atlantal ligament (TAL) integrity.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Anterior arch",
+        "description": "Isolated fracture of the anterior arch.",
+        "detail": "Usually stable."
+      },
+      {
+        "value": "2",
+        "label": "Posterior arch",
+        "description": "Isolated fracture of the posterior arch.",
+        "detail": "Stable."
+      },
+      {
+        "value": "3a",
+        "label": "Combined arches, TAL intact",
+        "description": "Combined anterior and posterior arch fractures (Jefferson) with intact transverse ligament.",
+        "detail": "Stable; conservative."
+      },
+      {
+        "value": "3b",
+        "label": "Combined arches, TAL disrupted",
+        "description": "Combined anterior and posterior arch fractures with TAL disruption.",
+        "detail": "Unstable; surgical stabilisation recommended (C1 osteosynthesis or C1-C2 fusion depending on TAL injury type)."
+      },
+      {
+        "value": "4",
+        "label": "Lateral mass",
+        "description": "Fracture of the lateral mass (including sagittal split).",
+        "detail": "Sagittal split type 4 with displacement considered unstable."
+      },
+      {
+        "value": "5",
+        "label": "Transverse process",
+        "description": "Isolated transverse process fracture.",
+        "detail": "Stable; assess vertebral artery."
+      }
+    ],
+    "notes": "CT is mandatory; MRI to assess TAL integrity (classify with Dickman). Jefferson's original 1920 description was of a four-part burst fracture from axial load. Rule of Spence (combined lateral mass overhang >6.9 mm on open-mouth view) is an indirect, insensitive sign of TAL rupture.",
+    "tags": [
+      "cervical",
+      "atlas",
+      "c1",
+      "fracture"
+    ],
+    "references": [
+      {
+        "citation": "Gehweiler JA Jr, Osborne RL Jr, Becker RF. The Radiology of Vertebral Trauma. Philadelphia: WB Saunders; 1980.",
+        "role": "original"
+      },
+      {
+        "citation": "Kandziora F, Scholz M, Pingel A, et al. Treatment of Atlas Fractures: Recommendations of the Spine Section of the German Society for Orthopaedics and Trauma (DGOU). Global Spine J. 2018;8(2 Suppl):5S-11S.",
+        "pmid": "30210964",
+        "doi": "10.1177/2192568217726304",
+        "role": "guideline"
+      },
+      {
+        "citation": "Jefferson G. Fracture of the atlas vertebra. Report of four cases, and a review of those previously recorded. Br J Surg. 1919;7(27):407-422.",
+        "doi": "10.1002/bjs.1800072713",
+        "role": "historical"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Original Gehweiler source is a textbook and Jefferson 1919/1920 is not PubMed-indexed; both unverifiable by PMID.",
+        "Rule of Spence threshold (6.9 mm) quoted without a PMID-verified reference.",
+        "Jefferson DOI not verified."
+      ]
+    }
+  },
+  {
+    "id": "dickman-tal",
+    "name": "Dickman Classification of Transverse Atlantal Ligament Injuries",
+    "abbr": "Dickman",
+    "aliases": [
+      "TAL injury classification",
+      "transverse ligament injury"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies transverse atlantal ligament injuries as midsubstance disruptions (type I) or bony avulsions at the C1 lateral mass tubercle (type II), with treatment implications.",
+    "grades": [
+      {
+        "value": "IA",
+        "label": "Midsubstance rupture",
+        "description": "Disruption of the substance of the ligament in its midportion.",
+        "detail": "Does not heal without fixation; early surgery (C1-C2 fusion)."
+      },
+      {
+        "value": "IB",
+        "label": "Rupture at insertion",
+        "description": "Disruption of the ligament substance at its periosteal insertion laterally.",
+        "detail": "Early surgery."
+      },
+      {
+        "value": "IIA",
+        "label": "Avulsion with comminuted lateral mass",
+        "description": "Fracture of the C1 lateral mass (comminuted) disconnecting the tubercle for TAL insertion.",
+        "detail": "Rigid orthosis first (74% healed); surgery for nonunion with persistent instability after 3-4 months."
+      },
+      {
+        "value": "IIB",
+        "label": "Tubercle avulsion",
+        "description": "Avulsion of the tubercle for TAL insertion from an otherwise intact lateral mass.",
+        "detail": "As IIA."
+      }
+    ],
+    "notes": "Based on 39 injuries assessed with thin-section CT and MRI. Type II injuries had a 26% failure rate with immobilisation.",
+    "tags": [
+      "cervical",
+      "atlas",
+      "transverse ligament",
+      "atlantoaxial"
+    ],
+    "references": [
+      {
+        "citation": "Dickman CA, Greene KA, Sonntag VK. Injuries involving the transverse atlantal ligament: classification and treatment guidelines based upon experience with 39 injuries. Neurosurgery. 1996;38(1):44-50.",
+        "pmid": "8747950",
+        "doi": "10.1097/00006123-199601000-00012",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "A/B subtype definitions from the full text as commonly reproduced; abstract confirms type I vs II definitions and outcomes."
+      ]
+    }
+  },
+  {
+    "id": "anderson-montesano",
+    "name": "Anderson-Montesano Classification of Occipital Condyle Fractures",
+    "abbr": "Anderson-Montesano",
+    "aliases": [
+      "occipital condyle fracture classification",
+      "OCF"
+    ],
+    "category": "spinetrauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Morphological classification of occipital condyle fractures.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Impaction",
+        "description": "Comminuted impaction fracture of the condyle from axial loading.",
+        "detail": "Stable; semi-rigid collar."
+      },
+      {
+        "value": "II",
+        "label": "Basilar skull extension",
+        "description": "Occipital condyle fracture as part of a basilar skull fracture.",
+        "detail": "Stable; semi-rigid collar."
+      },
+      {
+        "value": "III",
+        "label": "Avulsion",
+        "description": "Avulsion fracture of the condyle by the alar ligament.",
+        "detail": "Potentially unstable (possible craniocervical ligament injury); rigid immobilisation; exclude AOD."
+      }
+    ],
+    "notes": "Tuli et al. proposed an alternative based on displacement and ligamentous stability. Always assess for atlanto-occipital dissociation.",
+    "tags": [
+      "craniocervical junction",
+      "occipital condyle",
+      "fracture"
+    ],
+    "references": [
+      {
+        "citation": "Anderson PA, Montesano PX. Morphology and treatment of occipital condyle fractures. Spine (Phila Pa 1976). 1988;13(7):731-736.",
+        "pmid": "3194779",
+        "doi": "10.1097/00007632-198807000-00004",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "adi",
+    "name": "Atlanto-dental Interval Normal Values",
+    "abbr": "ADI",
+    "aliases": [
+      "atlantodens interval",
+      "anterior ADI",
+      "predental space"
+    ],
+    "category": "spinetrauma",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Normal reference values for the anterior atlanto-dental interval (posterior cortex of the C1 anterior arch to anterior cortex of the dens) on lateral radiograph/CT.",
+    "grades": [
+      {
+        "value": "Adult normal",
+        "label": "<=3 mm",
+        "description": "Upper limit about 3 mm in adults (Hinck & Hopkins: slightly lower in women, about 2.5 mm)."
+      },
+      {
+        "value": "Child normal",
+        "label": "<=4-5 mm",
+        "description": "Greater ligamentous laxity and cartilage; up to about 4-5 mm is accepted as normal in children."
+      },
+      {
+        "value": "Adult abnormal",
+        "label": ">3 mm",
+        "description": "Suggests transverse atlantal ligament insufficiency; larger intervals indicate additional failure of secondary (alar) restraints."
+      },
+      {
+        "value": "Posterior ADI",
+        "label": "Space available for cord",
+        "description": "Posterior ADI (dens to anterior border of C1 posterior arch) is preferred in rheumatoid arthritis for predicting neurological risk."
+      }
+    ],
+    "notes": "Measure in neutral and, where safe and indicated, flexion. Fielding et al. showed that the TAL is the primary restraint; once ruptured, alar ligaments alone are inadequate. Thresholds for surgery in inflammatory arthritis use the posterior ADI (verify specific values before use).",
+    "tags": [
+      "cervical",
+      "atlantoaxial",
+      "transverse ligament",
+      "radiograph"
+    ],
+    "references": [
+      {
+        "citation": "Hinck VC, Hopkins CE. Measurement of the atlanto-dental interval in the adult. Am J Roentgenol Radium Ther Nucl Med. 1960;84:945-951.",
+        "pmid": "13714428",
+        "role": "original"
+      },
+      {
+        "citation": "Locke GR, Gardner JI, Van Epps EF. Atlas-dens interval (ADI) in children: a survey based on 200 normal cervical spines. Am J Roentgenol Radium Ther Nucl Med. 1966;97(1):135-140.",
+        "pmid": "5938031",
+        "doi": "10.2214/ajr.97.1.135",
+        "role": "original"
+      },
+      {
+        "citation": "Fielding JW, Cochran GV, Lawsing JF, Hohl M. Tears of the transverse ligament of the atlas. A clinical and biomechanical study. J Bone Joint Surg Am. 1974;56(8):1683-1691.",
+        "pmid": "4434037",
+        "role": "related"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Exact normal limits (adult 3 mm / female 2.5 mm; child 4-5 mm) from secondary sources; abstracts unavailable. Verify against Hinck 1960 and Locke 1966.",
+        "Fielding author list in PubMed shows 'Cochran Gv'; confirm initials."
+      ]
+    }
+  },
+  {
+    "id": "load-sharing-classification",
+    "name": "Load Sharing Classification",
+    "abbr": "LSC",
+    "aliases": [
+      "McCormack load sharing classification",
+      "Gaines load sharing score"
+    ],
+    "category": "spinetrauma",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Scores thoracolumbar fracture comminution, fragment apposition and kyphosis correction to predict failure of short-segment posterior pedicle screw fixation and need for anterior column support.",
+    "items": [
+      {
+        "id": "comminution",
+        "label": "Comminution / involvement of vertebral body (sagittal CT)",
+        "options": [
+          {
+            "label": "Little (<30%)",
+            "points": 1
+          },
+          {
+            "label": "More (30-60%)",
+            "points": 2
+          },
+          {
+            "label": "Gross (>60%)",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "apposition",
+        "label": "Apposition of fragments (axial CT)",
+        "options": [
+          {
+            "label": "Minimal displacement",
+            "points": 1
+          },
+          {
+            "label": "Spread: at least 2 mm displacement of <50% of the cross-section",
+            "points": 2
+          },
+          {
+            "label": "Wide: at least 2 mm displacement of >50% of the cross-section",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "kyphosis",
+        "label": "Deformity correction (kyphosis corrected, lateral radiograph)",
+        "options": [
+          {
+            "label": "Little (<=3 degrees)",
+            "points": 1
+          },
+          {
+            "label": "More (4-9 degrees)",
+            "points": 2
+          },
+          {
+            "label": "Most (>=10 degrees)",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 3,
+        "max": 6,
+        "label": "Short-segment posterior fixation likely adequate"
+      },
+      {
+        "min": 7,
+        "max": 9,
+        "label": "High risk of posterior short-segment failure; consider anterior column reconstruction"
+      }
+    ],
+    "notes": "Developed from screw-breakage with first-generation short-segment posterior instrumentation. Modern long-segment or augmented constructs may change the threshold.",
+    "tags": [
+      "thoracolumbar",
+      "fracture",
+      "burst",
+      "instrumentation"
+    ],
+    "references": [
+      {
+        "citation": "McCormack T, Karaikovic E, Gaines RW. The load sharing classification of spine fractures. Spine (Phila Pa 1976). 1994;19(15):1741-1744.",
+        "pmid": "7973969",
+        "doi": "10.1097/00007632-199408000-00014",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Point definitions and the >=7 threshold are from the full text as widely reproduced; the abstract confirms only the three components."
+      ]
+    }
+  },
+  {
+    "id": "sins",
+    "name": "Spinal Instability Neoplastic Score",
+    "abbr": "SINS",
+    "aliases": [
+      "SOSG instability score"
+    ],
+    "category": "spineonc",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Spine Oncology Study Group score (0-18) of tumour-related spinal instability from six clinical and radiological components; scores of 7 or more warrant surgical consultation.",
+    "items": [
+      {
+        "id": "location",
+        "label": "Location",
+        "options": [
+          {
+            "label": "Junctional (occiput-C2, C7-T2, T11-L1, L5-S1)",
+            "points": 3
+          },
+          {
+            "label": "Mobile spine (C3-C6, L2-L4)",
+            "points": 2
+          },
+          {
+            "label": "Semi-rigid (T3-T10)",
+            "points": 1
+          },
+          {
+            "label": "Rigid (S2-S5)",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "pain",
+        "label": "Pain",
+        "options": [
+          {
+            "label": "Yes - mechanical pain (relief with recumbency and/or pain with movement/loading)",
+            "points": 3
+          },
+          {
+            "label": "Occasional pain but not mechanical",
+            "points": 1
+          },
+          {
+            "label": "Pain-free lesion",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "bone",
+        "label": "Bone lesion",
+        "options": [
+          {
+            "label": "Lytic",
+            "points": 2
+          },
+          {
+            "label": "Mixed (lytic/blastic)",
+            "points": 1
+          },
+          {
+            "label": "Blastic",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "alignment",
+        "label": "Radiographic spinal alignment",
+        "options": [
+          {
+            "label": "Subluxation/translation present",
+            "points": 4
+          },
+          {
+            "label": "De novo deformity (kyphosis/scoliosis)",
+            "points": 2
+          },
+          {
+            "label": "Normal alignment",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "collapse",
+        "label": "Vertebral body collapse",
+        "options": [
+          {
+            "label": ">50% collapse",
+            "points": 3
+          },
+          {
+            "label": "<50% collapse",
+            "points": 2
+          },
+          {
+            "label": "No collapse with >50% of body involved",
+            "points": 1
+          },
+          {
+            "label": "None of the above",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "posterolateral",
+        "label": "Posterolateral involvement of spinal elements (facet, pedicle or costovertebral joint fracture or replacement with tumour)",
+        "options": [
+          {
+            "label": "Bilateral",
+            "points": 3
+          },
+          {
+            "label": "Unilateral",
+            "points": 1
+          },
+          {
+            "label": "None of the above",
+            "points": 0
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 6,
+        "label": "Stable"
+      },
+      {
+        "min": 7,
+        "max": 12,
+        "label": "Indeterminate (possibly impending) instability",
+        "detail": "Surgical consultation recommended."
+      },
+      {
+        "min": 13,
+        "max": 18,
+        "label": "Unstable",
+        "detail": "Surgical consultation recommended."
+      }
+    ],
+    "notes": "Designed for neoplastic instability only (not trauma or infection). Pain component refers to mechanical pain, not tumour-related biological pain. Reliability: near-perfect for the stable/indeterminate/unstable categories in Fourney et al. 2011.",
+    "tags": [
+      "metastasis",
+      "instability",
+      "spine oncology",
+      "noms"
+    ],
+    "references": [
+      {
+        "citation": "Fisher CG, DiPaola CP, Ryken TC, et al. A novel classification system for spinal instability in neoplastic disease: an evidence-based approach and expert consensus from the Spine Oncology Study Group. Spine (Phila Pa 1976). 2010;35(22):E1221-E1229.",
+        "pmid": "20562730",
+        "doi": "10.1097/BRS.0b013e3181e16ae2",
+        "role": "original"
+      },
+      {
+        "citation": "Fourney DR, Frangou EM, Ryken TC, et al. Spinal instability neoplastic score: an analysis of reliability and validity from the spine oncology study group. J Clin Oncol. 2011;29(22):3072-3077.",
+        "pmid": "21709187",
+        "doi": "10.1200/JCO.2010.34.3897",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "tokuhashi-revised",
+    "name": "Revised Tokuhashi Score",
+    "abbr": "Tokuhashi",
+    "aliases": [
+      "Tokuhashi score",
+      "revised Tokuhashi scoring system"
+    ],
+    "category": "spineonc",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Six-parameter prognostic score (0-15) for predicted survival in patients with spinal metastases, used to guide excisional versus palliative treatment.",
+    "items": [
+      {
+        "id": "kps",
+        "label": "General condition (Karnofsky performance status)",
+        "options": [
+          {
+            "label": "Poor (KPS 10-40%)",
+            "points": 0
+          },
+          {
+            "label": "Moderate (KPS 50-70%)",
+            "points": 1
+          },
+          {
+            "label": "Good (KPS 80-100%)",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "extraspinal",
+        "label": "Number of extraspinal bone metastatic foci",
+        "options": [
+          {
+            "label": ">=3",
+            "points": 0
+          },
+          {
+            "label": "1-2",
+            "points": 1
+          },
+          {
+            "label": "0",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "vertebral",
+        "label": "Number of metastases in the vertebral body",
+        "options": [
+          {
+            "label": ">=3",
+            "points": 0
+          },
+          {
+            "label": "2",
+            "points": 1
+          },
+          {
+            "label": "1",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "organs",
+        "label": "Metastases to major internal organs",
+        "options": [
+          {
+            "label": "Unremovable",
+            "points": 0
+          },
+          {
+            "label": "Removable",
+            "points": 1
+          },
+          {
+            "label": "No metastases",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "primary",
+        "label": "Primary site of cancer",
+        "options": [
+          {
+            "label": "Lung, osteosarcoma, stomach, bladder, oesophagus, pancreas",
+            "points": 0
+          },
+          {
+            "label": "Liver, gallbladder, unidentified",
+            "points": 1
+          },
+          {
+            "label": "Others",
+            "points": 2
+          },
+          {
+            "label": "Kidney, uterus",
+            "points": 3
+          },
+          {
+            "label": "Rectum",
+            "points": 4
+          },
+          {
+            "label": "Thyroid, breast, prostate, carcinoid tumour",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "id": "palsy",
+        "label": "Palsy (spinal cord function)",
+        "options": [
+          {
+            "label": "Complete (Frankel A, B)",
+            "points": 0
+          },
+          {
+            "label": "Incomplete (Frankel C, D)",
+            "points": 1
+          },
+          {
+            "label": "None (Frankel E)",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 8,
+        "label": "Predicted survival <6 months",
+        "detail": "Conservative treatment or palliative surgery."
+      },
+      {
+        "min": 9,
+        "max": 11,
+        "label": "Predicted survival >=6 months",
+        "detail": "Palliative surgery; excisional surgery if single vertebral lesion without major organ metastases."
+      },
+      {
+        "min": 12,
+        "max": 15,
+        "label": "Predicted survival >=1 year",
+        "detail": "Excisional surgery."
+      }
+    ],
+    "notes": "Primary-site points reflect 1990s systemic therapy; modern targeted and immunotherapies (e.g. lung adenocarcinoma with driver mutations, RCC) have improved survival, so the score may underestimate survival. Consider SORG or other contemporary tools.",
+    "tags": [
+      "metastasis",
+      "prognosis",
+      "spine oncology",
+      "survival"
+    ],
+    "references": [
+      {
+        "citation": "Tokuhashi Y, Matsuzaki H, Oda H, Oshima M, Ryu J. A revised scoring system for preoperative evaluation of metastatic spine tumor prognosis. Spine (Phila Pa 1976). 2005;30(19):2186-2191.",
+        "pmid": "16205345",
+        "doi": "10.1097/01.brs.0000180401.06919.a5",
+        "role": "original"
+      },
+      {
+        "citation": "Tokuhashi Y, Matsuzaki H, Toriyama S, Kawano H, Ohsaka S. Scoring system for the preoperative evaluation of metastatic spine tumor prognosis. Spine (Phila Pa 1976). 1990;15(11):1110-1113.",
+        "pmid": "1702559",
+        "doi": "10.1097/00007632-199011010-00005",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Item point allocation from the 2005 paper table as widely reproduced; abstract confirms 6 parameters, 0-15 total and the 0-8/9-11/12-15 bands."
+      ]
+    }
+  },
+  {
+    "id": "tomita",
+    "name": "Tomita Score",
+    "abbr": "Tomita",
+    "aliases": [
+      "Tomita prognostic score",
+      "Tomita surgical strategy"
+    ],
+    "category": "spineonc",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Prognostic score (2-10) for spinal metastases based on primary tumour growth rate, visceral metastases and bone metastases, linked to a surgical strategy.",
+    "items": [
+      {
+        "id": "primary",
+        "label": "Primary tumour (grade of malignancy)",
+        "options": [
+          {
+            "label": "Slow growth (e.g. breast, thyroid, prostate)",
+            "points": 1
+          },
+          {
+            "label": "Moderate growth (e.g. kidney, uterus)",
+            "points": 2
+          },
+          {
+            "label": "Rapid growth (e.g. lung, stomach, liver, pancreas)",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "visceral",
+        "label": "Visceral metastases",
+        "options": [
+          {
+            "label": "None",
+            "points": 0
+          },
+          {
+            "label": "Treatable",
+            "points": 2
+          },
+          {
+            "label": "Untreatable",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "bone",
+        "label": "Bone metastases (including spine)",
+        "options": [
+          {
+            "label": "Solitary or isolated",
+            "points": 1
+          },
+          {
+            "label": "Multiple",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 2,
+        "max": 3,
+        "label": "Long-term local control",
+        "detail": "Wide or marginal excision (e.g. total en bloc spondylectomy)."
+      },
+      {
+        "min": 4,
+        "max": 5,
+        "label": "Middle-term local control",
+        "detail": "Marginal or intralesional excision."
+      },
+      {
+        "min": 6,
+        "max": 7,
+        "label": "Short-term palliation",
+        "detail": "Palliative surgery."
+      },
+      {
+        "min": 8,
+        "max": 10,
+        "label": "Terminal care",
+        "detail": "Non-operative supportive care."
+      }
+    ],
+    "notes": "Tumour examples per growth category are illustrative and reflect the original era; modern systemic therapy may alter prognosis.",
+    "tags": [
+      "metastasis",
+      "prognosis",
+      "spine oncology",
+      "en bloc"
+    ],
+    "references": [
+      {
+        "citation": "Tomita K, Kawahara N, Kobayashi T, Yoshida A, Murakami H, Akamaru T. Surgical strategy for spinal metastases. Spine (Phila Pa 1976). 2001;26(3):298-306.",
+        "pmid": "11224867",
+        "doi": "10.1097/00007632-200102010-00016",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Example tumours listed for each growth category are from the paper's figure as commonly reproduced; abstract confirms the points and bands."
+      ]
+    }
+  },
+  {
+    "id": "bilsky-escc",
+    "name": "Bilsky Epidural Spinal Cord Compression Scale",
+    "abbr": "ESCC",
+    "aliases": [
+      "Bilsky grade",
+      "ESCC scale",
+      "epidural spinal cord compression grade"
+    ],
+    "category": "spineonc",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Six-point axial T2 MRI grading of metastatic epidural spinal cord compression, central to the neurological arm of NOMS.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "Bone only",
+        "description": "Disease confined to bone.",
+        "detail": "Low grade."
+      },
+      {
+        "value": "1a",
+        "label": "Epidural impingement",
+        "description": "Epidural impingement without deformation of the thecal sac.",
+        "detail": "Low grade."
+      },
+      {
+        "value": "1b",
+        "label": "Thecal sac deformation",
+        "description": "Deformation of the thecal sac without spinal cord abutment.",
+        "detail": "Low grade."
+      },
+      {
+        "value": "1c",
+        "label": "Cord abutment",
+        "description": "Deformation of the thecal sac with spinal cord abutment but without cord compression.",
+        "detail": "Low grade; management individualised."
+      },
+      {
+        "value": "2",
+        "label": "Cord compression, CSF visible",
+        "description": "Spinal cord compression with CSF visible around the cord.",
+        "detail": "High grade."
+      },
+      {
+        "value": "3",
+        "label": "Cord compression, no CSF",
+        "description": "Spinal cord compression without CSF visible around the cord.",
+        "detail": "High grade."
+      }
+    ],
+    "notes": "Grade at the site of most severe compression on axial T2. NOMS: low-grade (0-1c) generally radiation (cEBRT if radiosensitive, SRS if radioresistant); high-grade (2-3) radioresistant tumours are considered for surgical decompression (separation surgery) followed by SRS.",
+    "tags": [
+      "metastasis",
+      "mri",
+      "cord compression",
+      "spine oncology"
+    ],
+    "references": [
+      {
+        "citation": "Bilsky MH, Laufer I, Fourney DR, et al. Reliability analysis of the epidural spinal cord compression scale. J Neurosurg Spine. 2010;13(3):324-328.",
+        "pmid": "20809724",
+        "doi": "10.3171/2010.3.SPINE09459",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "noms",
+    "name": "NOMS Decision Framework",
+    "abbr": "NOMS",
+    "aliases": [
+      "Neurologic Oncologic Mechanical Systemic framework"
+    ],
+    "category": "spineonc",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Decision framework for spinal metastases integrating Neurologic, Oncologic, Mechanical and Systemic considerations to select radiation, surgery and/or systemic therapy.",
+    "grades": [
+      {
+        "value": "N",
+        "label": "Neurologic",
+        "description": "Degree of epidural spinal cord compression (Bilsky ESCC) and presence of myelopathy or radiculopathy."
+      },
+      {
+        "value": "O",
+        "label": "Oncologic",
+        "description": "Expected tumour response to conventional external beam radiation (cEBRT): radiosensitive (e.g. lymphoma, myeloma, seminoma, breast, prostate) vs radioresistant (e.g. renal cell, thyroid, colon, non-small cell lung, sarcoma, melanoma, hepatocellular)."
+      },
+      {
+        "value": "M",
+        "label": "Mechanical",
+        "description": "Mechanical instability (SINS); unstable lesions need stabilisation (surgery or cement augmentation) independent of radiosensitivity."
+      },
+      {
+        "value": "S",
+        "label": "Systemic",
+        "description": "Ability to tolerate the proposed treatment given extent of systemic disease and medical comorbidities."
+      }
+    ],
+    "notes": "Typical logic: low-grade ESCC - cEBRT if radiosensitive, SRS if radioresistant; high-grade ESCC - cEBRT if radiosensitive, separation surgery then SRS if radioresistant (if medically operable). Instability requires stabilisation regardless. Framework evolves with systemic therapies; local multidisciplinary tumour board decides.",
+    "tags": [
+      "metastasis",
+      "decision",
+      "radiotherapy",
+      "spine oncology"
+    ],
+    "references": [
+      {
+        "citation": "Laufer I, Rubin DG, Lis E, et al. The NOMS framework: approach to the treatment of spinal metastatic tumors. Oncologist. 2013;18(6):744-751.",
+        "pmid": "23709750",
+        "doi": "10.1634/theoncologist.2012-0293",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "enneking",
+    "name": "Enneking Staging of Musculoskeletal Tumours",
+    "abbr": "Enneking / MSTS",
+    "aliases": [
+      "MSTS staging",
+      "Enneking stage",
+      "surgical staging of sarcoma"
+    ],
+    "category": "spineonc",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Surgical staging of benign (1-3) and malignant (I-III) bone and soft-tissue tumours by grade, compartmental extent and metastasis; applied to primary spinal tumours.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Benign latent",
+        "description": "Inactive, well-encapsulated lesion; often asymptomatic.",
+        "detail": "Observation or intralesional excision."
+      },
+      {
+        "value": "2",
+        "label": "Benign active",
+        "description": "Growing lesion within a thin capsule/reactive pseudocapsule.",
+        "detail": "Intralesional excision, possibly with adjuvants."
+      },
+      {
+        "value": "3",
+        "label": "Benign aggressive",
+        "description": "Locally aggressive, breaches capsule with wide reactive pseudocapsule; may extend to adjacent compartments.",
+        "detail": "Marginal or en bloc excision to reduce recurrence."
+      },
+      {
+        "value": "IA",
+        "label": "Low grade, intracompartmental",
+        "description": "Low-grade (G1), intracompartmental (T1), no metastases (M0).",
+        "detail": "Wide excision."
+      },
+      {
+        "value": "IB",
+        "label": "Low grade, extracompartmental",
+        "description": "Low-grade (G1), extracompartmental (T2), M0.",
+        "detail": "Wide excision."
+      },
+      {
+        "value": "IIA",
+        "label": "High grade, intracompartmental",
+        "description": "High-grade (G2), T1, M0.",
+        "detail": "Radical/wide excision with adjuvants."
+      },
+      {
+        "value": "IIB",
+        "label": "High grade, extracompartmental",
+        "description": "High-grade (G2), T2, M0.",
+        "detail": "Wide excision with adjuvants."
+      },
+      {
+        "value": "III",
+        "label": "Metastatic",
+        "description": "Any grade with regional or distant metastases (M1); IIIA intracompartmental, IIIB extracompartmental.",
+        "detail": "Palliative/systemic approach in most cases."
+      }
+    ],
+    "notes": "Spine adaptation: the vertebra is considered a single compartment and margins are anatomically constrained (see WBB). Terms: intralesional, marginal, wide, radical margins. Not designed for metastases or haematological tumours.",
+    "tags": [
+      "primary bone tumour",
+      "sarcoma",
+      "staging",
+      "spine oncology"
+    ],
+    "references": [
+      {
+        "citation": "Enneking WF, Spanier SS, Goodman MA. A system for the surgical staging of musculoskeletal sarcoma. Clin Orthop Relat Res. 1980;(153):106-120.",
+        "pmid": "7449206",
+        "role": "original"
+      },
+      {
+        "citation": "Enneking WF. A system of staging musculoskeletal neoplasms. Clin Orthop Relat Res. 1986;(204):9-24.",
+        "pmid": "3456859",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Benign stage 1-3 definitions are from Enneking 1986 as commonly reproduced; verify wording against full text."
+      ]
+    }
+  },
+  {
+    "id": "wbb",
+    "name": "Weinstein-Boriani-Biagini Surgical Staging System",
+    "abbr": "WBB",
+    "aliases": [
+      "WBB staging",
+      "Boriani staging",
+      "spinal tumour zones"
+    ],
+    "category": "spineonc",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Describes the extent of a primary spinal tumour in the axial plane (12 radial zones, 5 tissue layers) and longitudinally to plan en bloc resection.",
+    "grades": [
+      {
+        "value": "Zones 1-12",
+        "label": "Radial zones",
+        "description": "Axial section divided into 12 radiating zones numbered clockwise from the left half of the spinous process (zone 1) around to its right half (zone 12). Zones 4-9 are anterior (body), zones 10-3 posterior elements, zones 3/10 and 4/9 include pedicles."
+      },
+      {
+        "value": "A",
+        "label": "Layer A",
+        "description": "Extraosseous paravertebral soft tissues."
+      },
+      {
+        "value": "B",
+        "label": "Layer B",
+        "description": "Intraosseous, superficial."
+      },
+      {
+        "value": "C",
+        "label": "Layer C",
+        "description": "Intraosseous, deep."
+      },
+      {
+        "value": "D",
+        "label": "Layer D",
+        "description": "Extraosseous, extradural (epidural space)."
+      },
+      {
+        "value": "E",
+        "label": "Layer E",
+        "description": "Extraosseous, intradural."
+      },
+      {
+        "value": "Levels",
+        "label": "Longitudinal extent",
+        "description": "Number and names of involved vertebral segments."
+      }
+    ],
+    "notes": "En bloc vertebrectomy is feasible when the tumour is confined to zones 4-8 or 5-9 (at least one pedicle free); sagittal resection for eccentric tumours (zones 3-5 or 8-10); posterior arch resection for zones 10-3. Used with Enneking staging.",
+    "tags": [
+      "primary bone tumour",
+      "en bloc",
+      "staging",
+      "spine oncology"
+    ],
+    "references": [
+      {
+        "citation": "Boriani S, Weinstein JN, Biagini R. Primary bone tumors of the spine. Terminology and surgical staging. Spine (Phila Pa 1976). 1997;22(9):1036-1044.",
+        "pmid": "9152458",
+        "doi": "10.1097/00007632-199705010-00020",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Zone numbering direction and en bloc feasibility rules from secondary sources; verify against original figure."
+      ]
+    }
+  },
+  {
+    "id": "sorg-spine-metastasis",
+    "name": "SORG Spinal Metastasis Survival Algorithms",
+    "abbr": "SORG",
+    "aliases": [
+      "Skeletal Oncology Research Group",
+      "SORG-MLA",
+      "SORG nomogram"
+    ],
+    "category": "spineonc",
+    "kind": "score",
+    "type": "reference",
+    "summary": "Machine-learning and nomogram models from the Skeletal Oncology Research Group predicting 90-day and 1-year survival in patients with spinal metastatic disease.",
+    "notes": "Inputs of the machine-learning algorithm include primary tumour histology, visceral and brain metastases, ECOG/KPS, number of spinal metastases, previous systemic therapy, and laboratory values (e.g. albumin, alkaline phosphatase, haemoglobin, white cell count, lymphocytes, platelets, creatinine, INR). Use only via the official free online SORG calculators; not reproducible as a point score. Externally validated in several cohorts; calibration varies by population.",
+    "tags": [
+      "metastasis",
+      "prognosis",
+      "machine learning",
+      "spine oncology"
+    ],
+    "references": [
+      {
+        "citation": "Karhade AV, Thio QCBS, Ogink PT, et al. Predicting 90-Day and 1-Year Mortality in Spinal Metastatic Disease: Development and Internal Validation. Neurosurgery. 2019;85(4):E671-E681.",
+        "pmid": "30869143",
+        "doi": "10.1093/neuros/nyz070",
+        "role": "original"
+      },
+      {
+        "citation": "Paulino Pereira NR, Janssen SJ, van Dijk E, et al. Development of a Prognostic Survival Algorithm for Patients with Metastatic Spine Disease. J Bone Joint Surg Am. 2016;98(21):1767-1776.",
+        "pmid": "27807108",
+        "doi": "10.2106/JBJS.15.00975",
+        "role": "related"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Add the official SORG calculator URL after confirming the current address.",
+        "List of model inputs from secondary descriptions of the 2019 algorithm; confirm against the paper."
+      ]
+    }
+  },
+  {
+    "id": "mccormick-intramedullary",
+    "name": "McCormick Functional Grade for Intramedullary Spinal Cord Tumours",
+    "abbr": "McCormick",
+    "aliases": [
+      "McCormick scale",
+      "modified McCormick scale"
+    ],
+    "category": "spineonc",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Four-grade functional neurological scale used for patients with intramedullary (and other intradural) spinal cord tumours, notably ependymomas.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Normal / minimal",
+        "description": "Neurologically normal; mild focal deficit not significantly affecting function of the involved limb; mild spasticity or reflex abnormality; normal gait."
+      },
+      {
+        "value": "II",
+        "label": "Mild-moderate",
+        "description": "Sensorimotor deficit affecting function of the involved limb; mild to moderate gait difficulty; severe pain or dysaesthetic syndrome impairing quality of life; still functions and ambulates independently."
+      },
+      {
+        "value": "III",
+        "label": "Moderate-severe",
+        "description": "More severe neurological deficit; requires cane/brace for ambulation or significant bilateral upper-limb impairment; may or may not function independently."
+      },
+      {
+        "value": "IV",
+        "label": "Severe",
+        "description": "Severe deficit; requires wheelchair or cane/brace with bilateral upper-limb impairment; usually not independent."
+      }
+    ],
+    "notes": "Preoperative grade strongly predicts postoperative function. Modified versions add grade V (paraplegia/quadriplegia, sometimes with flickering movement).",
+    "tags": [
+      "intramedullary",
+      "ependymoma",
+      "spinal cord tumour",
+      "outcome"
+    ],
+    "references": [
+      {
+        "citation": "McCormick PC, Torres R, Post KD, Stein BM. Intramedullary ependymoma of the spinal cord. J Neurosurg. 1990;72(4):523-532.",
+        "pmid": "2319309",
+        "doi": "10.3171/jns.1990.72.4.0523",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Grade wording from the original table as commonly reproduced; abstract does not list grades."
+      ]
+    }
+  },
+  {
+    "id": "srs-schwab",
+    "name": "SRS-Schwab Adult Spinal Deformity Classification",
+    "abbr": "SRS-Schwab",
+    "aliases": [
+      "Schwab classification",
+      "adult spinal deformity classification",
+      "ASD classification"
+    ],
+    "category": "deformity",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Classifies adult spinal deformity by coronal curve type and three sagittal modifiers (PI-LL, pelvic tilt, SVA) that correlate with health-related quality of life.",
+    "grades": [
+      {
+        "value": "T",
+        "label": "Curve type: thoracic only",
+        "description": "Thoracic major curve >30 degrees with lumbar curve <30 degrees."
+      },
+      {
+        "value": "L",
+        "label": "Curve type: thoracolumbar/lumbar only",
+        "description": "TL/lumbar curve >30 degrees with thoracic curve <30 degrees."
+      },
+      {
+        "value": "D",
+        "label": "Curve type: double curve",
+        "description": "Thoracic and TL/lumbar curves each >30 degrees."
+      },
+      {
+        "value": "N",
+        "label": "Curve type: no major coronal deformity",
+        "description": "All coronal curves <30 degrees."
+      },
+      {
+        "value": "PI-LL",
+        "label": "Modifier: PI minus LL",
+        "description": "0: <10 degrees; +: 10-20 degrees (moderate); ++: >20 degrees (marked)."
+      },
+      {
+        "value": "PT",
+        "label": "Modifier: pelvic tilt",
+        "description": "0: <20 degrees; +: 20-30 degrees; ++: >30 degrees."
+      },
+      {
+        "value": "SVA",
+        "label": "Modifier: global alignment (C7 SVA)",
+        "description": "0: <4 cm; +: 4-9.5 cm; ++: >9.5 cm."
+      }
+    ],
+    "notes": "Written as curve type plus three modifiers, e.g. L, PI-LL ++, PT +, SVA 0. Measured on full-length standing radiographs. Realignment targets commonly derived: PI-LL within 10 degrees, PT <20 degrees, SVA <50 mm (age-adjusted targets are less strict in elderly patients).",
+    "tags": [
+      "adult spinal deformity",
+      "sagittal balance",
+      "scoliosis"
+    ],
+    "references": [
+      {
+        "citation": "Schwab F, Ungar B, Blondel B, et al. Scoliosis Research Society-Schwab adult spinal deformity classification: a validation study. Spine (Phila Pa 1976). 2012;37(12):1077-1082.",
+        "pmid": "22045006",
+        "doi": "10.1097/BRS.0b013e31823e15e2",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Curve type threshold wording (apex levels) simplified; verify against the full text (thoracic apex T9 or above, TL/L apex T10 or below)."
+      ]
+    }
+  },
+  {
+    "id": "lenke-ais",
+    "name": "Lenke Classification of Adolescent Idiopathic Scoliosis",
+    "abbr": "Lenke",
+    "aliases": [
+      "Lenke curve type",
+      "AIS classification"
+    ],
+    "category": "deformity",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Triad classification of AIS combining curve type (1-6), lumbar spine modifier (A-C) and sagittal thoracic modifier (-, N, +) to guide selection of fusion levels.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Main thoracic",
+        "description": "Main thoracic (MT) curve structural; proximal thoracic and TL/L curves non-structural."
+      },
+      {
+        "value": "2",
+        "label": "Double thoracic",
+        "description": "Proximal thoracic (PT) and MT structural."
+      },
+      {
+        "value": "3",
+        "label": "Double major",
+        "description": "MT and TL/L structural; MT is the major curve."
+      },
+      {
+        "value": "4",
+        "label": "Triple major",
+        "description": "PT, MT and TL/L all structural."
+      },
+      {
+        "value": "5",
+        "label": "Thoracolumbar/lumbar",
+        "description": "TL/L structural major curve; others non-structural."
+      },
+      {
+        "value": "6",
+        "label": "TL/L - main thoracic",
+        "description": "TL/L major and MT structural minor curve (TL/L at least 5 degrees larger than MT)."
+      },
+      {
+        "value": "A / B / C",
+        "label": "Lumbar modifier",
+        "description": "Based on the CSVL relative to the lumbar apex: A between the pedicles; B touches the apical body or pedicle; C completely medial to the lateral border of the apical vertebra."
+      },
+      {
+        "value": "- / N / +",
+        "label": "Sagittal thoracic modifier (T5-T12)",
+        "description": "-: <10 degrees (hypokyphosis); N: 10-40 degrees; +: >40 degrees (hyperkyphosis)."
+      }
+    ],
+    "notes": "Structural criteria for minor curves: side-bending Cobb >=25 degrees, and/or kyphosis >=+20 degrees at T2-T5 (for PT) or T10-L2 (for MT and TL/L). Apex definitions: PT apex T3-T5; MT apex T6-T11/12 disc; TL apex T12-L1; L apex L1/2 disc-L4. Use the official classification worksheet.",
+    "tags": [
+      "scoliosis",
+      "ais",
+      "adolescent",
+      "fusion levels"
+    ],
+    "references": [
+      {
+        "citation": "Lenke LG, Betz RR, Harms J, et al. Adolescent idiopathic scoliosis: a new classification to determine extent of spinal arthrodesis. J Bone Joint Surg Am. 2001;83(8):1169-1181.",
+        "pmid": "11507125",
+        "role": "original"
+      },
+      {
+        "citation": "Lenke LG, Betz RR, Clements D, et al. Curve prevalence of a new classification of operative adolescent idiopathic scoliosis: does classification correlate with treatment? Spine (Phila Pa 1976). 2002;27(6):604-611.",
+        "pmid": "11884908",
+        "doi": "10.1097/00007632-200203150-00008",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Apex boundaries and the 5-degree TL/L vs MT difference for type 6 from secondary sources; verify against the full text."
+      ]
+    }
+  },
+  {
+    "id": "roussouly",
+    "name": "Roussouly Classification of Sagittal Spinal Alignment",
+    "abbr": "Roussouly",
+    "aliases": [
+      "Roussouly types",
+      "sagittal morphotype"
+    ],
+    "category": "deformity",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies normal sagittal spinopelvic shape by sacral slope and lumbar lordosis morphology; used to set patient-specific realignment goals.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Low SS, short lordosis",
+        "description": "Sacral slope <35 degrees; lordosis apex low (centre of L5); short lordosis with thoracolumbar kyphosis.",
+        "detail": "Low PI; risk of posterior element overload."
+      },
+      {
+        "value": "2",
+        "label": "Low SS, flat back",
+        "description": "Sacral slope <35 degrees; flat, long lordosis and flat thoracic kyphosis.",
+        "detail": "Low PI; disc degeneration risk."
+      },
+      {
+        "value": "3",
+        "label": "Balanced",
+        "description": "Sacral slope 35-45 degrees; apex at the base of L4; well-balanced lordosis.",
+        "detail": "Normal PI."
+      },
+      {
+        "value": "3AP",
+        "label": "Anteverted pelvis",
+        "description": "Sacral slope 35-45 degrees despite low PI (<50 degrees) with low or negative pelvic tilt (Laouissat 2018).",
+        "detail": "Hyperlordotic for its PI."
+      },
+      {
+        "value": "4",
+        "label": "High SS, increased lordosis",
+        "description": "Sacral slope >45 degrees; apex at L3 or higher; long, curved lordosis with more lordotic vertebrae.",
+        "detail": "High PI; risk of posterior element and facet overload/spondylolysis."
+      }
+    ],
+    "notes": "Describes asymptomatic individuals; in degenerative deformity, restore the patient's theoretical type from PI. Type 3AP mean PI about 48 degrees with mean PT about 4 degrees.",
+    "tags": [
+      "sagittal balance",
+      "adult spinal deformity",
+      "pelvic incidence"
+    ],
+    "references": [
+      {
+        "citation": "Roussouly P, Gollogly S, Berthonnaud E, Dimnet J. Classification of the normal variation in the sagittal alignment of the human lumbar spine and pelvis in the standing position. Spine (Phila Pa 1976). 2005;30(3):346-353.",
+        "pmid": "15682018",
+        "doi": "10.1097/01.brs.0000152379.54463.65",
+        "role": "original"
+      },
+      {
+        "citation": "Laouissat F, Sebaaly A, Gehrchen M, Roussouly P. Classification of normal sagittal spine alignment: refounding the Roussouly classification. Eur Spine J. 2018;27(8):2002-2011.",
+        "pmid": "28455623",
+        "doi": "10.1007/s00586-017-5111-x",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Apex positions and SS cut-offs per type from secondary sources; the 2005 abstract does not list them. Verify against full texts."
+      ]
+    }
+  },
+  {
+    "id": "pi-ll-mismatch",
+    "name": "Pelvic Incidence - Lumbar Lordosis Mismatch",
+    "abbr": "PI-LL",
+    "aliases": [
+      "PI minus LL",
+      "lumbopelvic mismatch"
+    ],
+    "category": "deformity",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "Difference between pelvic incidence and L1-S1 lumbar lordosis; the SRS-Schwab modifier for lumbopelvic mismatch.",
+    "inputs": [
+      {
+        "id": "pi",
+        "label": "Pelvic incidence (PI = PT + SS)",
+        "unit": "deg",
+        "min": 0,
+        "max": 120
+      },
+      {
+        "id": "ll",
+        "label": "Lumbar lordosis L1-S1 (positive value)",
+        "unit": "deg",
+        "min": -60,
+        "max": 120
+      }
+    ],
+    "formula": "pi - ll",
+    "unit": "deg",
+    "decimals": 0,
+    "interpretation": [
+      {
+        "min": -120,
+        "max": 9,
+        "label": "SRS-Schwab 0 (<10 degrees)",
+        "detail": "Large negative values indicate relative hyperlordosis, not graded by SRS-Schwab."
+      },
+      {
+        "min": 10,
+        "max": 20,
+        "label": "SRS-Schwab + (moderate, 10-20 degrees)"
+      },
+      {
+        "min": 21,
+        "max": 200,
+        "label": "SRS-Schwab ++ (marked, >20 degrees)"
+      }
+    ],
+    "notes": "PI is a fixed morphological parameter (PI = PT + SS; Legaye 1998). Common target: LL = PI +/- 10 degrees; age-adjusted and PI-proportional targets (e.g. GAP) may be preferred, particularly with high PI.",
+    "tags": [
+      "sagittal balance",
+      "adult spinal deformity",
+      "pelvic incidence"
+    ],
+    "references": [
+      {
+        "citation": "Schwab F, Ungar B, Blondel B, et al. Scoliosis Research Society-Schwab adult spinal deformity classification: a validation study. Spine (Phila Pa 1976). 2012;37(12):1077-1082.",
+        "pmid": "22045006",
+        "doi": "10.1097/BRS.0b013e31823e15e2",
+        "role": "original"
+      },
+      {
+        "citation": "Legaye J, Duval-Beaupère G, Hecquet J, Marty C. Pelvic incidence: a fundamental pelvic parameter for three-dimensional regulation of spinal sagittal curves. Eur Spine J. 1998;7(2):99-103.",
+        "pmid": "9629932",
+        "doi": "10.1007/s005860050038",
+        "role": "related"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "cobb-angle",
+    "name": "Cobb Angle",
+    "abbr": "Cobb",
+    "aliases": [
+      "Cobb method",
+      "scoliosis angle",
+      "kyphosis angle"
+    ],
+    "category": "deformity",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Standard radiographic measurement of coronal (scoliosis) or sagittal (kyphosis/lordosis) curve magnitude between the most tilted end vertebrae.",
+    "grades": [
+      {
+        "value": "Method",
+        "label": "Measurement",
+        "description": "Angle between a line along the superior endplate of the upper end vertebra and a line along the inferior endplate of the lower end vertebra (the most tilted vertebrae at each end of the curve), or between their perpendiculars."
+      },
+      {
+        "value": ">=10 degrees",
+        "label": "Scoliosis threshold",
+        "description": "Coronal Cobb angle of 10 degrees or more defines scoliosis (SRS)."
+      },
+      {
+        "value": "Error",
+        "label": "Measurement variability",
+        "description": "Intraobserver 95% limits about 3-5 degrees and interobserver about 6-7 degrees (Morrissy 1990); a change of >5 degrees is usually needed to call progression."
+      }
+    ],
+    "notes": "Use standing full-length PA radiographs; keep the same end vertebrae for serial comparisons. Pedicle-based or digital methods reduce error. AIS management thresholds (observation, bracing ~25-40 degrees in growing patients, surgery ~>45-50 degrees) are guidelines, not part of the method.",
+    "tags": [
+      "scoliosis",
+      "kyphosis",
+      "radiograph",
+      "measurement"
+    ],
+    "references": [
+      {
+        "citation": "Cobb JR. Outline for the study of scoliosis. Instr Course Lect. 1948;5:261-275.",
+        "role": "original"
+      },
+      {
+        "citation": "Morrissy RT, Goldsmith GS, Hall EC, Kehl D, Cowie GH. Measurement of the Cobb angle on radiographs of patients who have scoliosis. Evaluation of intrinsic error. J Bone Joint Surg Am. 1990;72(3):320-327.",
+        "pmid": "2312527",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Cobb 1948 is not PubMed-indexed; citation not PMID-verifiable.",
+        "AIS management thresholds quoted as approximate conventions without a specific reference."
+      ]
+    }
+  },
+  {
+    "id": "risser-sign",
+    "name": "Risser Sign",
+    "abbr": "Risser",
+    "aliases": [
+      "Risser grade",
+      "iliac apophysis ossification"
+    ],
+    "category": "deformity",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Grades skeletal maturity from ossification of the iliac crest apophysis on AP pelvic/spine radiograph; used to estimate scoliosis progression risk.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "No ossification",
+        "description": "No ossification of the iliac apophysis.",
+        "detail": "Highest remaining growth; peak height velocity typically occurs around Risser 0."
+      },
+      {
+        "value": "1",
+        "label": "Up to 25%",
+        "description": "Ossification of up to 25% of the iliac crest excursion (lateral to medial)."
+      },
+      {
+        "value": "2",
+        "label": "26-50%",
+        "description": "Ossification of 26-50% of the excursion."
+      },
+      {
+        "value": "3",
+        "label": "51-75%",
+        "description": "Ossification of 51-75% of the excursion."
+      },
+      {
+        "value": "4",
+        "label": "76-100%",
+        "description": "Ossification of 76-100% of the excursion, not yet fused to the ilium."
+      },
+      {
+        "value": "5",
+        "label": "Fused",
+        "description": "Complete fusion of the apophysis to the iliac crest.",
+        "detail": "Skeletal maturity of the spine approximated."
+      }
+    ],
+    "notes": "This is the North American (US) system. The European (French) system divides the crest into thirds (stages 1-3), with stage 4 beginning fusion and stage 5 complete fusion; state which system is used. Risser lags peak growth; Sanders stage is a better predictor of curve acceleration.",
+    "tags": [
+      "scoliosis",
+      "skeletal maturity",
+      "adolescent"
+    ],
+    "references": [
+      {
+        "citation": "Risser JC. The iliac apophysis; an invaluable sign in the management of scoliosis. Clin Orthop. 1958;11:111-119.",
+        "pmid": "13561591",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Quartile definitions follow the US convention, which may differ from Risser's original 1958 description; verify."
+      ]
+    }
+  },
+  {
+    "id": "sanders-skeletal-maturity",
+    "name": "Sanders Simplified Skeletal Maturity Staging",
+    "abbr": "SSMS",
+    "aliases": [
+      "Sanders stage",
+      "Sanders classification",
+      "hand skeletal maturity"
+    ],
+    "category": "deformity",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Eight-stage skeletal maturity classification from a hand radiograph (Tanner-Whitehouse III descriptors), strongly correlated with the curve acceleration phase in idiopathic scoliosis.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Juvenile slow",
+        "description": "Digital epiphyses not covered (narrower than metaphyses)."
+      },
+      {
+        "value": "2",
+        "label": "Pre-adolescent slow",
+        "description": "All digital epiphyses covered (as wide as metaphyses)."
+      },
+      {
+        "value": "3",
+        "label": "Adolescent rapid - early",
+        "description": "Most digital epiphyses capped (overhanging the metaphyses); second through fifth metacarpal epiphyses wider than metaphyses.",
+        "detail": "Curve acceleration phase usually begins (around peak height velocity)."
+      },
+      {
+        "value": "4",
+        "label": "Adolescent rapid - late",
+        "description": "Any distal phalangeal physis beginning to close."
+      },
+      {
+        "value": "5",
+        "label": "Adolescent steady - early",
+        "description": "All distal phalangeal physes closed; others open."
+      },
+      {
+        "value": "6",
+        "label": "Adolescent steady - late",
+        "description": "Middle or proximal phalangeal physes closing."
+      },
+      {
+        "value": "7",
+        "label": "Early mature",
+        "description": "Only the distal radial physis remains open (metacarpal and phalangeal physes closed)."
+      },
+      {
+        "value": "8",
+        "label": "Mature",
+        "description": "Distal radial physis closed."
+      }
+    ],
+    "notes": "Correlation with curve acceleration 0.91 in the original cohort, outperforming Risser and Greulich-Pyle. Combine with curve magnitude to estimate progression risk.",
+    "tags": [
+      "scoliosis",
+      "skeletal maturity",
+      "adolescent"
+    ],
+    "references": [
+      {
+        "citation": "Sanders JO, Khoury JG, Kishan S, et al. Predicting scoliosis progression from skeletal maturity: a simplified classification during adolescence. J Bone Joint Surg Am. 2008;90(3):540-553.",
+        "pmid": "18310704",
+        "doi": "10.2106/JBJS.G.00004",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Stage descriptors from the original table as commonly reproduced; abstract does not list stages."
+      ]
+    }
+  },
+  {
+    "id": "gap-score",
+    "name": "Global Alignment and Proportion Score",
+    "abbr": "GAP",
+    "aliases": [
+      "GAP score",
+      "Yilgor score"
+    ],
+    "category": "deformity",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Pelvic-incidence-based proportional score (0-13) of sagittal alignment predicting mechanical complications after adult spinal deformity surgery.",
+    "items": [
+      {
+        "id": "rpv",
+        "label": "Relative pelvic version: measured SS - ideal SS (ideal SS = PI x 0.59 + 9)",
+        "options": [
+          {
+            "label": "Severe retroversion (< -15 degrees)",
+            "points": 3
+          },
+          {
+            "label": "Moderate retroversion (-15 to -7.1 degrees)",
+            "points": 2
+          },
+          {
+            "label": "Aligned (-7 to +5 degrees)",
+            "points": 0
+          },
+          {
+            "label": "Anteversion (> +5 degrees)",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "rll",
+        "label": "Relative lumbar lordosis: measured LL - ideal LL (ideal LL = PI x 0.62 + 29)",
+        "options": [
+          {
+            "label": "Severe hypolordosis (< -25 degrees)",
+            "points": 3
+          },
+          {
+            "label": "Moderate hypolordosis (-25 to -14.1 degrees)",
+            "points": 2
+          },
+          {
+            "label": "Aligned (-14 to +11 degrees)",
+            "points": 0
+          },
+          {
+            "label": "Hyperlordosis (> +11 degrees)",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "ldi",
+        "label": "Lordosis distribution index: L4-S1 lordosis / L1-S1 lordosis x 100",
+        "options": [
+          {
+            "label": "Severe hypolordotic maldistribution (<40%)",
+            "points": 2
+          },
+          {
+            "label": "Moderate hypolordotic maldistribution (40-49%)",
+            "points": 1
+          },
+          {
+            "label": "Aligned (50-80%)",
+            "points": 0
+          },
+          {
+            "label": "Hyperlordotic maldistribution (>80%)",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "rsa",
+        "label": "Relative spinopelvic alignment: measured GT - ideal GT (ideal GT = PI x 0.48 - 15)",
+        "options": [
+          {
+            "label": "Severe positive malalignment (> +18 degrees)",
+            "points": 3
+          },
+          {
+            "label": "Moderate positive malalignment (+10.1 to +18 degrees)",
+            "points": 1
+          },
+          {
+            "label": "Aligned (-7 to +10 degrees)",
+            "points": 0
+          },
+          {
+            "label": "Negative malalignment (< -7 degrees)",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "Age 60 years or older",
+        "check": true,
+        "points": 1
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 2,
+        "label": "Proportioned",
+        "detail": "Mechanical complication rate 6% in the validation cohort."
+      },
+      {
+        "min": 3,
+        "max": 6,
+        "label": "Moderately disproportioned",
+        "detail": "Mechanical complication rate 47%."
+      },
+      {
+        "min": 7,
+        "max": 13,
+        "label": "Severely disproportioned",
+        "detail": "Mechanical complication rate 95%."
+      }
+    ],
+    "notes": "Measure on postoperative standing full-length radiographs (GT = global tilt). External validation studies have shown weaker predictive performance than the original cohort, particularly in older patients. Ideal-value equations confirmed in secondary sources.",
+    "tags": [
+      "adult spinal deformity",
+      "sagittal balance",
+      "mechanical complications",
+      "pjk"
+    ],
+    "references": [
+      {
+        "citation": "Yilgor C, Sogunmez N, Boissiere L, et al. Global Alignment and Proportion (GAP) Score: Development and Validation of a New Method of Analyzing Spinopelvic Alignment to Predict Mechanical Complications After Adult Spinal Deformity Surgery. J Bone Joint Surg Am. 2017;99(19):1661-1672.",
+        "pmid": "28976431",
+        "doi": "10.2106/JBJS.16.01594",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Component cut-offs and points per category from secondary sources (sum check: maximum 13 matches the published range); verify each band and point value against the original table.",
+        "Severity band boundary at 6/7 inconsistently reported in secondary sources; original uses 0-2, 3-6, >=7."
+      ]
+    }
+  }
+]

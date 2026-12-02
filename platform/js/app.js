@@ -43,6 +43,7 @@ async function loadContent() {
   INDEX = buildIndex([
     ...DB.scores.map((s) => ({ id: s.id, kind: 'score', title: s.name, abbr: s.abbr, aliases: s.aliases, tags: [...(s.tags || []), catLabel(s.category), s.category], text: s.summary, url: '#/score/' + s.id, weight: 1.1 })),
     ...DB.guidelines.map((g) => ({ id: g.id, kind: 'guideline', title: g.title, abbr: g.org, aliases: [g.org], tags: [...(g.topics || []), catLabel(g.category), g.category], text: (g.summary || '') + ' ' + (g.keyPoints || []).join(' '), url: '#/guideline/' + g.id, weight: 1 })),
+    ...(DB.events || []).map((e) => ({ id: e.id, kind: 'event', title: e.name, abbr: '', aliases: [e.org || ''], tags: [...(e.topics || []), e.city || '', e.country || '', 'congress', 'congresso'], text: e.start, url: e.url || '#/events', weight: 0.8 })),
     ...TOOLS().map((x) => ({ id: x.id, kind: 'tool', title: x.title, text: x.desc, tags: x.tags, url: x.url, weight: 0.9 })),
   ]);
 }
@@ -90,6 +91,7 @@ const routes = {
   home: viewHome, search: viewSearch, scores: viewScores, cat: viewCategory, score: viewScore,
   guidelines: viewGuidelines, guideline: viewGuideline, literature: viewLiterature, tools: viewTools, settings: viewSettings,
   validate: (r) => viewValidate({ view, header, byId, DB }, r.args),
+  editorial: viewEditorial, events: viewEvents,
 };
 
 function parseHash() {
@@ -102,7 +104,7 @@ function parseHash() {
 function route() {
   const r = parseHash();
   const fn = routes[r.name] || viewHome;
-  const navKey = { cat: 'scores', score: 'scores', guideline: 'guidelines', search: 'home', settings: 'tools', validate: 'tools' }[r.name] || r.name;
+  const navKey = { cat: 'scores', score: 'scores', guideline: 'guidelines', search: 'home', settings: 'tools', validate: 'tools', editorial: 'tools', events: 'tools' }[r.name] || r.name;
   renderNav(navKey);
   view().scrollTop = 0; window.scrollTo(0, 0);
   fn(r);
@@ -127,6 +129,7 @@ function viewHome() {
       <a class="qcard" href="#/literature/feed">${icon('paper')}<b>${t('feed')}</b><span id="feedcount">${t('feedIntro')}</span></a>
       <a class="qcard" href="#/literature/search">${icon('search')}<b>${t('pubmed')}</b><span>PubMed · MeSH · filters</span></a>
     </section>
+    ${nextEvents()}
     ${favs.length ? `<h2 class="sh">${t('favourites')}</h2><div class="list">${favs.map(refRow).join('')}</div>` : ''}
     ${recent.length ? `<h2 class="sh">${t('recent')}</h2><div class="list">${recent.map(refRow).join('')}</div>` : ''}
     <p class="disclaimer">${t('disclaimer')}</p>`;
@@ -137,15 +140,22 @@ function viewHome() {
   checkAlertsBadge();
 }
 
+function nextEvents() {
+  const now = new Date().toISOString().slice(0, 10);
+  const up = (DB.events || []).filter((e) => e.confirmed !== false && e.start >= now).sort((a, b) => a.start.localeCompare(b.start)).slice(0, 3);
+  if (!up.length) return '';
+  return `<h2 class="sh">${t('events')}</h2><div class="list">${up.map((e) => `<a class="row" href="${esc(e.url || '#/events')}" target="_blank" rel="noopener"><span class="kind">${new Date(e.start + 'T00:00:00').toLocaleDateString(lang(), { day: 'numeric', month: 'short' })}</span><span><b>${esc(e.name)}</b><small>${esc([e.city, e.country].filter(Boolean).join(', '))}</small></span></a>`).join('')}<a class="row pm" href="#/events">${icon('grid')}<span><b>${t('events')} →</b></span></a></div>`;
+}
+
 function liveResults(q) {
   const r = searchIndex(INDEX, q, 8);
   return `<div class="list">${r.map(docRow).join('')}<a class="row pm" href="#/literature/search?q=${encodeURIComponent(q)}">${icon('paper')}<span><b>${esc(t('searchPubmedFor', { q }))}</b></span></a></div>`;
 }
 
 function docRow(d) {
-  const kindLabel = d.kind === 'score' ? (KIND[(byId.score[d.id] || {}).kind] || 'Score') : d.kind === 'guideline' ? t('guidelines') : t('tools');
+  const kindLabel = d.kind === 'score' ? (KIND[(byId.score[d.id] || {}).kind] || 'Score') : d.kind === 'guideline' ? t('guidelines') : d.kind === 'event' ? t('events').split(' ')[0] : t('tools');
   const sub = d.kind === 'score' ? catLabel((byId.score[d.id] || {}).category) : d.kind === 'guideline' ? `${esc(byId.guideline[d.id].org)} · ${byId.guideline[d.id].year}` : esc(d.text);
-  return `<a class="row" href="${esc(d.url)}"><span class="kind k-${d.kind}">${esc(kindLabel)}</span><span><b>${esc(d.title)}</b><small>${sub}</small></span></a>`;
+  return `<a class="row" href="${esc(d.url)}" ${/^https?:/.test(d.url) ? 'target="_blank" rel="noopener"' : ''}><span class="kind k-${d.kind}">${esc(kindLabel)}</span><span><b>${esc(d.title)}</b><small>${sub}</small></span></a>`;
 }
 
 function resolveRef(ref) {
@@ -220,6 +230,7 @@ function viewScore({ args }) {
       ${s.interpretation && s.interpretation.length ? `<h3>${t('interpretation')}</h3><table class="bands"><tbody>${s.interpretation.map((b) => `<tr><td class="num">${b.min ?? ''}${b.max != null && b.max !== b.min ? '–' + b.max : b.min == null && b.max != null ? '≤' + b.max : ''}</td><td><b>${esc(b.label)}</b>${b.detail ? `<br><span>${esc(b.detail)}</span>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}
       ${s.notes ? `<h3>${t('notes')}</h3><p>${esc(s.notes)}</p>` : ''}
       ${refs(s.references)}
+      ${relatedFor(s)}
       <p class="review ${rv.status === 'reviewed' ? 'ok' : ''}">${rv.status === 'reviewed' ? t('reviewed') : t('draft')}${rv.flags && rv.flags.length ? `<br><b>${t('flags')}:</b> ${rv.flags.map(esc).join(' · ')}` : ''}</p>
       <p class="actions"><a class="btn" href="#/literature/search?q=${encodeURIComponent('"' + (s.name) + '"')}">${icon('paper')} PubMed: ${esc(s.abbr || s.name)}</a>${s.type !== 'reference' ? `<a class="btn" href="#/validate/new/${s.id}">${icon('flask')} ${vt('validateThis')}</a>` : ''}</p>
       <p class="disclaimer">${t('disclaimer')}</p>
@@ -230,10 +241,66 @@ function viewScore({ args }) {
     res.hidden = false;
     if (r.missing || r.error) { res.innerHTML = `<span class="muted">${r.error ? esc(r.error) : t('missing')}</span>`; return; }
     res.innerHTML = `<div class="rv"><small>${s.type === 'select' ? t('result') : t('total')}</small><b>${esc(r.value)}${r.unit ? ` <small>${esc(r.unit)}</small>` : ''}</b></div>
-      <div class="rb">${r.band ? `<b>${esc(r.band.label)}</b>${r.band.detail ? `<span>${esc(r.band.detail)}</span>` : ''}` : r.partial ? `<span class="muted">${t('missing')}</span>` : ''}</div>
+      <div class="rb">${r.partial ? `<span class="muted">${t('missing')}</span>` : r.band ? `<b>${esc(r.band.label)}</b>${r.band.detail ? `<span>${esc(r.band.detail)}</span>` : ''}` : ''}</div>
       <button class="iconbtn" id="cp" aria-label="${t('copy')}">${icon('copy')}</button>`;
     document.getElementById('cp').onclick = async () => { if (await copyText(r.text)) toast(t('copied')); };
   });
+}
+
+// Guidelines in the same category, and other scores sharing tags.
+function relatedFor(s) {
+  const gl = DB.guidelines.filter((g) => g.category === s.category && g.status === 'current').slice(0, 4);
+  const tags = new Set(s.tags || []);
+  const sc = DB.scores.filter((x) => x.id !== s.id && x.category === s.category && (x.tags || []).some((t) => tags.has(t))).slice(0, 5);
+  if (!gl.length && !sc.length) return '';
+  return `${gl.length ? `<h3>${t('guidelines')}</h3><div class="list">${gl.map(glRow).join('')}</div>` : ''}${sc.length ? `<h3>${t('relatedScores')}</h3><div class="list">${sc.map(scoreRow).join('')}</div>` : ''}`;
+}
+
+// Editorial queue: everything still in draft, with what needs checking. For the editorial board.
+function viewEditorial({ q }) {
+  const only = q.get('f') === 'flagged';
+  const items = [
+    ...DB.scores.map((s) => ({ kind: 'score', id: s.id, title: s.name, cat: s.category, review: s.review || {}, url: '#/score/' + s.id, refs: (s.references || []).length })),
+    ...DB.guidelines.map((g) => ({ kind: 'guideline', id: g.id, title: g.title, cat: g.category, review: g.review || {}, url: '#/guideline/' + g.id, refs: g.pmid || g.url ? 1 : 0 })),
+  ].filter((x) => x.review.status !== 'reviewed' && (!only || (x.review.flags || []).length));
+  const nFlag = items.filter((x) => (x.review.flags || []).length).length;
+  view().innerHTML = header(t('editorial'), { back: true }) + `
+    <p class="lede">${t('editorialIntro')}</p>
+    <div class="kpis"><div><small>${t('draft').split('·')[0]}</small><b>${items.length}</b></div><div><small>${t('flags')}</small><b>${nFlag}</b></div>
+      <div><small>PMID ✓</small><b>${items.filter((x) => x.review.pmidVerified).length}</b></div></div>
+    <div class="chips"><a href="#/editorial" aria-pressed="${!only}">${t('all')}</a><a href="#/editorial?f=flagged" aria-pressed="${only}">${t('flags')}</a></div>
+    <p class="actions"><button class="btn" id="edcsv">CSV</button></p>
+    <div class="list">${items.map((x) => `<a class="row" href="${x.url}"><span class="kind ${(x.review.flags || []).length ? 'k-alert' : ''}">${(x.review.flags || []).length || '✓'}</span><span><b>${esc(x.title)}</b><small>${esc(catLabel(x.cat))}${x.review.pmidVerified ? ' · PMID ✓' : ' · PMID ?'}${(x.review.flags || []).length ? ' · ' + esc(x.review.flags[0]).slice(0, 140) : ''}</small></span></a>`).join('')}</div>`;
+  document.getElementById('edcsv').onclick = () => {
+    const qv = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+    const rows = items.map((x) => [x.kind, x.id, x.title, x.cat, x.review.pmidVerified ? 'yes' : 'no', (x.review.flags || []).join(' | '), '', ''].map(qv).join(','));
+    download('editorial-queue.csv', ['kind,id,title,category,pmid_verified,flags,reviewer,decision', ...rows].join('\n'), 'text/csv');
+  };
+}
+
+// Congress and course calendar.
+function viewEvents({ q }) {
+  const topic = q.get('t') || '';
+  const now = new Date().toISOString().slice(0, 10);
+  const tba = (e) => !e.end && /-01-01$/.test(e.start) && e.confirmed === false;
+  const all = (DB.events || []).filter((e) => (tba(e) ? e.start.slice(0, 4) >= now.slice(0, 4) : (e.end || e.start) >= now) && (!topic || (e.topics || []).includes(topic)));
+  const dated = all.filter((e) => !tba(e)).sort((a, b) => a.start.localeCompare(b.start));
+  const undated = all.filter(tba).sort((a, b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name));
+  const topics = [...new Set((DB.events || []).flatMap((e) => e.topics || []))].sort();
+  const fmt = (d) => { try { return new Date(d + 'T00:00:00').toLocaleDateString(lang(), { day: 'numeric', month: 'short', year: 'numeric' }); } catch { return d; } };
+  const where = (e) => esc([e.city, e.country].filter(Boolean).join(', '));
+  const row = (e, when) => `<a class="row ev" href="${esc(e.url || '#/events')}" ${e.url ? 'target="_blank" rel="noopener"' : ''}><span class="kind">${esc(e.type || '')}</span><span><b>${esc(e.name)}</b><small>${when}${where(e) ? ' · ' + where(e) : ''}${e.abstractDeadline && e.abstractDeadline >= now ? ' · abstracts ' + fmt(e.abstractDeadline) : ''}</small></span></a>`;
+  let month = '';
+  view().innerHTML = header(t('events'), { back: true }) + `
+    <div class="chips"><a href="#/events" aria-pressed="${!topic}">${t('all')}</a>${topics.map((x) => `<a href="#/events?t=${x}" aria-pressed="${topic === x}">${esc(x === 'general' ? t('generalTopic') : catLabel(x))}</a>`).join('')}</div>
+    ${dated.map((e) => {
+      const m = e.start.slice(0, 7); let head = '';
+      if (m !== month) { month = m; head = `<h2 class="sh">${new Date(m + '-01T00:00:00').toLocaleDateString(lang(), { month: 'long', year: 'numeric' })}</h2>`; }
+      return head + row(e, `${e.confirmed === false ? '≈ ' : ''}${fmt(e.start)}${e.end && e.end !== e.start ? ' – ' + fmt(e.end) : ''}`);
+    }).join('')}
+    ${undated.length ? `<h2 class="sh">${t('tba')}</h2>${undated.map((e) => row(e, e.start.slice(0, 4) + ' · ' + t('tba').toLowerCase())).join('')}` : ''}
+    ${!all.length ? `<p class="empty">${t('noResults')}</p>` : ''}
+    <p class="disclaimer">${t('eventsNote')}</p>`;
 }
 
 function refs(list) {
@@ -502,7 +569,9 @@ function litTrials(root, q) {
 function viewTools() {
   view().innerHTML = header(t('tools'), { actions: `<a class="iconbtn" href="#/settings" aria-label="${t('settings')}">${icon('gear')}</a>` }) + `
     <div class="tools">${TOOLS().map((x) => `<a class="tool" href="${x.url}" ${x.ext ? 'target="_blank" rel="noopener"' : ''}><b>${esc(x.title)}</b><span>${esc(x.desc)}</span><em>${t('open')} ${x.ext ? icon('ext') : ''}</em></a>`).join('')}
-      <a class="tool" href="#/validate"><b>${t('validate')}</b><span>${t('validateDesc')}</span><em>${t('open')}</em></a></div>
+      <a class="tool" href="#/validate"><b>${t('validate')}</b><span>${t('validateDesc')}</span><em>${t('open')}</em></a>
+      <a class="tool" href="#/events"><b>${t('events')}</b><span>${t('eventsDesc')}</span><em>${t('open')}</em></a>
+      <a class="tool" href="#/editorial"><b>${t('editorial')}</b><span>${t('editorialDesc')}</span><em>${t('open')}</em></a></div>
     <p class="disclaimer">${t('disclaimer')}</p>`;
 }
 

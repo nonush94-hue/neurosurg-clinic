@@ -1,0 +1,955 @@
+[
+  {
+    "id": "who-cns5-2021",
+    "name": "WHO Classification of Tumors of the Central Nervous System, 5th edition (2021)",
+    "abbr": "WHO CNS5",
+    "aliases": ["WHO 2021 CNS tumour classification", "CNS WHO grade", "WHO 2021 brain tumor classification", "integrated diagnosis"],
+    "category": "oncology",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "International standard taxonomy of brain and spinal cord tumours combining histology and molecular findings into a layered integrated diagnosis, with grading within tumour types (CNS WHO grade 1-4).",
+    "grades": [
+      { "value": "Principles", "label": "Integrated, layered diagnosis", "description": "Report layers: integrated diagnosis (combined tissue-based histological and molecular diagnosis), histological diagnosis, CNS WHO grade, molecular information. NOS = necessary molecular testing not done or failed; NEC = testing done but results do not fit a defined WHO type." },
+      { "value": "Grading", "label": "Grading within types", "description": "Arabic numerals (CNS WHO grade 1-4). Grades are assigned within a tumour type rather than across types, and molecular markers can determine grade (e.g., CDKN2A/B homozygous deletion makes an IDH-mutant astrocytoma grade 4)." },
+      { "value": "Adult diffuse glioma", "label": "Adult-type diffuse gliomas (3 types)", "description": "Astrocytoma, IDH-mutant (grades 2, 3, 4); Oligodendroglioma, IDH-mutant and 1p/19q-codeleted (grades 2, 3); Glioblastoma, IDH-wildtype (grade 4).", "detail": "An IDH-wildtype diffuse astrocytic glioma in an adult with TERT promoter mutation, EGFR amplification or +7/-10 copy-number change is glioblastoma, IDH-wildtype, grade 4, even without microvascular proliferation or necrosis. 'Glioblastoma, IDH-mutant' no longer exists." },
+      { "value": "Paediatric diffuse glioma", "label": "Paediatric-type diffuse low- and high-grade gliomas", "description": "Separate families from adult-type gliomas. High-grade group includes diffuse midline glioma, H3 K27-altered; diffuse hemispheric glioma, H3 G34-mutant; diffuse paediatric-type high-grade glioma, H3-wildtype and IDH-wildtype; infant-type hemispheric glioma." },
+      { "value": "Circumscribed astrocytic", "label": "Circumscribed astrocytic gliomas", "description": "E.g., pilocytic astrocytoma, high-grade astrocytoma with piloid features, pleomorphic xanthoastrocytoma, subependymal giant cell astrocytoma, chordoid glioma, astroblastoma MN1-altered." },
+      { "value": "Glioneuronal/neuronal", "label": "Glioneuronal and neuronal tumours", "description": "E.g., ganglioglioma, DNET, diffuse leptomeningeal glioneuronal tumour, central neurocytoma." },
+      { "value": "Ependymal", "label": "Ependymal tumours", "description": "Classified by anatomic site plus molecular group: supratentorial (ZFTA fusion-positive, YAP1 fusion-positive), posterior fossa (group PFA, group PFB), spinal (including MYCN-amplified), and myxopapillary/subependymoma." },
+      { "value": "Embryonal", "label": "Embryonal tumours", "description": "Medulloblastoma, molecularly defined (WNT-activated; SHH-activated TP53-wildtype; SHH-activated TP53-mutant; non-WNT/non-SHH) and histologically defined; AT/RT; ETMR; CNS neuroblastoma FOXR2-activated; others." },
+      { "value": "Meningioma", "label": "Meningiomas", "description": "A single type with 15 subtypes; grade 1-3 by histological and molecular criteria (see meningioma WHO grading entry)." },
+      { "value": "Other families", "label": "Other families", "description": "Choroid plexus tumours; pineal tumours; cranial and paraspinal nerve tumours; mesenchymal non-meningothelial tumours; melanocytic tumours; haematolymphoid tumours; germ cell tumours; tumours of the sellar region (adamantinomatous and papillary craniopharyngioma are separate types; pituitary adenoma/PitNET); metastases." }
+    ],
+    "notes": "Overview only: the full classification (WHO Blue Book) is copyrighted and far more detailed. Many entities require methylation profiling or specific molecular tests. cIMPACT-NOW updates informed this edition. Always use the pathology report's integrated diagnosis.",
+    "tags": ["glioma", "classification", "molecular", "idh", "grading", "pathology"],
+    "references": [
+      { "citation": "Louis DN, Perry A, Wesseling P, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. Neuro Oncol. 2021;23(8):1231-1251.", "pmid": "34185076", "doi": "10.1093/neuonc/noab106", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Family list is a structured summary written from knowledge of the paper; full text was not retrievable through PMC in this session. Editor to cross-check entity names against Louis 2021 Table 1."] }
+  },
+  {
+    "id": "rano-2",
+    "name": "Response Assessment in Neuro-Oncology criteria 2.0",
+    "abbr": "RANO 2.0",
+    "aliases": ["RANO criteria", "RANO-HGG", "RANO-LGG", "glioma response criteria"],
+    "category": "oncology",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Unified 2023 MRI-plus-clinical response criteria for adult high- and low-grade gliomas in trials, replacing separate RANO-HGG, RANO-LGG, mRANO and iRANO rules.",
+    "grades": [
+      { "value": "CR", "label": "Complete response", "description": "Disappearance of all enhancing measurable and non-measurable disease (and non-enhancing disease where it is assessed), no new lesions, no or only physiological corticosteroids, clinically stable or improved; sustained on a confirmation scan." },
+      { "value": "PR", "label": "Partial response", "description": "≥50% decrease in the sum of products of perpendicular diameters of target lesions versus baseline (volumetric option: ≥65% decrease), no progression of non-target disease, no new lesions, stable or reduced steroids, clinically stable or improved; confirmed." },
+      { "value": "MR", "label": "Minor response", "description": "25% to <50% decrease; applies to non-enhancing tumour (e.g., IDH-mutant low-grade glioma) when non-enhancing disease is evaluated." },
+      { "value": "SD", "label": "Stable disease", "description": "Does not qualify for CR, PR/MR or PD." },
+      { "value": "PD", "label": "Progressive disease", "description": "≥25% increase in sum of products of perpendicular diameters versus nadir (volumetric option: ≥40%), unequivocal progression of non-target lesions, new measurable lesion, or clear clinical deterioration not attributable to other causes. Within 12 weeks after radiotherapy, progression must be confirmed by repeat MRI or histology." }
+    ],
+    "notes": "Key changes in 2.0: the post-radiotherapy MRI (not the post-operative MRI) is the baseline in newly diagnosed disease; confirmation of progression is required in the first 12 weeks after radiotherapy (pseudoprogression) and highly recommended for treatments with high pseudoprogression risk; 2D measurement remains primary with volumetrics optional; non-enhancing disease is no longer evaluated in IDH-wildtype glioblastoma except with antiangiogenic therapy; in IDH-mutant tumours with a significant non-enhancing component both components may be assessed. Measurable disease: contrast-enhancing lesion with both perpendicular diameters ≥10 mm. Steroid increase alone is not progression. A trial tool: apply clinically with caution.",
+    "tags": ["glioma", "response", "mri", "pseudoprogression", "trials"],
+    "references": [
+      { "citation": "Wen PY, van den Bent M, Youssef G, et al. RANO 2.0: Update to the Response Assessment in Neuro-Oncology Criteria for High- and Low-Grade Gliomas in Adults. J Clin Oncol. 2023;41(33):5187-5199.", "pmid": "37774317", "doi": "10.1200/JCO.23.01059", "role": "original" },
+      { "citation": "Wen PY, Macdonald DR, Reardon DA, et al. Updated response assessment criteria for high-grade gliomas: response assessment in neuro-oncology working group. J Clin Oncol. 2010;28(11):1963-1972.", "pmid": "20231676", "doi": "10.1200/JCO.2009.26.3541", "role": "previous version" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Abstract-level details verified (post-RT baseline, 12-week confirmation, non-enhancing rules). Volumetric thresholds (≥65% decrease, ≥40% increase), minor-response band, number of target lesions and confirmation-scan intervals taken from secondary sources/knowledge: check against the full RANO 2.0 tables."] }
+  },
+  {
+    "id": "macdonald-criteria",
+    "name": "Macdonald response criteria for malignant glioma",
+    "abbr": "Macdonald",
+    "aliases": ["Macdonald criteria 1990"],
+    "category": "oncology",
+    "kind": "criteria",
+    "type": "select",
+    "summary": "Historical (1990) CT/MRI response criteria for supratentorial malignant glioma based on enhancing tumour size, steroids and neurological status; superseded by RANO.",
+    "grades": [
+      { "value": "CR", "label": "Complete response", "description": "Disappearance of all enhancing tumour on consecutive scans at least 1 month apart, off steroids, neurologically stable or improved." },
+      { "value": "PR", "label": "Partial response", "description": "≥50% reduction in the product of perpendicular diameters of enhancing tumour on consecutive scans at least 1 month apart, steroids stable or reduced, neurologically stable or improved." },
+      { "value": "SD", "label": "Stable disease", "description": "All other situations." },
+      { "value": "PD", "label": "Progressive disease", "description": "≥25% increase in enhancing tumour size, or any new tumour, or neurological worsening, with steroids stable or increased." }
+    ],
+    "notes": "Ignores non-enhancing tumour and pseudoprogression/pseudoresponse; kept for reading older literature. Use RANO 2.0 for current practice.",
+    "tags": ["glioma", "response", "historical"],
+    "references": [
+      { "citation": "Macdonald DR, Cascino TL, Schold SC Jr, Cairncross JG. Response criteria for phase II studies of supratentorial malignant glioma. J Clin Oncol. 1990;8(7):1277-1280.", "pmid": "2358840", "doi": "10.1200/JCO.1990.8.7.1277", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Category definitions written from knowledge (abstract confirms the four categories only); check thresholds against the original table."] }
+  },
+  {
+    "id": "irano",
+    "name": "Immunotherapy Response Assessment in Neuro-Oncology",
+    "abbr": "iRANO",
+    "aliases": ["immunotherapy RANO"],
+    "category": "oncology",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "RANO-based guidance for response assessment of brain tumours treated with immunotherapy, addressing delayed responses and inflammation-related apparent progression.",
+    "notes": "Core rule: if imaging meets RANO progression (including new lesions) within 6 months of starting immunotherapy, and the patient is not significantly worse clinically, progression should be confirmed on follow-up imaging (about 3 months later) before stopping treatment; if confirmed, the date of progression is backdated to the first scan. Also gives guidance on corticosteroid use and clinical/neurological endpoints. Largely incorporated into RANO 2.0 (2023).",
+    "tags": ["glioma", "immunotherapy", "response", "pseudoprogression"],
+    "references": [
+      { "citation": "Okada H, Weller M, Huang R, et al. Immunotherapy response assessment in neuro-oncology: a report of the RANO working group. Lancet Oncol. 2015;16(15):e534-e542.", "pmid": "26545842", "doi": "10.1016/S1470-2045(15)00088-1", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Follow-up interval (~3 months) and backdating rule from knowledge; abstract confirms 6-month confirmation principle."] }
+  },
+  {
+    "id": "rano-bm",
+    "name": "Response Assessment in Neuro-Oncology Brain Metastases criteria",
+    "abbr": "RANO-BM",
+    "aliases": ["brain metastases response criteria"],
+    "category": "oncology",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Standardised response and progression criteria for brain metastases in clinical trials, using unidimensional (RECIST-like) measurement with steroid and clinical status.",
+    "grades": [
+      { "value": "CR", "label": "Complete response", "description": "Disappearance of all CNS target and non-target lesions sustained ≥4 weeks, no new lesions, no steroids, clinically stable or improved." },
+      { "value": "PR", "label": "Partial response", "description": "≥30% decrease in the sum of longest diameters of CNS target lesions sustained ≥4 weeks, no new lesions, stable or decreased steroids, clinically stable or improved." },
+      { "value": "SD", "label": "Stable disease", "description": "Neither PR nor PD." },
+      { "value": "PD", "label": "Progressive disease", "description": "≥20% increase in the sum of longest diameters of target lesions relative to nadir (with at least 5 mm absolute increase in a lesion), unequivocal progression of non-target lesions, new lesion, or clinical decline not due to other causes." }
+    ],
+    "notes": "Measurable lesion: contrast-enhancing, ≥10 mm longest diameter, visible on ≥2 axial slices (thin-slice MRI); up to 5 CNS target lesions. Radiation necrosis after SRS can mimic progression: advanced imaging or tissue may be needed.",
+    "tags": ["metastases", "response", "trials", "srs"],
+    "references": [
+      { "citation": "Lin NU, Lee EQ, Aoyama H, et al. Response assessment criteria for brain metastases: proposal from the RANO group. Lancet Oncol. 2015;16(6):e270-e278.", "pmid": "26065612", "doi": "10.1016/S1470-2045(15)70057-4", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Thresholds (30%/20%, 5 mm, 10 mm, 5 targets, 4 weeks) written from knowledge; abstract does not state them. Check against Lin 2015 Table."] }
+  },
+  {
+    "id": "rano-resect",
+    "name": "RANO resect classification of extent of resection in glioblastoma",
+    "abbr": "RANO resect",
+    "aliases": ["RANO categories for extent of resection", "supramaximal resection classification", "RANO EOR classes"],
+    "category": "oncology",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies glioblastoma extent of resection by absolute residual contrast-enhancing (CE) and non-CE tumour volume on early postoperative MRI; prognostic and intended for trial stratification.",
+    "grades": [
+      { "value": "1", "label": "Supramaximal CE resection", "description": "0 cm³ residual CE tumour and ≤5 cm³ residual non-CE tumour.", "detail": "Best survival in the derivation cohort (median OS ~24 months with TMZ/RT→TMZ)." },
+      { "value": "2A", "label": "Maximal CE resection: complete", "description": "0 cm³ residual CE tumour, >5 cm³ residual non-CE tumour." },
+      { "value": "2B", "label": "Maximal CE resection: near total", "description": "≤1 cm³ residual CE tumour (any non-CE)." },
+      { "value": "3A", "label": "Submaximal CE resection: subtotal", "description": "≤5 cm³ residual CE tumour (more than 1 cm³)." },
+      { "value": "3B", "label": "Submaximal CE resection: partial", "description": ">5 cm³ residual CE tumour." },
+      { "value": "4", "label": "Biopsy", "description": "No reduction of tumour volume (tissue diagnosis only)." }
+    ],
+    "notes": "CE tumour measured on contrast T1, non-CE tumour as FLAIR/T2 abnormality beyond the enhancing border excluding surgically induced oedema/ischaemia, on MRI ideally ≤72 h after surgery. Main classes 1-4 are prognostic; subclasses A/B are descriptive. Derived in IDH-wildtype glioblastoma; also applied to re-resection (classes 1-2 prognostic, but supramaximal resection did not add benefit at recurrence). Inter-rater agreement for non-CE volume is only moderate.",
+    "tags": ["glioblastoma", "extent of resection", "surgery", "mri", "volumetry"],
+    "references": [
+      { "citation": "Karschnia P, Young JS, Dono A, et al. Prognostic validation of a new classification system for extent of resection in glioblastoma: A report of the RANO resect group. Neuro Oncol. 2023;25(5):940-954.", "pmid": "35961053", "doi": "10.1093/neuonc/noac193", "role": "original" },
+      { "citation": "Karschnia P, Dono A, Young JS, et al. Prognostic evaluation of re-resection for recurrent glioblastoma using the novel RANO classification for extent of resection: A report of the RANO resect group. Neuro Oncol. 2023;25(9):1672-1685.", "pmid": "37253096", "doi": "10.1093/neuonc/noad074", "role": "validation" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Class 1, 2, 3, 4 definitions and the ≤1 / ≤5 cm³ CE bands verified in the full text; the exact subclass boundaries (2A/2B, 3A/3B) are in Figure 4D, which could not be viewed: check the figure."] }
+  },
+  {
+    "id": "simpson-grade",
+    "name": "Simpson grade of meningioma resection (including Grade 0)",
+    "abbr": "Simpson",
+    "aliases": ["Simpson grading", "Simpson grade 0", "modified Simpson grade", "Kinjo grade 0"],
+    "category": "oncology",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Grades the extent of meningioma resection (dura, bone and sinus handling) and correlates it with symptomatic recurrence; Grade 0 adds a 2 cm dural margin for convexity tumours.",
+    "grades": [
+      { "value": "0", "label": "Grade 0 (Kinjo/Al-Mefty)", "description": "Grade I removal plus excision of an additional ~2 cm dural margin around the attachment, with hyperostotic bone removed with a healthy margin.", "detail": "Described for convexity meningiomas; no recurrences in the original 37-patient series." },
+      { "value": "I", "label": "Grade I", "description": "Macroscopically complete removal with excision of the dural attachment and any abnormal bone (and the involved sinus if applicable).", "detail": "Recurrence ~9% in Simpson's series." },
+      { "value": "II", "label": "Grade II", "description": "Macroscopically complete removal with coagulation (rather than excision) of the dural attachment.", "detail": "Recurrence ~19%." },
+      { "value": "III", "label": "Grade III", "description": "Macroscopically complete removal of the intradural tumour without resection or coagulation of the dural attachment or of extradural extensions (e.g., invaded sinus, hyperostotic bone).", "detail": "Recurrence ~29%." },
+      { "value": "IV", "label": "Grade IV", "description": "Partial (subtotal) removal, tumour left in situ.", "detail": "Recurrence ~44%." },
+      { "value": "V", "label": "Grade V", "description": "Simple decompression, with or without biopsy." }
+    ],
+    "notes": "Recurrence figures are from the 1957 pre-MRI era with long follow-up; modern series show smaller differences between grades I-III, especially for skull base tumours and with adjuvant radiosurgery. WHO grade and molecular profile are now at least as important.",
+    "tags": ["meningioma", "extent of resection", "recurrence", "surgery"],
+    "references": [
+      { "citation": "Simpson D. The recurrence of intracranial meningiomas after surgical treatment. J Neurol Neurosurg Psychiatry. 1957;20(1):22-39.", "pmid": "13406590", "doi": "10.1136/jnnp.20.1.22", "role": "original" },
+      { "citation": "Kinjo T, al-Mefty O, Kanaan I. Grade zero removal of supratentorial convexity meningiomas. Neurosurgery. 1993;33(3):394-399.", "pmid": "8413869", "doi": "10.1227/00006123-199309000-00007", "role": "modification" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Recurrence percentages per grade (9/19/29/44%) are the commonly quoted figures from Simpson 1957; confirm in the original table."] }
+  },
+  {
+    "id": "meningioma-who-grade",
+    "name": "WHO CNS5 (2021) meningioma grading criteria",
+    "abbr": "Meningioma WHO grade",
+    "aliases": ["atypical meningioma criteria", "anaplastic meningioma criteria", "CNS WHO grade meningioma"],
+    "category": "oncology",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Histological and molecular criteria assigning meningiomas to CNS WHO grade 1, 2 or 3 in the 2021 classification.",
+    "grades": [
+      { "value": "1", "label": "CNS WHO grade 1", "description": "Meningioma not meeting grade 2 or 3 criteria (most subtypes, e.g., meningothelial, fibrous, transitional)." },
+      { "value": "2", "label": "CNS WHO grade 2 (atypical)", "description": "Any of: 4-19 mitoses per 10 consecutive HPF (about 2.5 to <12.5/mm²); brain invasion; chordoid or clear cell subtype; or ≥3 of 5 features: increased cellularity, small cells with high nuclear:cytoplasmic ratio, prominent nucleoli, sheeting (uninterrupted patternless growth), spontaneous (non-iatrogenic) necrosis." },
+      { "value": "3", "label": "CNS WHO grade 3 (anaplastic)", "description": "Any of: ≥20 mitoses per 10 HPF (≥12.5/mm²); frank anaplasia (carcinoma-, melanoma- or high-grade sarcoma-like cytology); TERT promoter mutation; CDKN2A and/or CDKN2B homozygous deletion." }
+    ],
+    "notes": "In 2021 brain invasion became a stand-alone grade 2 criterion, and papillary and rhabdoid morphology no longer automatically confer grade 3 (grading follows the general criteria). Grading applies to all subtypes. Methylation classes and other molecular markers (e.g., SMARCE1 in clear cell, BAP1 in rhabdoid, KLF4/TRAF7 in secretory) inform subtype but not all alter grade.",
+    "tags": ["meningioma", "grading", "pathology", "molecular"],
+    "references": [
+      { "citation": "Louis DN, Perry A, Wesseling P, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. Neuro Oncol. 2021;23(8):1231-1251.", "pmid": "34185076", "doi": "10.1093/neuonc/noab106", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Mitoses per mm² equivalents depend on field area; check the exact per-mm² wording in the WHO Blue Book."] }
+  },
+  {
+    "id": "rtog-rpa-brain-mets",
+    "name": "RTOG Recursive Partitioning Analysis classes for brain metastases",
+    "abbr": "RPA",
+    "aliases": ["Gaspar RPA", "RTOG RPA class"],
+    "category": "oncology",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Three prognostic classes for patients with brain metastases treated with whole-brain radiotherapy, based on KPS, age, primary control and extracranial disease.",
+    "grades": [
+      { "value": "1", "label": "Class I", "description": "KPS ≥70, age <65 years, controlled primary tumour, and brain the only site of metastases.", "detail": "Median survival 7.1 months." },
+      { "value": "2", "label": "Class II", "description": "All others (KPS ≥70 but not meeting all Class I criteria).", "detail": "Median survival 4.2 months." },
+      { "value": "3", "label": "Class III", "description": "KPS <70.", "detail": "Median survival 2.3 months." }
+    ],
+    "notes": "Derived from 1,200 patients in three RTOG trials (1979-1993) treated with WBRT. Survival in the modern era (SRS, targeted and immunotherapy) is considerably longer: prefer the diagnosis-specific GPA.",
+    "tags": ["metastases", "prognosis", "radiotherapy"],
+    "references": [
+      { "citation": "Gaspar L, Scott C, Rotman M, et al. Recursive partitioning analysis (RPA) of prognostic factors in three Radiation Therapy Oncology Group (RTOG) brain metastases trials. Int J Radiat Oncol Biol Phys. 1997;37(4):745-751.", "pmid": "9128946", "doi": "10.1016/s0360-3016(96)00619-0", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "gpa-brain-mets",
+    "name": "Graded Prognostic Assessment for brain metastases (original 2008)",
+    "abbr": "GPA",
+    "aliases": ["Sperduto GPA", "graded prognostic assessment"],
+    "category": "oncology",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Prognostic index (0-4) for patients with brain metastases based on age, KPS, extracranial metastases and number of brain metastases; higher is better.",
+    "items": [
+      { "id": "age", "label": "Age", "options": [
+        { "label": "<50 years", "points": 1 },
+        { "label": "50-59 years", "points": 0.5 },
+        { "label": "≥60 years", "points": 0 } ] },
+      { "id": "kps", "label": "Karnofsky Performance Status", "options": [
+        { "label": "90-100", "points": 1 },
+        { "label": "70-80", "points": 0.5 },
+        { "label": "<70", "points": 0 } ] },
+      { "id": "ecm", "label": "Extracranial metastases", "options": [
+        { "label": "None", "points": 1 },
+        { "label": "Present", "points": 0 } ] },
+      { "id": "nbm", "label": "Number of brain metastases", "options": [
+        { "label": "1", "points": 1 },
+        { "label": "2-3", "points": 0.5 },
+        { "label": ">3", "points": 0 } ] }
+    ],
+    "interpretation": [
+      { "min": 0, "max": 1, "label": "GPA 0-1", "detail": "Median survival about 2.6 months (RTOG database, WBRT era)." },
+      { "min": 1.5, "max": 2.5, "label": "GPA 1.5-2.5", "detail": "Median survival about 3.8 months." },
+      { "min": 3, "max": 3, "label": "GPA 3.0", "detail": "Median survival about 6.9 months." },
+      { "min": 3.5, "max": 4, "label": "GPA 3.5-4.0", "detail": "Median survival about 11.0 months." }
+    ],
+    "notes": "Superseded in practice by the diagnosis-specific and molecular GPAs (see ds-gpa), which use different factors per primary. The original is retained for older literature and for unknown primaries.",
+    "tags": ["metastases", "prognosis", "radiotherapy"],
+    "references": [
+      { "citation": "Sperduto PW, Berkey B, Gaspar LE, Mehta M, Curran W. A new prognostic index and comparison to three other indices for patients with brain metastases: an analysis of 1,960 patients in the RTOG database. Int J Radiat Oncol Biol Phys. 2008;70(2):510-514.", "pmid": "17931798", "doi": "10.1016/j.ijrobp.2007.06.074", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Point values and median survivals taken from knowledge and secondary sources (original full text not accessible). Secondary sources disagree on the age boundary (>60 vs ≥60; 50-59 vs 50-60): confirm age 60 handling in Sperduto 2008 Table."] }
+  },
+  {
+    "id": "ds-gpa",
+    "name": "Diagnosis-specific Graded Prognostic Assessment (Lung-molGPA, Breast-GPA, Melanoma-molGPA, GI-GPA, Renal-GPA)",
+    "abbr": "DS-GPA",
+    "aliases": ["Lung-molGPA", "Breast GPA", "Melanoma molGPA", "updated GPA", "brainmetgpa"],
+    "category": "oncology",
+    "kind": "score",
+    "type": "reference",
+    "summary": "Family of primary-specific prognostic indices (0-4) for newly diagnosed brain metastases, updated with molecular markers; used to estimate survival, guide treatment intensity and stratify trials.",
+    "grades": [
+      { "value": "NSCLC", "label": "Lung (Lung-molGPA)", "description": "Age, KPS, extracranial metastases, number of brain metastases and, for adenocarcinoma, EGFR/ALK status (later PD-L1). Median survival ranges roughly 7-47 months across scores in the 2020 report." },
+      { "value": "Breast", "label": "Breast GPA", "description": "2012: tumour subtype (HER2/ER/PR), KPS, age; the update adds extracranial metastases and number of brain metastases. Survival ~3-36 months." },
+      { "value": "Melanoma", "label": "Melanoma-molGPA", "description": "2012: KPS and number of brain metastases; the update adds age, extracranial metastases and BRAF status. Survival ~5-34 months." },
+      { "value": "GI", "label": "GI GPA", "description": "2012: KPS only; updated version adds further factors. Survival ~3-17 months." },
+      { "value": "Renal", "label": "Renal GPA", "description": "2012: KPS and number of brain metastases; updated version adds further factors. Survival ~4-35 months." }
+    ],
+    "notes": "Use the free official calculator at https://brainmetgpa.com rather than reproducing worksheets: factors and point weights differ per diagnosis and have been revised several times. The 2020 summary also defines an 'eligibility quotient' (probability of surviving an additional year) to broaden trial eligibility.",
+    "tags": ["metastases", "prognosis", "molecular", "lung", "breast", "melanoma"],
+    "references": [
+      { "citation": "Sperduto PW, Kased N, Roberge D, et al. Summary report on the graded prognostic assessment: an accurate and facile diagnosis-specific tool to estimate survival for patients with brain metastases. J Clin Oncol. 2012;30(4):419-425.", "pmid": "22203767", "doi": "10.1200/JCO.2011.38.0527", "role": "original" },
+      { "citation": "Sperduto PW, Mesko S, Li J, et al. Survival in Patients With Brain Metastases: Summary Report on the Updated Diagnosis-Specific Graded Prognostic Assessment and Definition of the Eligibility Quotient. J Clin Oncol. 2020;38(32):3773-3784.", "pmid": "32931399", "doi": "10.1200/JCO.20.01255", "role": "update" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["2012 factors and 2020 survival ranges verified from abstracts; the lists of factors added in the updated indices (breast, melanoma, GI, renal) are from knowledge: confirm against the 2020 report or brainmetgpa.com."] }
+  },
+  {
+    "id": "sawaya-eloquence",
+    "name": "Sawaya functional grade of brain tumour location (eloquence)",
+    "abbr": "Sawaya grade",
+    "aliases": ["Sawaya eloquence grading", "tumor functional grade", "eloquent cortex grading"],
+    "category": "oncology",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Grades intra-axial tumour location relative to functional brain (non-eloquent, near-eloquent, eloquent); the strongest predictor of new postoperative neurological deficit in Sawaya's 400-craniotomy series.",
+    "grades": [
+      { "value": "I", "label": "Non-eloquent", "description": "E.g., frontal or temporal pole, right parieto-occipital region, cerebellar hemisphere." },
+      { "value": "II", "label": "Near-eloquent", "description": "Near the motor or sensory cortex, calcarine fissure, speech centre, corpus callosum, dentate nucleus or brainstem." },
+      { "value": "III", "label": "Eloquent", "description": "Motor/sensory cortex, visual centre, speech centre, internal capsule, basal ganglia, hypothalamus/thalamus, brainstem, dentate nucleus." }
+    ],
+    "notes": "Defined for gliomas and metastases. Hemispheric dominance must be considered for speech areas. Grade III location does not by itself contraindicate resection with mapping.",
+    "tags": ["glioma", "metastases", "eloquence", "surgical risk"],
+    "references": [
+      { "citation": "Sawaya R, Hammoud M, Schoppa D, et al. Neurosurgical outcomes in a modern series of 400 craniotomies for treatment of parenchymal tumors. Neurosurgery. 1998;42(5):1044-1055.", "pmid": "9588549", "doi": "10.1097/00006123-199805000-00054", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Example anatomical lists per grade written from knowledge (abstract confirms the three-grade definition only)."] }
+  },
+  {
+    "id": "berger-sanai-insular",
+    "name": "Berger-Sanai zone classification of insular gliomas",
+    "abbr": "Berger-Sanai zones",
+    "aliases": ["Sanai-Berger classification", "insular glioma zones", "insula quadrant classification"],
+    "category": "oncology",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Divides the insula into four quadrant zones to describe insular glioma location; zone predicts achievable extent of resection.",
+    "grades": [
+      { "value": "I", "label": "Zone I: anterior-superior", "description": "Above the sylvian fissure and anterior to a line perpendicular to it at the foramen of Monro.", "detail": "Most common site and highest median EOR (86%) in the original series." },
+      { "value": "II", "label": "Zone II: posterior-superior", "description": "Above the sylvian fissure and posterior to the foramen of Monro line." },
+      { "value": "III", "label": "Zone III: posterior-inferior", "description": "Below the sylvian fissure and posterior to the foramen of Monro line." },
+      { "value": "IV", "label": "Zone IV: anterior-inferior", "description": "Below the sylvian fissure and anterior to the foramen of Monro line." },
+      { "value": "Giant", "label": "Giant (all zones)", "description": "Tumour involving all four zones." }
+    ],
+    "notes": "Combined zones (e.g., I+IV) are recorded. Posterior zones (II, III) relate to the motor/sensory and language areas and are associated with lower EOR. Alternative: Yasargil classification of limbic/paralimbic tumours.",
+    "tags": ["glioma", "insula", "surgery", "extent of resection"],
+    "references": [
+      { "citation": "Sanai N, Polley MY, Berger MS. Insular glioma resection: assessment of patient morbidity, survival, and tumor progression. J Neurosurg. 2010;112(1):1-9.", "pmid": "19612970", "doi": "10.3171/2009.6.JNS0952", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Zone boundaries (sylvian fissure and line at foramen of Monro) and 'giant' category from knowledge; abstract confirms zone I anterior-superior and zone IV anterior-inferior."] }
+  },
+  {
+    "id": "ucsf-lgg-score",
+    "name": "UCSF preoperative prognostic score for hemispheric low-grade glioma",
+    "abbr": "UCSF LGG score",
+    "aliases": ["Chang LGG score", "UCSF low-grade glioma scoring system"],
+    "category": "oncology",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Four-point preoperative score predicting overall and progression-free survival and resectability in adult hemispheric WHO grade II gliomas.",
+    "items": [
+      { "id": "eloquent", "label": "Presumed eloquent location", "check": true, "points": 1 },
+      { "id": "kps", "label": "KPS ≤80", "check": true, "points": 1 },
+      { "id": "age", "label": "Age >50 years", "check": true, "points": 1 },
+      { "id": "diam", "label": "Maximum tumour diameter >4 cm", "check": true, "points": 1 }
+    ],
+    "interpretation": [
+      { "min": 0, "max": 1, "label": "Low risk (0-1)", "detail": "5-year OS 0.97, PFS 0.76." },
+      { "min": 2, "max": 2, "label": "Intermediate risk (2)", "detail": "5-year OS 0.81, PFS 0.49." },
+      { "min": 3, "max": 4, "label": "High risk (3-4)", "detail": "5-year OS 0.56, PFS 0.18." }
+    ],
+    "notes": "Derived from 281 adults with histological WHO grade II hemispheric gliomas before molecular classification (IDH, 1p/19q not included); interpret with molecular diagnosis.",
+    "tags": ["glioma", "low-grade", "prognosis"],
+    "references": [
+      { "citation": "Chang EF, Smith JS, Chang SM, et al. Preoperative prognostic classification system for hemispheric low-grade gliomas in adults. J Neurosurg. 2008;109(5):817-824.", "pmid": "18976070", "doi": "10.3171/JNS/2008/109/11/0817", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "pignatti-lgg",
+    "name": "EORTC (Pignatti) prognostic score for adult low-grade glioma",
+    "abbr": "Pignatti score",
+    "aliases": ["EORTC LGG score", "Pignatti criteria"],
+    "category": "oncology",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Counts five unfavourable factors to split adults with cerebral low-grade glioma into low- and high-risk groups for survival.",
+    "items": [
+      { "id": "age", "label": "Age ≥40 years", "check": true, "points": 1 },
+      { "id": "astro", "label": "Astrocytoma histology", "check": true, "points": 1 },
+      { "id": "diam", "label": "Largest tumour diameter ≥6 cm", "check": true, "points": 1 },
+      { "id": "midline", "label": "Tumour crossing the midline", "check": true, "points": 1 },
+      { "id": "deficit", "label": "Neurological deficit before surgery", "check": true, "points": 1 }
+    ],
+    "interpretation": [
+      { "min": 0, "max": 2, "label": "Low risk (0-2)" },
+      { "min": 3, "max": 5, "label": "High risk (3-5)" }
+    ],
+    "notes": "Derived from EORTC 22844 and validated on 22845 (pilocytic astrocytomas excluded); histology-based and pre-molecular: 'astrocytoma histology' does not map cleanly onto WHO 2021 types. Used historically to select patients for early adjuvant therapy.",
+    "tags": ["glioma", "low-grade", "prognosis"],
+    "references": [
+      { "citation": "Pignatti F, van den Bent M, Curran D, et al. Prognostic factors for survival in adult patients with cerebral low-grade glioma. J Clin Oncol. 2002;20(8):2076-2084.", "pmid": "11956268", "doi": "10.1200/JCO.2002.08.121", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "nih-recurrent-gbm-scale",
+    "name": "NIH recurrent glioblastoma surgical scale (Park scale)",
+    "abbr": "NIH rGBM scale",
+    "aliases": ["Park scale", "recurrent GBM reoperation scale"],
+    "category": "oncology",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Three-factor preoperative scale predicting survival after re-operation for recurrent glioblastoma.",
+    "items": [
+      { "id": "eloquent", "label": "Tumour involvement of prespecified eloquent/critical regions (motor-speech-middle cerebral artery territory)", "check": true, "points": 1 },
+      { "id": "kps", "label": "KPS ≤80", "check": true, "points": 1 },
+      { "id": "vol", "label": "Tumour volume ≥50 cm³", "check": true, "points": 1 }
+    ],
+    "interpretation": [
+      { "min": 0, "max": 0, "label": "Good (0)", "detail": "Median survival 10.8 months (derivation), 9.2 months (validation)." },
+      { "min": 1, "max": 2, "label": "Intermediate (1-2)", "detail": "Median survival 4.5 months (derivation), 6.3 months (validation)." },
+      { "min": 3, "max": 3, "label": "Poor (3)", "detail": "Median survival 1.0 month (derivation), 1.9 months (validation)." }
+    ],
+    "notes": "Small derivation cohort (34 patients) and validation of 109. The 'eloquent' item refers to a defined set of regions (motor, speech, MCA encasement) in the original paper.",
+    "tags": ["glioblastoma", "recurrence", "reoperation", "prognosis"],
+    "references": [
+      { "citation": "Park JK, Hodges T, Arko L, et al. Scale to predict survival after surgery for recurrent glioblastoma multiforme. J Clin Oncol. 2010;28(24):3838-3843.", "pmid": "20644085", "doi": "10.1200/JCO.2010.30.0582", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Exact list of 'prespecified eloquent/critical regions' (motor-speech-MCA) should be checked against the original paper."] }
+  },
+  {
+    "id": "rpa-glioblastoma",
+    "name": "Recursive partitioning analysis classes for glioblastoma (RTOG and EORTC)",
+    "abbr": "GBM RPA",
+    "aliases": ["RTOG RPA glioma", "EORTC RPA", "Curran RPA", "Mirimanoff RPA"],
+    "category": "oncology",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Prognostic classes for malignant glioma/glioblastoma derived from trial databases using age, performance status, mental status and extent of surgery.",
+    "grades": [
+      { "value": "EORTC III", "label": "EORTC RPA class III", "description": "Age <50 years and WHO performance status 0.", "detail": "Median OS 17 months overall (21 months with TMZ/RT)." },
+      { "value": "EORTC IV", "label": "EORTC RPA class IV", "description": "Age <50 and WHO PS 1-2; or age ≥50 with resection and MMSE ≥27.", "detail": "Median OS 15 months (16 months with TMZ/RT)." },
+      { "value": "EORTC V", "label": "EORTC RPA class V", "description": "Age ≥50 with biopsy only, or MMSE <27.", "detail": "Median OS 10 months; benefit of TMZ borderline." }
+    ],
+    "notes": "The original RTOG RPA (Curran 1993; 1,578 patients, 1974-1989) defined six classes (I-II mainly anaplastic astrocytoma, III-VI glioblastoma) using age 50, histology, KPS, mental status, neurological function, extent of surgery and RT dose; median survival 4.7-58.6 months across subgroups. Both predate WHO 2021 (IDH, MGMT not included) and are mainly used for trial stratification.",
+    "tags": ["glioblastoma", "prognosis", "trials"],
+    "references": [
+      { "citation": "Curran WJ Jr, Scott CB, Horton J, et al. Recursive partitioning analysis of prognostic factors in three Radiation Therapy Oncology Group malignant glioma trials. J Natl Cancer Inst. 1993;85(9):704-710.", "pmid": "8478956", "doi": "10.1093/jnci/85.9.704", "role": "original" },
+      { "citation": "Mirimanoff RO, Gorlia T, Mason W, et al. Radiotherapy and temozolomide for newly diagnosed glioblastoma: recursive partitioning analysis of the EORTC 26981/22981-NCIC CE3 phase III randomized trial. J Clin Oncol. 2006;24(16):2563-2569.", "pmid": "16735709", "doi": "10.1200/JCO.2005.04.5963", "role": "validation" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["EORTC class definitions (cut-offs for age, PS, MMSE 27) from knowledge; survival figures verified from the Mirimanoff abstract. RTOG six-class definitions intentionally not reproduced."] }
+  },
+  {
+    "id": "chang-medulloblastoma",
+    "name": "Chang staging system for medulloblastoma",
+    "abbr": "Chang T/M stage",
+    "aliases": ["Chang classification", "medulloblastoma M stage", "Chang M stage"],
+    "category": "oncology",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Operative T (local extent) and M (metastasis) staging of medulloblastoma; the M stage remains central to risk stratification.",
+    "grades": [
+      { "value": "T1", "label": "T1", "description": "Tumour <3 cm, limited to the vermis, roof of the fourth ventricle or (less often) a cerebellar hemisphere." },
+      { "value": "T2", "label": "T2", "description": "Tumour ≥3 cm, invading one adjacent structure or partially filling the fourth ventricle." },
+      { "value": "T3a", "label": "T3a", "description": "Tumour invading two adjacent structures or completely filling the fourth ventricle with extension into the aqueduct, foramen of Magendie or foramina of Luschka, producing marked hydrocephalus." },
+      { "value": "T3b", "label": "T3b", "description": "Tumour arising from the floor of the fourth ventricle/brainstem and filling the fourth ventricle." },
+      { "value": "T4", "label": "T4", "description": "Tumour extending through the aqueduct into the third ventricle or midbrain, or down to the upper cervical cord." },
+      { "value": "M0", "label": "M0", "description": "No evidence of subarachnoid or haematogenous metastasis." },
+      { "value": "M1", "label": "M1", "description": "Microscopic tumour cells in CSF." },
+      { "value": "M2", "label": "M2", "description": "Gross nodular seeding in the cerebellar or cerebral subarachnoid space, or in the third or lateral ventricles." },
+      { "value": "M3", "label": "M3", "description": "Gross nodular seeding in the spinal subarachnoid space." },
+      { "value": "M4", "label": "M4", "description": "Metastasis outside the cerebrospinal axis." }
+    ],
+    "notes": "T stage has lost prognostic value with modern surgery and is rarely used; M stage (from MRI brain/spine and lumbar CSF cytology, CSF ideally ≥10-14 days after surgery) plus residual tumour (>1.5 cm²), age, histology and molecular group (WHO 2021) define risk groups.",
+    "tags": ["medulloblastoma", "pediatric", "staging", "metastasis"],
+    "references": [
+      { "citation": "Chang CH, Housepian EM, Herbert C Jr. An operative staging system and a megavoltage radiotherapeutic technic for cerebellar medulloblastomas. Radiology. 1969;93(6):1351-1359.", "pmid": "4983156", "doi": "10.1148/93.6.1351", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["No abstract on PubMed; T/M definitions written from knowledge of the widely reproduced (modified) Chang system; M stages as commonly used today. Check wording against the original paper."] }
+  },
+  {
+    "id": "knosp-grade",
+    "name": "Knosp classification of cavernous sinus invasion (with modified 3A/3B)",
+    "abbr": "Knosp",
+    "aliases": ["Knosp grade", "modified Knosp", "Knosp-Steiner", "Knosp 3A 3B", "Micko classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "MRI grading (coronal) of parasellar extension of pituitary adenoma relative to the intra- and supracavernous ICA, predicting true cavernous sinus invasion and gross total resection.",
+    "grades": [
+      { "value": "0", "label": "Grade 0", "description": "Tumour does not pass the medial tangent (line joining the medial walls of the supra- and intracavernous ICA).", "detail": "Normal condition; no invasion." },
+      { "value": "1", "label": "Grade 1", "description": "Extends beyond the medial tangent but not beyond the intercarotid line (through the cross-sectional centres of the ICAs).", "detail": "Invasion at endoscopy 1.5% (Micko 2015)." },
+      { "value": "2", "label": "Grade 2", "description": "Extends beyond the intercarotid line but not beyond the lateral tangent.", "detail": "Invasion 9.9% at endoscopy." },
+      { "value": "3A", "label": "Grade 3A", "description": "Extends beyond the lateral tangent into the superior cavernous sinus compartment (above the intracavernous ICA).", "detail": "Invasion 26.5%; GTR 85%." },
+      { "value": "3B", "label": "Grade 3B", "description": "Extends beyond the lateral tangent into the inferior compartment (below the intracavernous ICA).", "detail": "Invasion 70.6%; GTR 64%, endocrine remission 0% in functioning adenomas." },
+      { "value": "4", "label": "Grade 4", "description": "Total encasement of the intracavernous ICA.", "detail": "All invasive; GTR 0%." }
+    ],
+    "notes": "Grade each side separately. In Knosp's original microscopic series invasion was surgically proven in all grade 3-4 and nearly all grade 2 cases; the endoscopic re-evaluation (Micko) found much lower invasion rates for grades 2-3 and introduced 3A/3B.",
+    "tags": ["pituitary adenoma", "cavernous sinus", "mri", "invasion"],
+    "references": [
+      { "citation": "Knosp E, Steiner E, Kitz K, Matula C. Pituitary adenomas with invasion of the cavernous sinus space: a magnetic resonance imaging classification compared with surgical findings. Neurosurgery. 1993;33(4):610-617.", "pmid": "8232800", "doi": "10.1227/00006123-199310000-00008", "role": "original" },
+      { "citation": "Micko AS, Wöhrer A, Wolfsberger S, Knosp E. Invasion of the cavernous sinus space in pituitary adenomas: endoscopic verification and its correlation with an MRI-based classification. J Neurosurg. 2015;122(4):803-811.", "pmid": "25658782", "doi": "10.3171/2014.12.JNS141083", "role": "modification" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "hardy-wilson",
+    "name": "Hardy classification of pituitary adenoma (Wilson modification)",
+    "abbr": "Hardy-Wilson",
+    "aliases": ["Hardy grade", "Hardy-Vezina", "Wilson-Hardy classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "Two-axis radiological classification of pituitary adenoma: sellar floor/sphenoid involvement (grade 0-IV) and suprasellar/parasellar extension (stage A-E).",
+    "grades": [
+      { "value": "Grade 0", "label": "Sella: grade 0", "description": "Intact sella with normal contour (enclosed tumour)." },
+      { "value": "Grade I", "label": "Sella: grade I", "description": "Sella normal in size with focal bulging/asymmetry of the floor (enclosed, typically microadenoma <10 mm)." },
+      { "value": "Grade II", "label": "Sella: grade II", "description": "Enlarged sella with intact floor (enclosed)." },
+      { "value": "Grade III", "label": "Sella: grade III", "description": "Localised erosion/perforation of the sellar floor (invasive)." },
+      { "value": "Grade IV", "label": "Sella: grade IV", "description": "Diffuse destruction of the sellar floor (invasive)." },
+      { "value": "Stage A", "label": "Extension: A", "description": "Suprasellar extension occupying the chiasmatic cistern." },
+      { "value": "Stage B", "label": "Extension: B", "description": "Anterior recesses of the third ventricle obliterated." },
+      { "value": "Stage C", "label": "Extension: C", "description": "Floor of the third ventricle grossly displaced (up to the foramen of Monro)." },
+      { "value": "Stage D", "label": "Extension: D", "description": "Parasellar intracranial (intradural) extension into anterior, middle or posterior fossa." },
+      { "value": "Stage E", "label": "Extension: E", "description": "Parasellar extracranial (extradural) extension into or beneath the cavernous sinus." }
+    ],
+    "notes": "Record one sellar grade plus one extension stage (0 if no extrasellar extension), e.g., 'Hardy II-B'. Developed in the CT/polytomography era; Knosp is preferred for cavernous sinus invasion. Inter-rater reliability is limited.",
+    "tags": ["pituitary adenoma", "imaging", "invasion"],
+    "references": [
+      { "citation": "Hardy J, Vezina JL. Transsphenoidal neurosurgery of intracranial neoplasm. Adv Neurol. 1976;15:261-273.", "pmid": "945663", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Wilson's 1979 modification is a book chapter without PMID (not cited). Exact wording of grades I-IV and stages A-E written from knowledge; secondary sources differ on whether extension is labelled 0/A-E or A-D: check against Hardy 1976 and Wilson 1979."] }
+  },
+  {
+    "id": "zurich-pituitary-score",
+    "name": "Zurich Pituitary Score",
+    "abbr": "ZPS",
+    "aliases": ["Zurich score pituitary adenoma"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Quantitative MRI grade based on the ratio of maximal horizontal adenoma diameter to the intercarotid distance at the horizontal cavernous (C4) segment; predicts gross total resection in transsphenoidal surgery.",
+    "grades": [
+      { "value": "I", "label": "Grade I", "description": "Ratio (adenoma diameter / C4 intercarotid distance) ≤0.75.", "detail": "GTR 92% in multicentre validation." },
+      { "value": "II", "label": "Grade II", "description": "Ratio >0.75 and ≤1.25.", "detail": "GTR 77%." },
+      { "value": "III", "label": "Grade III", "description": "Ratio >1.25 (without ICA encasement).", "detail": "GTR 67%." },
+      { "value": "IV", "label": "Grade IV", "description": "Adenoma completely encases the internal carotid artery.", "detail": "GTR 15%." }
+    ],
+    "notes": "Measured on coronal T1 contrast MRI. Excellent inter-rater agreement (kappa 0.97). Intraoperative high-field MRI mainly converts grade I-II cases to GTR.",
+    "tags": ["pituitary adenoma", "extent of resection", "mri", "transsphenoidal"],
+    "references": [
+      { "citation": "Serra C, Staartjes VE, Maldaner N, et al. Predicting extent of resection in transsphenoidal surgery for pituitary adenoma. Acta Neurochir (Wien). 2018;160(11):2255-2262.", "pmid": "30267209", "doi": "10.1007/s00701-018-3690-x", "role": "original" },
+      { "citation": "Staartjes VE, Serra C, Zoli M, et al. Multicenter external validation of the Zurich Pituitary Score. Acta Neurochir (Wien). 2020;162(6):1287-1295.", "pmid": "32172439", "doi": "10.1007/s00701-020-04286-w", "role": "validation" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Original abstract writes class III as 'R ≥ 1.25' while class II is '0.75 < R ≤ 1.25' (overlap at exactly 1.25); entry treats 1.25 as grade II."] }
+  },
+  {
+    "id": "sipap",
+    "name": "SIPAP classification of pituitary adenoma extension",
+    "abbr": "SIPAP",
+    "aliases": ["Suprasellar Infrasellar Parasellar Anterior Posterior"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "MRI classification describing pituitary adenoma extension in five directions: Suprasellar, Infrasellar, Parasellar, Anterior and Posterior.",
+    "notes": "Each direction is graded separately (suprasellar by relation to the chiasm/third ventricle, parasellar by relation to the ICA on each side, infrasellar by sphenoid sinus involvement, anterior and posterior extension present/absent) to give a code such as S2 I1 P1/0 A0 P0. Used mainly in Scandinavian and research series; see the original paper for the per-direction grade definitions.",
+    "tags": ["pituitary adenoma", "imaging"],
+    "references": [
+      { "citation": "Edal AL, Skjödt K, Nepper-Rasmussen HJ. SIPAP--a new MR classification for pituitary adenomas. Suprasellar, infrasellar, parasellar, anterior and posterior. Acta Radiol. 1997;38(1):30-36.", "pmid": "9059398", "doi": "10.1080/02841859709171238", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Per-direction grade ranges not reproduced because they could not be verified; editor may add from the original."] }
+  },
+  {
+    "id": "trouillas-pituitary",
+    "name": "Trouillas clinicopathological classification of pituitary tumours",
+    "abbr": "Trouillas grade",
+    "aliases": ["five-tiered pituitary classification", "HYPOPRONOS classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Prognostic grading of pituitary neuroendocrine tumours combining MRI invasion (cavernous/sphenoid sinus) and proliferation markers.",
+    "grades": [
+      { "value": "1a", "label": "Grade 1a", "description": "Non-invasive, non-proliferative." },
+      { "value": "1b", "label": "Grade 1b", "description": "Non-invasive and proliferative." },
+      { "value": "2a", "label": "Grade 2a", "description": "Invasive, non-proliferative." },
+      { "value": "2b", "label": "Grade 2b", "description": "Invasive and proliferative.", "detail": "Persistence/progression risk about 25-fold (disease-free) and 12-fold (recurrence/progression) versus grade 1a." },
+      { "value": "3", "label": "Grade 3", "description": "Metastatic (cerebrospinal or systemic)." }
+    ],
+    "notes": "Proliferative = at least two of Ki-67 ≥3%, mitoses >2 per 10 HPF, p53-positive (>10 strongly positive nuclei/10 HPF). Invasion = MRI evidence of cavernous or sphenoid sinus invasion. Tumour also described by size and hormonal type.",
+    "tags": ["pituitary adenoma", "pitnet", "pathology", "prognosis"],
+    "references": [
+      { "citation": "Trouillas J, Roy P, Sturm N, et al. A new prognostic clinicopathological classification of pituitary adenomas: a multicentric case-control study of 410 patients with 8 years post-operative follow-up. Acta Neuropathol. 2013;126(1):123-135.", "pmid": "23400299", "doi": "10.1007/s00401-013-1084-y", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Thresholds defining 'proliferative' (Ki-67 ≥3%, mitoses >2/10 HPF, p53 >10 nuclei/10 HPF, ≥2 of 3) from knowledge; grades verified from abstract."] }
+  },
+  {
+    "id": "pituitary-apoplexy-score",
+    "name": "Pituitary Apoplexy Score",
+    "abbr": "PAS",
+    "aliases": ["UK pituitary apoplexy score"],
+    "category": "skullbase",
+    "kind": "score",
+    "type": "sum",
+    "summary": "0-10 clinical score of neuro-ophthalmic and consciousness impairment in pituitary apoplexy, proposed in the UK guidelines to standardise assessment and follow-up.",
+    "items": [
+      { "id": "loc", "label": "Level of consciousness", "options": [
+        { "label": "GCS 15", "points": 0 },
+        { "label": "GCS 8-14", "points": 2 },
+        { "label": "GCS <8", "points": 4 } ] },
+      { "id": "va", "label": "Visual acuity", "options": [
+        { "label": "Normal (no change from pre-apoplexy)", "points": 0 },
+        { "label": "Reduced, unilateral", "points": 1 },
+        { "label": "Reduced, bilateral", "points": 2 } ] },
+      { "id": "vf", "label": "Visual field defects", "options": [
+        { "label": "Normal", "points": 0 },
+        { "label": "Unilateral defect", "points": 1 },
+        { "label": "Bilateral defect", "points": 2 } ] },
+      { "id": "op", "label": "Ocular paresis", "options": [
+        { "label": "Absent", "points": 0 },
+        { "label": "Unilateral", "points": 1 },
+        { "label": "Bilateral", "points": 2 } ] }
+    ],
+    "interpretation": [
+      { "min": 0, "max": 3, "label": "Lower score", "detail": "Conservative management often appropriate if stable; monitor closely." },
+      { "min": 4, "max": 10, "label": "Higher score", "detail": "Greater neuro-ophthalmic impairment; surgery more often considered. Threshold not validated as a decision rule." }
+    ],
+    "notes": "The guideline did not set a validated surgical threshold; later cohorts proposed cut-offs of 3, 4 or 5. Decision for surgery rests on severe or deteriorating visual acuity/fields and consciousness. Steroid replacement is urgent regardless of score.",
+    "tags": ["pituitary", "apoplexy", "emergency", "vision"],
+    "references": [
+      { "citation": "Rajasekaran S, Vanderpump M, Baldeweg S, et al. UK guidelines for the management of pituitary apoplexy. Clin Endocrinol (Oxf). 2011;74(1):9-20.", "pmid": "21044119", "doi": "10.1111/j.1365-2265.2010.03913.x", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Item point values from knowledge of the guideline (total 0-10 confirmed by secondary sources); verify item wording. Interpretation bands are not from the guideline (no threshold given there): editor to decide whether to keep them."] }
+  },
+  {
+    "id": "koos-grade",
+    "name": "Koos grading of vestibular schwannoma",
+    "abbr": "Koos",
+    "aliases": ["Koos classification", "Koos scale acoustic neuroma"],
+    "category": "skullbase",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Four-grade classification of vestibular schwannoma extension relative to the internal auditory canal, cerebellopontine angle and brainstem; widely used to guide observation, radiosurgery or microsurgery.",
+    "grades": [
+      { "value": "I", "label": "Grade I", "description": "Purely intracanalicular." },
+      { "value": "II", "label": "Grade II", "description": "Protrudes into the cerebellopontine angle without contact with the brainstem.", "detail": "Original paper subdivided IIA (<1 cm) and IIB (1-1.8 cm extrameatal)." },
+      { "value": "III", "label": "Grade III", "description": "Occupies the cerebellopontine cistern and contacts the brainstem without displacing it." },
+      { "value": "IV", "label": "Grade IV", "description": "Large tumour with brainstem and cranial nerve displacement." }
+    ],
+    "notes": "Approximate size ranges sometimes quoted (I up to ~1 cm, II 1-2 cm, III 2-3 cm, IV >3 cm) are not part of the anatomical definition. Grade IV usually favours microsurgery; radiosurgery is mainly used for grades I-III.",
+    "tags": ["vestibular schwannoma", "acoustic neuroma", "cpa", "radiosurgery"],
+    "references": [
+      { "citation": "Koos WT, Day JD, Matula C, Levy DI. Neurotopographic considerations in the microsurgical treatment of small acoustic neurinomas. J Neurosurg. 1998;88(3):506-512.", "pmid": "9488305", "doi": "10.3171/jns.1998.88.3.0506", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["The 1998 abstract defines grades I-II (and IIA/IIB); grades III-IV wording taken from standard secondary sources. The classification may have earlier origins (Koos 1976 book chapter): editor to confirm which reference is canonical."] }
+  },
+  {
+    "id": "hannover-vs",
+    "name": "Hannover (Samii) classification of vestibular schwannoma",
+    "abbr": "Hannover T",
+    "aliases": ["Samii classification", "Hannover classification", "Samii T1-T4"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies vestibular schwannoma extension from intrameatal to brainstem-compressing, correlating with hearing and facial nerve outcomes after surgery.",
+    "grades": [
+      { "value": "T1", "label": "T1", "description": "Purely intrameatal." },
+      { "value": "T2", "label": "T2", "description": "Intra- and extrameatal." },
+      { "value": "T3a", "label": "T3a", "description": "Filling the cerebellopontine cistern." },
+      { "value": "T3b", "label": "T3b", "description": "Reaching the brainstem." },
+      { "value": "T4a", "label": "T4a", "description": "Compressing the brainstem." },
+      { "value": "T4b", "label": "T4b", "description": "Severely dislocating the brainstem and compressing the fourth ventricle." }
+    ],
+    "notes": "Based on the Hannover series of 1,000 vestibular schwannomas operated by M. Samii. Facial nerve and hearing preservation fall with higher classes.",
+    "tags": ["vestibular schwannoma", "acoustic neuroma", "cpa"],
+    "references": [
+      { "citation": "Matthies C, Samii M. Management of 1000 vestibular schwannomas (acoustic neuromas): clinical presentation. Neurosurgery. 1997;40(1):1-9.", "pmid": "8971818", "doi": "10.1097/00006123-199701000-00001", "role": "original" },
+      { "citation": "Samii M, Matthies C. Management of 1000 vestibular schwannomas (acoustic neuromas): surgical management and results with an emphasis on complications and how to avoid them. Neurosurgery. 1997;40(1):11-21.", "pmid": "8971819", "doi": "10.1097/00006123-199701000-00002", "role": "validation" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Class definitions from knowledge; abstracts mention 'tumor extension classes' but do not list them. Confirm which of the 1997 papers first tabulates T1-T4b."] }
+  },
+  {
+    "id": "house-brackmann",
+    "name": "House-Brackmann facial nerve grading system",
+    "abbr": "HB",
+    "aliases": ["House Brackmann", "facial nerve grade"],
+    "category": "skullbase",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Six-grade clinical scale of facial nerve function, the standard for reporting outcome after vestibular schwannoma and other CPA/skull base surgery.",
+    "grades": [
+      { "value": "I", "label": "Normal", "description": "Normal facial function in all areas." },
+      { "value": "II", "label": "Mild dysfunction", "description": "Slight weakness on close inspection, possible very slight synkinesis; normal symmetry and tone at rest; forehead moderate to good movement; complete eye closure with minimal effort; slight mouth asymmetry." },
+      { "value": "III", "label": "Moderate dysfunction", "description": "Obvious but not disfiguring difference between sides; noticeable but not severe synkinesis, contracture or hemifacial spasm; normal symmetry at rest; forehead slight to moderate movement; complete eye closure with effort; mouth slightly weak with maximum effort." },
+      { "value": "IV", "label": "Moderately severe dysfunction", "description": "Obvious weakness and/or disfiguring asymmetry; normal symmetry and tone at rest; no forehead movement; incomplete eye closure; asymmetric mouth with maximum effort." },
+      { "value": "V", "label": "Severe dysfunction", "description": "Only barely perceptible motion; asymmetry at rest; no forehead movement; incomplete eye closure; slight mouth movement." },
+      { "value": "VI", "label": "Total paralysis", "description": "No movement." }
+    ],
+    "notes": "Key discriminator between III and IV is complete versus incomplete eye closure. Coarse for regional or subtle changes; Sunnybrook is more sensitive. HB I-II is usually reported as 'good' outcome.",
+    "tags": ["facial nerve", "vestibular schwannoma", "outcome"],
+    "references": [
+      { "citation": "House JW, Brackmann DE. Facial nerve grading system. Otolaryngol Head Neck Surg. 1985;93(2):146-147.", "pmid": "3921901", "doi": "10.1177/019459988509300202", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "sunnybrook-facial",
+    "name": "Sunnybrook Facial Grading System",
+    "abbr": "SFGS",
+    "aliases": ["Sunnybrook score", "Sunnybrook facial grading"],
+    "category": "skullbase",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Regionally weighted facial grading scale (composite 0-100) combining resting symmetry, voluntary movement and synkinesis; more sensitive to change than House-Brackmann.",
+    "notes": "Structure: (1) resting symmetry of eye, cheek (nasolabial fold) and mouth, total multiplied by 5; (2) voluntary movement in five standard expressions (brow lift, gentle eye closure, open-mouth smile, snarl, lip pucker), each 1-5, total multiplied by 4; (3) synkinesis in the same five expressions, each 0-3. Composite score = voluntary movement score - resting symmetry score - synkinesis score (0 = complete paralysis, 100 = normal). Use the original published form for item anchors.",
+    "tags": ["facial nerve", "outcome", "vestibular schwannoma"],
+    "references": [
+      { "citation": "Ross BG, Fradet G, Nedzelski JM. Development of a sensitive clinical facial grading system. Otolaryngol Head Neck Surg. 1996;114(3):380-386.", "pmid": "8649870", "doi": "10.1016/S0194-59989670206-1", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Weights (×5, ×4) and item ranges from knowledge; confirm against the original form."] }
+  },
+  {
+    "id": "gardner-robertson",
+    "name": "Gardner-Robertson hearing classification",
+    "abbr": "GR",
+    "aliases": ["modified Gardner-Robertson", "Gardner Robertson class"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Hearing classes combining pure-tone average (PTA) and speech discrimination score (SDS), used for hearing preservation in vestibular schwannoma.",
+    "grades": [
+      { "value": "I", "label": "Good-excellent", "description": "PTA 0-30 dB and SDS 70-100%." },
+      { "value": "II", "label": "Serviceable", "description": "PTA 31-50 dB and SDS 50-69%." },
+      { "value": "III", "label": "Non-serviceable", "description": "PTA 51-90 dB and SDS 5-49%." },
+      { "value": "IV", "label": "Poor", "description": "PTA 91 dB to maximum and SDS 1-4%." },
+      { "value": "V", "label": "None", "description": "Not testable; SDS 0%." }
+    ],
+    "notes": "When PTA and SDS fall into different classes, assign the worse (lower) class. Classes I-II = 'serviceable' hearing. Compare AAO-HNS classes A-D.",
+    "tags": ["hearing", "vestibular schwannoma", "audiometry"],
+    "references": [
+      { "citation": "Gardner G, Robertson JH. Hearing preservation in unilateral acoustic neuroma surgery. Ann Otol Rhinol Laryngol. 1988;97(1):55-66.", "pmid": "3277525", "doi": "10.1177/000348948809700110", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Class cut-offs from knowledge (no abstract check); widely reproduced but confirm against the original table."] }
+  },
+  {
+    "id": "aao-hns-hearing",
+    "name": "AAO-HNS hearing classification for vestibular schwannoma (1995)",
+    "abbr": "AAO-HNS class",
+    "aliases": ["AAO-HNS hearing class A-D", "Committee on Hearing and Equilibrium classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Hearing classes A-D based on pure-tone average (0.5, 1, 2, 3 kHz) and word recognition score, for reporting hearing preservation in vestibular schwannoma.",
+    "grades": [
+      { "value": "A", "label": "Class A", "description": "PTA ≤30 dB and word recognition ≥70%." },
+      { "value": "B", "label": "Class B", "description": "PTA >30 and ≤50 dB and word recognition ≥50%." },
+      { "value": "C", "label": "Class C", "description": "PTA >50 dB and word recognition ≥50%." },
+      { "value": "D", "label": "Class D", "description": "Any PTA with word recognition <50%." }
+    ],
+    "notes": "Classes A-B are generally considered serviceable hearing. PTA uses 0.5, 1, 2 and 3 kHz. The 2012 AAO-HNS minimal reporting standard recommends a word-recognition/PTA scattergram instead.",
+    "tags": ["hearing", "vestibular schwannoma", "audiometry"],
+    "references": [
+      { "citation": "Committee on Hearing and Equilibrium guidelines for the evaluation of hearing preservation in acoustic neuroma (vestibular schwannoma). American Academy of Otolaryngology-Head and Neck Surgery Foundation, Inc. Otolaryngol Head Neck Surg. 1995;113(3):179-180.", "pmid": "7675475", "doi": "10.1016/S0194-5998(95)70101-X", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Class cut-offs from knowledge; confirm against the 1995 guideline."] }
+  },
+  {
+    "id": "kadish-modified",
+    "name": "Kadish staging of esthesioneuroblastoma (Morita modification)",
+    "abbr": "Kadish",
+    "aliases": ["modified Kadish", "Kadish-Morita", "olfactory neuroblastoma staging"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Anatomical staging of olfactory neuroblastoma (esthesioneuroblastoma); Morita added stage D for nodal or distant metastasis.",
+    "grades": [
+      { "value": "A", "label": "Stage A", "description": "Tumour confined to the nasal cavity." },
+      { "value": "B", "label": "Stage B", "description": "Tumour involving the nasal cavity and one or more paranasal sinuses." },
+      { "value": "C", "label": "Stage C", "description": "Tumour extending beyond the nasal cavity and paranasal sinuses (e.g., orbit, skull base, intracranial)." },
+      { "value": "D", "label": "Stage D (Morita)", "description": "Cervical lymph node or distant metastasis." }
+    ],
+    "notes": "Stage C is heterogeneous; the Dulguerov TNM system better separates intracranial extension. Hyams histological grade is an independent prognostic factor.",
+    "tags": ["esthesioneuroblastoma", "olfactory neuroblastoma", "anterior skull base", "staging"],
+    "references": [
+      { "citation": "Kadish S, Goodman M, Wang CC. Olfactory neuroblastoma. A clinical analysis of 17 cases. Cancer. 1976;37(3):1571-1576.", "pmid": "1260676", "doi": "10.1002/1097-0142(197603)37:3<1571::aid-cncr2820370347>3.0.co;2-l", "role": "original" },
+      { "citation": "Morita A, Ebersold MJ, Olsen KD, et al. Esthesioneuroblastoma: prognosis and management. Neurosurgery. 1993;32(5):706-714.", "pmid": "8492845", "doi": "10.1227/00006123-199305000-00002", "role": "modification" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "dulguerov-tnm",
+    "name": "Dulguerov TNM staging of esthesioneuroblastoma",
+    "abbr": "Dulguerov",
+    "aliases": ["Dulguerov-Calcaterra staging", "UCLA staging olfactory neuroblastoma"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "CT/MRI-based T staging of olfactory neuroblastoma that separates cribriform, orbital/anterior fossa and brain involvement; used with N and M status.",
+    "grades": [
+      { "value": "T1", "label": "T1", "description": "Tumour involving the nasal cavity and/or paranasal sinuses (excluding sphenoid), sparing the most superior ethmoid cells." },
+      { "value": "T2", "label": "T2", "description": "Tumour involving the nasal cavity and/or paranasal sinuses (including sphenoid) with extension to or erosion of the cribriform plate." },
+      { "value": "T3", "label": "T3", "description": "Tumour extending into the orbit or protruding into the anterior cranial fossa, without dural invasion." },
+      { "value": "T4", "label": "T4", "description": "Tumour involving the brain." }
+    ],
+    "notes": "N0 no cervical node metastasis, N1 any cervical node metastasis; M0 no distant metastasis, M1 distant metastasis.",
+    "tags": ["esthesioneuroblastoma", "olfactory neuroblastoma", "anterior skull base", "staging"],
+    "references": [
+      { "citation": "Dulguerov P, Calcaterra T. Esthesioneuroblastoma: the UCLA experience 1970-1990. Laryngoscope. 1992;102(8):843-849.", "pmid": "1495347", "doi": "10.1288/00005537-199208000-00001", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["T-stage wording from knowledge; confirm against Dulguerov 1992."] }
+  },
+  {
+    "id": "al-mefty-clinoidal",
+    "name": "Al-Mefty classification of clinoidal meningiomas",
+    "abbr": "Al-Mefty groups",
+    "aliases": ["clinoidal meningioma groups I-III", "anterior clinoid meningioma classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Three groups of anterior clinoidal meningioma by origin, defined by the presence of an arachnoid plane around the ICA and optic nerve, predicting ease of vessel dissection.",
+    "grades": [
+      { "value": "I", "label": "Group I", "description": "Arises from the inferior aspect of the anterior clinoid process, proximal to the end of the carotid cistern; adheres directly to the ICA adventitia without an arachnoid plane.", "detail": "Most difficult; total removal often unsafe." },
+      { "value": "II", "label": "Group II", "description": "Arises from the superior or lateral aspect of the anterior clinoid, above the segment of ICA invested by the carotid cistern; arachnoid membrane separates tumour from ICA and its branches.", "detail": "Vessels dissectible; total removal more feasible." },
+      { "value": "III", "label": "Group III", "description": "Arises at the optic foramen and extends into the optic canal and toward the clinoid tip; arachnoid present between tumour and ICA but may be absent between tumour and optic nerve.", "detail": "Early visual symptoms; optic canal unroofing needed." }
+    ],
+    "notes": "Arachnoid relationships are confirmed intraoperatively; preoperative MRI encasement and narrowing of the ICA suggests group I.",
+    "tags": ["meningioma", "anterior clinoid", "skull base", "carotid"],
+    "references": [
+      { "citation": "Al-Mefty O. Clinoidal meningiomas. J Neurosurg. 1990;73(6):840-849.", "pmid": "2230967", "doi": "10.3171/jns.1990.73.6.0840", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Abstract confirms three groups defined by arachnoid planes and relation to the carotid segment outside the carotid cistern, with total removal 0/3 (group I), 18/19 (group II), 2/2 (group III). Detailed origin wording per group from knowledge: confirm against the original."] }
+  },
+  {
+    "id": "puget-craniopharyngioma",
+    "name": "Puget hypothalamic involvement grading for craniopharyngioma",
+    "abbr": "Puget grade",
+    "aliases": ["Puget classification", "hypothalamic involvement grade", "Necker classification"],
+    "category": "skullbase",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Preoperative MRI grade of hypothalamic involvement by craniopharyngioma, used to tailor resection and avoid hypothalamic morbidity (mainly in children).",
+    "grades": [
+      { "value": "0", "label": "Grade 0", "description": "No hypothalamic involvement.", "detail": "Aim for gross total resection." },
+      { "value": "1", "label": "Grade 1", "description": "Tumour abutting or displacing the hypothalamus (hypothalamus still visible).", "detail": "Gross total resection may be attempted." },
+      { "value": "2", "label": "Grade 2", "description": "Hypothalamic involvement: hypothalamus no longer identifiable.", "detail": "Planned subtotal resection sparing the hypothalamus, followed by radiotherapy for residual." }
+    ],
+    "notes": "In the prospective cohort this strategy yielded no new postoperative hyperphagia, morbid obesity or behavioural dysfunction. Surgeon experience also predicted outcome.",
+    "tags": ["craniopharyngioma", "hypothalamus", "pediatric", "obesity"],
+    "references": [
+      { "citation": "Puget S, Garnett M, Wray A, et al. Pediatric craniopharyngiomas: classification and treatment according to the degree of hypothalamic involvement. J Neurosurg. 2007;106(1 Suppl):3-12.", "pmid": "17233305", "doi": "10.3171/ped.2007.106.1.3", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Grade definitions and management mapping from knowledge; abstract confirms concept and treatment strata (GTR, complete resection avoiding hypothalamus, STR) but not the 0-2 wording."] }
+  },
+  {
+    "id": "kassam-craniopharyngioma",
+    "name": "Kassam infundibulum-based classification of craniopharyngioma",
+    "abbr": "Kassam type",
+    "aliases": ["infundibulum classification", "EEA craniopharyngioma classification", "Pittsburgh classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies midline suprasellar craniopharyngiomas by relationship to the infundibulum to plan the endoscopic endonasal approach.",
+    "grades": [
+      { "value": "I", "label": "Type I: preinfundibular", "description": "Tumour anterior to the infundibulum." },
+      { "value": "II", "label": "Type II: transinfundibular", "description": "Tumour extending into the stalk." },
+      { "value": "IIIa", "label": "Type IIIa: retroinfundibular, third ventricle", "description": "Behind the gland and stalk, extending into the third ventricle." },
+      { "value": "IIIb", "label": "Type IIIb: retroinfundibular, interpeduncular", "description": "Behind the gland and stalk, extending into the interpeduncular cistern." },
+      { "value": "IV", "label": "Type IV: isolated third ventricle", "description": "Isolated to the third ventricle and/or optic recess.", "detail": "Not accessible via an endonasal approach (per the original description)." }
+    ],
+    "notes": "Approach-oriented, not prognostic. Type III often requires pituitary transposition.",
+    "tags": ["craniopharyngioma", "endoscopic endonasal", "infundibulum"],
+    "references": [
+      { "citation": "Kassam AB, Gardner PA, Snyderman CH, et al. Expanded endonasal approach, a fully endoscopic transnasal approach for the resection of midline suprasellar craniopharyngiomas: a new classification based on the infundibulum. J Neurosurg. 2008;108(4):715-728.", "pmid": "18377251", "doi": "10.3171/JNS/2008/108/4/0715", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "fisch-paraganglioma",
+    "name": "Fisch classification of temporal bone paragangliomas",
+    "abbr": "Fisch",
+    "aliases": ["Fisch classification glomus jugulare", "Fisch-Sanna classification", "tympanojugular paraganglioma classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies tympanic and jugular paragangliomas by extension to the middle ear, mastoid, infralabyrinthine compartment, carotid canal and intracranial space; guides infratemporal fossa surgery.",
+    "grades": [
+      { "value": "A", "label": "Class A", "description": "Tumour limited to the middle ear cleft (tympanic)." },
+      { "value": "B", "label": "Class B", "description": "Tumour limited to the tympanomastoid area without infralabyrinthine involvement." },
+      { "value": "C1", "label": "Class C1", "description": "Infralabyrinthine involvement eroding the jugular foramen/bulb with limited involvement of the vertical carotid canal." },
+      { "value": "C2", "label": "Class C2", "description": "Invading the vertical portion of the carotid canal." },
+      { "value": "C3", "label": "Class C3", "description": "Invading the horizontal portion of the carotid canal." },
+      { "value": "C4", "label": "Class C4", "description": "Reaching the foramen lacerum and/or cavernous sinus (later addition)." },
+      { "value": "De1/De2", "label": "Class De", "description": "Intracranial extradural extension: De1 dural displacement <2 cm, De2 >2 cm." },
+      { "value": "Di1/Di2/Di3", "label": "Class Di", "description": "Intracranial intradural extension: Di1 <2 cm, Di2 >2 cm, Di3 inoperable intradural invasion." }
+    ],
+    "notes": "D classes are added to the C class (e.g., C2Di1). Sanna's group later modified the scheme (adding C4 and refining D). Glasscock-Jackson is the main alternative.",
+    "tags": ["paraganglioma", "glomus jugulare", "temporal bone", "jugular foramen"],
+    "references": [
+      { "citation": "Fisch U. Infratemporal fossa approach for glomus tumors of the temporal bone. Ann Otol Rhinol Laryngol. 1982;91(5 Pt 1):474-479.", "pmid": "6291440", "doi": "10.1177/000348948209100502", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Class definitions from knowledge (modified Fisch/Sanna version); the 1982 abstract only states refinements of C and D. C4 and Di3 are later additions: confirm wording and attribute the Sanna modification with its own reference if retained."] }
+  },
+  {
+    "id": "glasscock-jackson",
+    "name": "Glasscock-Jackson classification of glomus tumours",
+    "abbr": "Glasscock-Jackson",
+    "aliases": ["Jackson-Glasscock classification", "glomus tympanicum classification", "glomus jugulare classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Separate four-type classifications for glomus tympanicum and glomus jugulare tumours by extent.",
+    "grades": [
+      { "value": "Tympanicum I", "label": "Glomus tympanicum I", "description": "Small mass limited to the cochlear promontory." },
+      { "value": "Tympanicum II", "label": "Glomus tympanicum II", "description": "Tumour completely filling the middle ear space." },
+      { "value": "Tympanicum III", "label": "Glomus tympanicum III", "description": "Tumour filling the middle ear and extending into the mastoid." },
+      { "value": "Tympanicum IV", "label": "Glomus tympanicum IV", "description": "Tumour filling the middle ear, extending into the mastoid or through the tympanic membrane to fill the external auditory canal; may extend anterior to the ICA." },
+      { "value": "Jugulare I", "label": "Glomus jugulare I", "description": "Small tumour involving the jugular bulb, middle ear and mastoid process." },
+      { "value": "Jugulare II", "label": "Glomus jugulare II", "description": "Tumour extending under the internal auditory canal; may have intracranial extension." },
+      { "value": "Jugulare III", "label": "Glomus jugulare III", "description": "Tumour extending into the petrous apex; may have intracranial extension." },
+      { "value": "Jugulare IV", "label": "Glomus jugulare IV", "description": "Tumour extending beyond the petrous apex into the clivus or infratemporal fossa; may have intracranial extension." }
+    ],
+    "notes": "Choose the tympanicum or jugulare series according to tumour origin.",
+    "tags": ["paraganglioma", "glomus jugulare", "glomus tympanicum", "temporal bone"],
+    "references": [
+      { "citation": "Jackson CG, Glasscock ME 3rd, Harris PF. Glomus tumors. Diagnosis, classification, and management of large lesions. Arch Otolaryngol. 1982;108(7):401-410.", "pmid": "6284098", "doi": "10.1001/archotol.1982.00790550005002", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["Type definitions from knowledge; abstract confirms that a new classification is disclosed but not its content. Confirm against the original table."] }
+  },
+  {
+    "id": "shamblin-carotid-body",
+    "name": "Shamblin classification of carotid body tumours",
+    "abbr": "Shamblin",
+    "aliases": ["Shamblin group", "carotid body paraganglioma classification"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Three groups of carotid body tumour by relationship to the carotid vessels, predicting difficulty of resection and need for vascular reconstruction.",
+    "grades": [
+      { "value": "I", "label": "Group I", "description": "Small, localised tumour minimally attached to the carotid vessels; readily excised." },
+      { "value": "II", "label": "Group II", "description": "Larger tumour, adherent to and partially surrounding the vessels; resectable with careful subadventitial dissection." },
+      { "value": "III", "label": "Group III", "description": "Large tumour intimately surrounding (encasing) the carotid bifurcation and arteries; often requires vessel resection and reconstruction." }
+    ],
+    "notes": "Originally an intraoperative classification; MRI/CTA circumferential contact (e.g., >180° or >270° encasement) is used as a preoperative surrogate. Higher group correlates with cranial nerve injury and blood loss.",
+    "tags": ["paraganglioma", "carotid body", "neck", "vascular"],
+    "references": [
+      { "citation": "Shamblin WR, ReMine WH, Sheps SG, Harrison EG Jr. Carotid body tumor (chemodectoma). Clinicopathologic analysis of ninety cases. Am J Surg. 1971;122(6):732-739.", "pmid": "5127724", "doi": "10.1016/0002-9610(71)90436-3", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": ["No abstract on PubMed; group definitions from the standard description. Imaging surrogate thresholds are not part of the original."] }
+  },
+  {
+    "id": "samii-jugular-foramen-schwannoma",
+    "name": "Samii classification of jugular foramen schwannomas",
+    "abbr": "Samii JF type",
+    "aliases": ["jugular foramen schwannoma classification", "Samii type A-D"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Four types of jugular foramen schwannoma by main location (intracranial, foraminal, extracranial, dumbbell) that guide the surgical approach.",
+    "grades": [
+      { "value": "A", "label": "Type A", "description": "Tumour primarily at the cerebellopontine angle with minimal enlargement of the jugular foramen.", "detail": "Retrosigmoid (retromastoid suboccipital) approach." },
+      { "value": "B", "label": "Type B", "description": "Tumour primarily at the jugular foramen with intracranial extension.", "detail": "Combined cervical-mastoid approach." },
+      { "value": "C", "label": "Type C", "description": "Primarily extracranial tumour with extension into the jugular foramen.", "detail": "Combined cervical-mastoid approach." },
+      { "value": "D", "label": "Type D", "description": "Dumbbell-shaped tumour with both intra- and extracranial components.", "detail": "Combined cervical-mastoid approach." }
+    ],
+    "notes": "The Kaye-Pellet classification is an alternative. Patients with neurofibromatosis were excluded from the original 16-patient series.",
+    "tags": ["schwannoma", "jugular foramen", "lower cranial nerves"],
+    "references": [
+      { "citation": "Samii M, Babu RP, Tatagiba M, Sepehrnia A. Surgical treatment of jugular foramen schwannomas. J Neurosurg. 1995;82(6):924-932.", "pmid": "7760193", "doi": "10.3171/jns.1995.82.6.0924", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  },
+  {
+    "id": "samii-trigeminal-schwannoma",
+    "name": "Samii classification of trigeminal schwannomas",
+    "abbr": "Samii trigeminal type",
+    "aliases": ["trigeminal schwannoma classification", "Samii type A-D trigeminal"],
+    "category": "skullbase",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Four types of trigeminal schwannoma by compartment (middle fossa, posterior fossa, dumbbell, extracranial) used to select the approach.",
+    "grades": [
+      { "value": "A", "label": "Type A", "description": "Predominantly intracranial in the middle fossa.", "detail": "Transsylvian/middle fossa approach in the original series." },
+      { "value": "B", "label": "Type B", "description": "Predominantly in the posterior fossa (cerebellopontine angle).", "detail": "Retrosigmoid approach." },
+      { "value": "C", "label": "Type C", "description": "Dumbbell-shaped, in both middle and posterior fossae.", "detail": "Combined temporal craniotomy-presigmoid approach." },
+      { "value": "D", "label": "Type D", "description": "Primarily extracranial with intracranial extension.", "detail": "Infratemporal extradural approach." }
+    ],
+    "notes": "Other systems (Jefferson, Yoshida-Kawase) also exist; Yoshida-Kawase adds peripheral and extracranial subtypes.",
+    "tags": ["schwannoma", "trigeminal", "middle fossa", "skull base"],
+    "references": [
+      { "citation": "Samii M, Migliori MM, Tatagiba M, Babu R. Surgical treatment of trigeminal schwannomas. J Neurosurg. 1995;82(5):711-718.", "pmid": "7714594", "doi": "10.3171/jns.1995.82.5.0711", "role": "original" }
+    ],
+    "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  }
+]

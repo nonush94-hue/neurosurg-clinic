@@ -1,0 +1,97 @@
+// Validates every content file against the schema and writes platform/data/content.json.
+// Usage: node platform/tools/build-content.mjs   (exit code 1 on errors)
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse, variables, evaluate } from '../js/expr.js';
+
+const root = process.env.DATA_DIR || join(dirname(fileURLToPath(import.meta.url)), '..', 'data');
+const CATS = ['trauma', 'critical', 'outcome', 'vascular', 'oncology', 'skullbase', 'spine', 'spinetrauma', 'spineonc', 'deformity', 'hydrocephalus', 'pediatric', 'functional', 'epilepsy', 'peripheral', 'imaging'];
+const KINDS = ['score', 'classification', 'grading', 'scale', 'criteria', 'formula'];
+const TYPES = ['sum', 'select', 'formula', 'reference'];
+const errors = [], warnings = [];
+const err = (id, m) => errors.push(`${id}: ${m}`);
+const warn = (id, m) => warnings.push(`${id}: ${m}`);
+
+const scores = [];
+const dir = join(root, 'scores');
+for (const f of (existsSync(dir) ? readdirSync(dir) : []).filter((x) => x.endsWith('.json')).sort()) {
+  let arr;
+  try { arr = JSON.parse(readFileSync(join(dir, f), 'utf8')); } catch (e) { err(f, 'invalid JSON: ' + e.message); continue; }
+  if (!Array.isArray(arr)) { err(f, 'not an array'); continue; }
+  arr.forEach((s) => scores.push({ ...s, _file: f }));
+}
+
+const seen = new Map();
+for (const s of scores) {
+  const id = s.id || '(no id)';
+  if (!/^[a-z0-9-]+$/.test(s.id || '')) err(id, 'bad id');
+  if (seen.has(s.id)) err(id, `duplicate id (also in ${seen.get(s.id)})`); else seen.set(s.id, s._file);
+  if (!s.name) err(id, 'missing name');
+  if (!CATS.includes(s.category)) err(id, 'unknown category ' + s.category);
+  if (!KINDS.includes(s.kind)) warn(id, 'unknown kind ' + s.kind);
+  if (!TYPES.includes(s.type)) err(id, 'unknown type ' + s.type);
+  if (!s.summary) warn(id, 'missing summary');
+  if (!(s.references || []).length) warn(id, 'no references');
+  if (s.type === 'sum') {
+    if (!(s.items || []).length) err(id, 'sum without items');
+    (s.items || []).forEach((it, i) => {
+      if (!it.label) err(id, `item ${i} without label`);
+      if (it.check) { if (typeof it.points !== 'number') err(id, `check item ${it.id || i} needs numeric points`); }
+      else if (!(it.options || []).length) err(id, `item ${it.id || i} has no options`);
+      else (it.options || []).forEach((o) => { if (typeof o.points !== 'number') err(id, `option "${o.label}" of ${it.id || i} needs numeric points`); });
+    });
+    // interpretation should cover reachable range
+    const min = (s.items || []).reduce((a, it) => a + (it.check ? Math.min(0, it.points || 0) : Math.min(...(it.options || [{ points: 0 }]).map((o) => o.points))), 0);
+    const max = (s.items || []).reduce((a, it) => a + (it.check ? Math.max(0, it.points || 0) : Math.max(...(it.options || [{ points: 0 }]).map((o) => o.points))), 0);
+    if ((s.interpretation || []).length) {
+      for (let v = Math.ceil(min); v <= Math.floor(max); v++) {
+        const hits = s.interpretation.filter((b) => (b.min == null || v >= b.min) && (b.max == null || v <= b.max)).length;
+        if (hits === 0) warn(id, `total ${v} not covered by interpretation`);
+        if (hits > 1) warn(id, `total ${v} matches ${hits} interpretation bands`);
+      }
+    }
+    s._range = [min, max];
+  }
+  if (s.type === 'select' && !(s.grades || []).length) err(id, 'select without grades');
+  if (s.type === 'formula') {
+    try {
+      const ast = parse(s.formula || '');
+      const ids = new Set((s.inputs || []).map((x) => x.id));
+      for (const v of variables(ast)) if (!ids.has(v)) err(id, `formula uses undefined input "${v}"`);
+      const sample = Object.fromEntries((s.inputs || []).map((x) => [x.id, x.options ? +x.options[0].value : (x.min != null && x.max != null ? (x.min + x.max) / 2 : 1)]));
+      const v = evaluate(ast, sample); if (!isFinite(v)) warn(id, 'formula gives non-finite value on sample input');
+    } catch (e) { err(id, 'formula error: ' + e.message); }
+  }
+  for (const r of s.references || []) {
+    if (r.pmid && !/^\d{1,9}$/.test(String(r.pmid))) err(id, 'bad pmid ' + r.pmid);
+  }
+  if (!s.review) s.review = { status: 'draft', pmidVerified: false, flags: [] };
+  delete s._file; delete s._range;
+}
+
+let guidelines = [];
+const gf = join(root, 'guidelines.json');
+if (existsSync(gf)) {
+  try { guidelines = JSON.parse(readFileSync(gf, 'utf8')); } catch (e) { err('guidelines.json', e.message); }
+  const gs = new Set();
+  for (const g of guidelines) {
+    const id = 'guideline ' + (g.id || '?');
+    if (!/^[a-z0-9-]+$/.test(g.id || '')) err(id, 'bad id');
+    if (gs.has(g.id)) err(id, 'duplicate id'); gs.add(g.id);
+    if (!g.title || !g.org || !g.year) err(id, 'missing title/org/year');
+    if (!CATS.includes(g.category)) err(id, 'unknown category ' + g.category);
+    if (!g.url && !g.pmid && !g.doi) warn(id, 'no url, pmid or doi');
+    if (g.pmid && !/^\d{1,9}$/.test(String(g.pmid))) err(id, 'bad pmid ' + g.pmid);
+  }
+  for (const g of guidelines) if (g.supersededBy && !gs.has(g.supersededBy)) warn('guideline ' + g.id, 'supersededBy points to unknown id ' + g.supersededBy);
+}
+
+scores.sort((a, b) => a.name.localeCompare(b.name));
+const out = { built: new Date().toISOString().slice(0, 10), scores, guidelines };
+writeFileSync(join(root, 'content.json'), JSON.stringify(out));
+const flagged = scores.filter((s) => (s.review.flags || []).length).length;
+console.log(`scores: ${scores.length} (${flagged} with review flags), guidelines: ${guidelines.length}`);
+const byCat = {}; scores.forEach((s) => (byCat[s.category] = (byCat[s.category] || 0) + 1)); console.log(byCat);
+if (warnings.length) console.log(`\n${warnings.length} warnings:\n  ` + warnings.join('\n  '));
+if (errors.length) { console.error(`\n${errors.length} errors:\n  ` + errors.join('\n  ')); process.exit(1); }

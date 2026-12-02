@@ -1,0 +1,4133 @@
+[
+  {
+    "id": "gcs",
+    "name": "Glasgow Coma Scale",
+    "abbr": "GCS",
+    "aliases": [
+      "Glasgow score",
+      "coma scale"
+    ],
+    "category": "trauma",
+    "kind": "scale",
+    "type": "sum",
+    "summary": "Bedside assessment of level of consciousness from eye, verbal and motor responses; total 3-15. Used in all acute brain injury, and to grade TBI severity.",
+    "items": [
+      {
+        "id": "eye",
+        "label": "Eye opening (E)",
+        "options": [
+          {
+            "label": "Spontaneous",
+            "points": 4
+          },
+          {
+            "label": "To sound",
+            "points": 3
+          },
+          {
+            "label": "To pressure",
+            "points": 2
+          },
+          {
+            "label": "None",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "verbal",
+        "label": "Verbal response (V)",
+        "options": [
+          {
+            "label": "Oriented",
+            "points": 5
+          },
+          {
+            "label": "Confused",
+            "points": 4
+          },
+          {
+            "label": "Words",
+            "points": 3
+          },
+          {
+            "label": "Sounds",
+            "points": 2
+          },
+          {
+            "label": "None",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "motor",
+        "label": "Best motor response (M)",
+        "options": [
+          {
+            "label": "Obeys commands",
+            "points": 6
+          },
+          {
+            "label": "Localising",
+            "points": 5
+          },
+          {
+            "label": "Normal flexion (withdrawal)",
+            "points": 4
+          },
+          {
+            "label": "Abnormal flexion",
+            "points": 3
+          },
+          {
+            "label": "Extension",
+            "points": 2
+          },
+          {
+            "label": "None",
+            "points": 1
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 3,
+        "max": 8,
+        "label": "Severe (GCS 3-8)",
+        "detail": "Conventional severe TBI band; consider airway protection."
+      },
+      {
+        "min": 9,
+        "max": 12,
+        "label": "Moderate (GCS 9-12)",
+        "detail": ""
+      },
+      {
+        "min": 13,
+        "max": 15,
+        "label": "Mild (GCS 13-15)",
+        "detail": ""
+      }
+    ],
+    "notes": "Report the three components (e.g. E2V3M5), not only the total; the total is for grouping patients. Record 'NT' (not testable) for a component that cannot be assessed (e.g. intubated: V = NT, often written VT; eyes swollen shut) instead of scoring 1. Use the best motor response of the better side. Peripheral stimulus: fingertip pressure; central: trapezius pinch or supraorbital notch pressure. Wording follows the 2014 'GCS at 40' structured terms. The 1974 original had 14 points (no separate abnormal flexion); the 15-point version is standard. Severity bands are convention, not part of the 1974 paper.",
+    "tags": [
+      "tbi",
+      "consciousness",
+      "coma",
+      "neuro exam"
+    ],
+    "references": [
+      {
+        "citation": "Teasdale G, Jennett B. Assessment of coma and impaired consciousness. A practical scale. Lancet. 1974;2(7872):81-84.",
+        "pmid": "4136544",
+        "doi": "10.1016/s0140-6736(74)91639-0",
+        "role": "original"
+      },
+      {
+        "citation": "Teasdale G, Maas A, Lecky F, Manley G, Stocchetti N, Murray G. The Glasgow Coma Scale at 40 years: standing the test of time. Lancet Neurol. 2014;13(8):844-854.",
+        "pmid": "25030516",
+        "doi": "10.1016/S1474-4422(14)70120-6",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "gcs-p",
+    "name": "GCS-Pupils Score",
+    "abbr": "GCS-P",
+    "aliases": [
+      "Glasgow Coma Scale Pupils",
+      "GCS pupils"
+    ],
+    "category": "trauma",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "GCS total minus the Pupil Reactivity Score (0-2), giving a single severity index of 1-15 that extends the GCS downward for patients with unreactive pupils.",
+    "inputs": [
+      {
+        "id": "gcs",
+        "label": "GCS total",
+        "min": 3,
+        "max": 15
+      },
+      {
+        "id": "prs",
+        "label": "Pupil Reactivity Score",
+        "options": [
+          {
+            "label": "Both pupils react to light",
+            "value": 0
+          },
+          {
+            "label": "One pupil unreactive",
+            "value": 1
+          },
+          {
+            "label": "Both pupils unreactive",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "formula": "gcs - prs",
+    "unit": "",
+    "decimals": 0,
+    "interpretation": [
+      {
+        "min": 1,
+        "max": 2,
+        "label": "GCS-P 1-2",
+        "detail": "Extends the lower end of the GCS; associated with very high mortality in the CRASH/IMPACT pooled data."
+      },
+      {
+        "min": 3,
+        "max": 15,
+        "label": "GCS-P 3-15",
+        "detail": "Each point reduction is associated with worse outcome; see Brennan 2018 for outcome curves by age."
+      }
+    ],
+    "notes": "A pupil is 'unreactive' if it does not constrict to bright light. If pupils cannot be assessed (e.g. eye swelling), the score cannot be calculated. Derived from CRASH and IMPACT data (about 15,900 patients). Probabilities of death/unfavourable outcome by GCS-P and age are in Part 2 (Murray et al., same issue).",
+    "tags": [
+      "tbi",
+      "consciousness",
+      "pupils",
+      "prognosis"
+    ],
+    "references": [
+      {
+        "citation": "Brennan PM, Murray GD, Teasdale GM. Simplifying the use of prognostic information in traumatic brain injury. Part 1: The GCS-Pupils score: an extended index of clinical severity. J Neurosurg. 2018;128(6):1612-1620.",
+        "pmid": "29631516",
+        "doi": "10.3171/2017.12.JNS172780",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Interpretation bands are descriptive; no official cut-offs exist. Editor may add outcome probabilities from Brennan 2018 / Murray 2018 Part 2 (not added here, PMID of Part 2 not checked)."
+      ]
+    }
+  },
+  {
+    "id": "pgcs",
+    "name": "Pediatric Glasgow Coma Scale",
+    "abbr": "pGCS",
+    "aliases": [
+      "paediatric GCS",
+      "infant GCS",
+      "PGCS"
+    ],
+    "category": "trauma",
+    "kind": "scale",
+    "type": "sum",
+    "summary": "Age-adapted GCS for preverbal infants and young children; total 3-15.",
+    "items": [
+      {
+        "id": "eye",
+        "label": "Eye opening",
+        "options": [
+          {
+            "label": "Spontaneous",
+            "points": 4
+          },
+          {
+            "label": "To speech / sound",
+            "points": 3
+          },
+          {
+            "label": "To pain / pressure",
+            "points": 2
+          },
+          {
+            "label": "None",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "verbal",
+        "label": "Verbal response (preverbal)",
+        "options": [
+          {
+            "label": "Coos, babbles (age-appropriate)",
+            "points": 5
+          },
+          {
+            "label": "Irritable cry, consolable",
+            "points": 4
+          },
+          {
+            "label": "Cries to pain",
+            "points": 3
+          },
+          {
+            "label": "Moans to pain",
+            "points": 2
+          },
+          {
+            "label": "None",
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "motor",
+        "label": "Best motor response",
+        "options": [
+          {
+            "label": "Moves spontaneously and purposefully",
+            "points": 6
+          },
+          {
+            "label": "Withdraws to touch",
+            "points": 5
+          },
+          {
+            "label": "Withdraws to pain",
+            "points": 4
+          },
+          {
+            "label": "Abnormal flexion to pain",
+            "points": 3
+          },
+          {
+            "label": "Extension to pain",
+            "points": 2
+          },
+          {
+            "label": "None",
+            "points": 1
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 3,
+        "max": 8,
+        "label": "Severe",
+        "detail": ""
+      },
+      {
+        "min": 9,
+        "max": 12,
+        "label": "Moderate",
+        "detail": ""
+      },
+      {
+        "min": 13,
+        "max": 15,
+        "label": "Mild",
+        "detail": ""
+      }
+    ],
+    "notes": "Several pediatric versions exist with different wording. This is the commonly used preverbal adaptation (as evaluated by Holmes et al. 2005 in children ≤2 years). The Adelaide paediatric scale (Reilly et al. 1988) instead uses age-dependent normal maximum scores (e.g. normal aggregate 9 at 0-6 months, rising to 14 by 5 years). Use the adult GCS in verbal children (usually >2-5 years). Report components.",
+    "tags": [
+      "tbi",
+      "pediatric",
+      "consciousness"
+    ],
+    "references": [
+      {
+        "citation": "Reilly PL, Simpson DA, Sprod R, Thomas L. Assessing the conscious level in infants and young children: a paediatric version of the Glasgow Coma Scale. Childs Nerv Syst. 1988;4(1):30-33.",
+        "pmid": "3135935",
+        "doi": "10.1007/BF00274080",
+        "role": "original"
+      },
+      {
+        "citation": "Holmes JF, Palchak MJ, MacFarlane T, Kuppermann N. Performance of the pediatric Glasgow Coma Scale in children with blunt head trauma. Acad Emerg Med. 2005;12(9):814-819.",
+        "pmid": "16141014",
+        "doi": "10.1197/j.aem.2005.04.019",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Multiple pediatric GCS variants exist; the editor should confirm which wording the platform adopts. Verbal/motor wording here follows the version used by Holmes 2005, not the Reilly 1988 Adelaide scale."
+      ]
+    }
+  },
+  {
+    "id": "four-score",
+    "name": "Full Outline of UnResponsiveness Score",
+    "abbr": "FOUR",
+    "aliases": [
+      "FOUR score"
+    ],
+    "category": "trauma",
+    "kind": "scale",
+    "type": "sum",
+    "summary": "Coma scale of four components (eye, motor, brainstem reflexes, respiration), each 0-4, total 0-16. Does not rely on verbal response, so it is usable in intubated patients and detects locked-in state and brain death patterns.",
+    "items": [
+      {
+        "id": "eye",
+        "label": "Eye response (E)",
+        "options": [
+          {
+            "label": "E4: eyelids open or opened, tracking or blinking to command",
+            "points": 4
+          },
+          {
+            "label": "E3: eyelids open but not tracking",
+            "points": 3
+          },
+          {
+            "label": "E2: eyelids closed but open to loud voice",
+            "points": 2
+          },
+          {
+            "label": "E1: eyelids closed but open to pain",
+            "points": 1
+          },
+          {
+            "label": "E0: eyelids remain closed with pain",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "motor",
+        "label": "Motor response (M)",
+        "options": [
+          {
+            "label": "M4: thumbs-up, fist or peace sign to command",
+            "points": 4
+          },
+          {
+            "label": "M3: localizing to pain",
+            "points": 3
+          },
+          {
+            "label": "M2: flexion response to pain",
+            "points": 2
+          },
+          {
+            "label": "M1: extension response to pain",
+            "points": 1
+          },
+          {
+            "label": "M0: no response to pain or generalized myoclonus status",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "brainstem",
+        "label": "Brainstem reflexes (B)",
+        "options": [
+          {
+            "label": "B4: pupil and corneal reflexes present",
+            "points": 4
+          },
+          {
+            "label": "B3: one pupil wide and fixed",
+            "points": 3
+          },
+          {
+            "label": "B2: pupil or corneal reflexes absent",
+            "points": 2
+          },
+          {
+            "label": "B1: pupil and corneal reflexes absent",
+            "points": 1
+          },
+          {
+            "label": "B0: absent pupil, corneal and cough reflex",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "resp",
+        "label": "Respiration (R)",
+        "options": [
+          {
+            "label": "R4: not intubated, regular breathing pattern",
+            "points": 4
+          },
+          {
+            "label": "R3: not intubated, Cheyne-Stokes breathing",
+            "points": 3
+          },
+          {
+            "label": "R2: not intubated, irregular breathing",
+            "points": 2
+          },
+          {
+            "label": "R1: breathes above ventilator rate",
+            "points": 1
+          },
+          {
+            "label": "R0: breathes at ventilator rate or apnea",
+            "points": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Eye tracking tested with vertical movement if needed (locked-in). A FOUR score of 0 does not by itself establish brain death; formal criteria are required. No validated severity bands; report components.",
+    "tags": [
+      "coma",
+      "consciousness",
+      "icu",
+      "intubated"
+    ],
+    "references": [
+      {
+        "citation": "Wijdicks EF, Bamlet WR, Maramattom BV, Manno EM, McClelland RL. Validation of a new coma scale: The FOUR score. Ann Neurol. 2005;58(4):585-593.",
+        "pmid": "16178024",
+        "doi": "10.1002/ana.20611",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "tbi-severity",
+    "name": "TBI Severity Classification (GCS-based)",
+    "abbr": "",
+    "aliases": [
+      "mild moderate severe TBI",
+      "head injury severity",
+      "Mayo TBI classification",
+      "CBI-M"
+    ],
+    "category": "trauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Conventional clinical grading of traumatic brain injury severity by post-resuscitation GCS. Being supplemented by multidimensional frameworks (Mayo classification; NIH-NINDS CBI-M 2025).",
+    "grades": [
+      {
+        "value": "Mild",
+        "label": "Mild TBI",
+        "description": "GCS 13-15",
+        "detail": "Includes concussion. GCS 13 is sometimes grouped with moderate injury because of higher rates of CT abnormalities."
+      },
+      {
+        "value": "Moderate",
+        "label": "Moderate TBI",
+        "description": "GCS 9-12"
+      },
+      {
+        "value": "Severe",
+        "label": "Severe TBI",
+        "description": "GCS 3-8",
+        "detail": "Coma; BTF severe TBI guidelines apply."
+      }
+    ],
+    "notes": "Use the best GCS after resuscitation, without sedation or paralysis. GCS alone does not capture pathoanatomy. The Mayo classification (Malec 2007) defines moderate-severe (definite), mild (probable) and symptomatic (possible) TBI using death, LOC duration, PTA duration, GCS and imaging. The 2025 NIH-NINDS CBI-M framework adds four pillars: Clinical (full GCS components and pupils), Biomarkers, Imaging and Modifiers.",
+    "tags": [
+      "tbi",
+      "severity",
+      "classification"
+    ],
+    "references": [
+      {
+        "citation": "Teasdale G, Maas A, Lecky F, Manley G, Stocchetti N, Murray G. The Glasgow Coma Scale at 40 years: standing the test of time. Lancet Neurol. 2014;13(8):844-854.",
+        "pmid": "25030516",
+        "doi": "10.1016/S1474-4422(14)70120-6",
+        "role": "review"
+      },
+      {
+        "citation": "Saatman KE, Duhaime AC, Bullock R, Maas AI, Valadka A, Manley GT; Workshop Scientific Team and Advisory Panel Members. Classification of traumatic brain injury for targeted therapies. J Neurotrauma. 2008;25(7):719-738.",
+        "pmid": "18627252",
+        "doi": "10.1089/neu.2008.0586",
+        "role": "review"
+      },
+      {
+        "citation": "Malec JF, Brown AW, Leibson CL, et al. The Mayo classification system for traumatic brain injury severity. J Neurotrauma. 2007;24(9):1417-1424.",
+        "pmid": "17892404",
+        "doi": "10.1089/neu.2006.0245",
+        "role": "variant"
+      },
+      {
+        "citation": "Manley GT, Dams-O'Connor K, Alosco ML, et al; NIH-NINDS TBI Classification and Nomenclature Initiative. A new characterisation of acute traumatic brain injury: the NIH-NINDS TBI Classification and Nomenclature Initiative. Lancet Neurol. 2025;24(6):512-523.",
+        "pmid": "40409315",
+        "doi": "10.1016/S1474-4422(25)00154-1",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "cbi-m",
+    "name": "CBI-M Framework for Acute TBI",
+    "abbr": "CBI-M",
+    "aliases": [
+      "NIH-NINDS TBI classification",
+      "Clinical Biomarker Imaging Modifier",
+      "TBI Classification and Nomenclature Initiative"
+    ],
+    "category": "trauma",
+    "kind": "classification",
+    "type": "reference",
+    "summary": "2025 NIH-NINDS multidimensional characterisation of acute TBI replacing the mild/moderate/severe label with four pillars: Clinical, Biomarker, Imaging and Modifier.",
+    "grades": [
+      {
+        "value": "C",
+        "label": "Clinical",
+        "description": "Full GCS components and pupillary reactivity (GCS-P)."
+      },
+      {
+        "value": "B",
+        "label": "Biomarker",
+        "description": "Blood-based biomarkers (e.g. GFAP, UCH-L1) where available."
+      },
+      {
+        "value": "I",
+        "label": "Imaging",
+        "description": "Pathoanatomical CT/MRI findings."
+      },
+      {
+        "value": "M",
+        "label": "Modifier",
+        "description": "Factors influencing presentation and outcome (e.g. intoxication, comorbidity, extracranial injury, mechanism)."
+      }
+    ],
+    "notes": "Framework rather than a calculable score; validation is ongoing. Specific thresholds and pillar definitions should be taken from the source paper.",
+    "tags": [
+      "tbi",
+      "classification",
+      "biomarkers"
+    ],
+    "references": [
+      {
+        "citation": "Manley GT, Dams-O'Connor K, Alosco ML, et al; NIH-NINDS TBI Classification and Nomenclature Initiative. A new characterisation of acute traumatic brain injury: the NIH-NINDS TBI Classification and Nomenclature Initiative. Lancet Neurol. 2025;24(6):512-523.",
+        "pmid": "40409315",
+        "doi": "10.1016/S1474-4422(25)00154-1",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "marshall-ct",
+    "name": "Marshall CT Classification",
+    "abbr": "Marshall",
+    "aliases": [
+      "Marshall score",
+      "TCDB CT classification",
+      "Traumatic Coma Data Bank classification"
+    ],
+    "category": "trauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "CT classification of TBI from the Traumatic Coma Data Bank, based on basal cisterns, midline shift and mass lesions; predicts mortality and raised ICP.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Diffuse injury I",
+        "description": "No visible intracranial pathology on CT."
+      },
+      {
+        "value": "II",
+        "label": "Diffuse injury II",
+        "description": "Cisterns present; midline shift 0-5 mm; and/or lesion densities present; no high- or mixed-density lesion >25 mL. May include bone fragments and foreign bodies."
+      },
+      {
+        "value": "III",
+        "label": "Diffuse injury III (swelling)",
+        "description": "Cisterns compressed or absent; midline shift 0-5 mm; no high- or mixed-density lesion >25 mL."
+      },
+      {
+        "value": "IV",
+        "label": "Diffuse injury IV (shift)",
+        "description": "Midline shift >5 mm; no high- or mixed-density lesion >25 mL."
+      },
+      {
+        "value": "V",
+        "label": "Evacuated mass lesion",
+        "description": "Any lesion surgically evacuated."
+      },
+      {
+        "value": "VI",
+        "label": "Non-evacuated mass lesion",
+        "description": "High- or mixed-density lesion >25 mL, not surgically evacuated."
+      }
+    ],
+    "notes": "Developed in severe TBI. Classes V and VI depend on treatment, not imaging alone. Does not capture tSAH/IVH or lesion type (see Rotterdam and Helsinki scores). Midline shift measured at the level of the septum pellucidum/foramen of Monro.",
+    "tags": [
+      "tbi",
+      "ct",
+      "imaging",
+      "prognosis"
+    ],
+    "references": [
+      {
+        "citation": "Marshall LF, Marshall SB, Klauber MR, et al. A new classification of head injury based on computerized tomography. J Neurosurg. 1991;75(Suppl):S14-S20.",
+        "pmid": "",
+        "doi": "",
+        "role": "original"
+      },
+      {
+        "citation": "Marshall LF, Marshall SB, Klauber MR, et al. The diagnosis of head injury requires a classification based on computed axial tomography. J Neurotrauma. 1992;9(Suppl 1):S287-S292.",
+        "pmid": "1588618",
+        "doi": "",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Original 1991 J Neurosurg supplement paper is not indexed in PubMed; citation kept without PMID. The 1992 J Neurotrauma companion paper (PMID 1588618) is verified."
+      ]
+    }
+  },
+  {
+    "id": "rotterdam-ct",
+    "name": "Rotterdam CT Score",
+    "abbr": "",
+    "aliases": [
+      "Rotterdam score"
+    ],
+    "category": "trauma",
+    "kind": "score",
+    "type": "formula",
+    "summary": "CT score (1-6) for TBI combining basal cisterns, midline shift, epidural mass and intraventricular/traumatic subarachnoid blood; predicts 6-month mortality.",
+    "inputs": [
+      {
+        "id": "cisterns",
+        "label": "Basal cisterns",
+        "options": [
+          {
+            "label": "Normal",
+            "value": 0
+          },
+          {
+            "label": "Compressed",
+            "value": 1
+          },
+          {
+            "label": "Absent",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "id": "mls",
+        "label": "Midline shift",
+        "options": [
+          {
+            "label": "No shift or ≤5 mm",
+            "value": 0
+          },
+          {
+            "label": ">5 mm",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "edh",
+        "label": "Epidural mass lesion",
+        "options": [
+          {
+            "label": "Present",
+            "value": 0
+          },
+          {
+            "label": "Absent",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "ivh",
+        "label": "Intraventricular blood or traumatic SAH",
+        "options": [
+          {
+            "label": "Absent",
+            "value": 0
+          },
+          {
+            "label": "Present",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "formula": "1 + cisterns + mls + edh + ivh",
+    "unit": "",
+    "decimals": 0,
+    "interpretation": [
+      {
+        "min": 1,
+        "max": 1,
+        "label": "Score 1",
+        "detail": "6-month mortality about 0% (Maas 2005)"
+      },
+      {
+        "min": 2,
+        "max": 2,
+        "label": "Score 2",
+        "detail": "6-month mortality about 7%"
+      },
+      {
+        "min": 3,
+        "max": 3,
+        "label": "Score 3",
+        "detail": "6-month mortality about 16%"
+      },
+      {
+        "min": 4,
+        "max": 4,
+        "label": "Score 4",
+        "detail": "6-month mortality about 26%"
+      },
+      {
+        "min": 5,
+        "max": 5,
+        "label": "Score 5",
+        "detail": "6-month mortality about 53%"
+      },
+      {
+        "min": 6,
+        "max": 6,
+        "label": "Score 6",
+        "detail": "6-month mortality about 61%"
+      }
+    ],
+    "notes": "Note the inverted EDH item: absence of an epidural mass scores 1 (EDH carries a better prognosis). The +1 makes the scale 1-6 to align with Marshall. Mortality figures come from moderate-severe TBI trial populations (Tirilazad trials, adults) and should not be applied to individual patients in isolation.",
+    "tags": [
+      "tbi",
+      "ct",
+      "imaging",
+      "prognosis"
+    ],
+    "references": [
+      {
+        "citation": "Maas AI, Hukkelhoven CW, Marshall LF, Steyerberg EW. Prediction of outcome in traumatic brain injury with computed tomographic characteristics: a comparison between the computed tomographic classification and combinations of computed tomographic predictors. Neurosurgery. 2005;57(6):1173-1182.",
+        "pmid": "16331165",
+        "doi": "10.1227/01.neu.0000186013.63046.6b",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Mortality for score 1 is reported as 0% in most secondary sources but 5% in at least one citing article; verify against Maas 2005 table."
+      ]
+    }
+  },
+  {
+    "id": "helsinki-ct",
+    "name": "Helsinki CT Score",
+    "abbr": "",
+    "aliases": [
+      "Helsinki computerized tomography score"
+    ],
+    "category": "trauma",
+    "kind": "score",
+    "type": "sum",
+    "summary": "CT score for TBI (range -3 to 14) weighting lesion type, mass volume, IVH and suprasellar cistern status; predicts 6-month mortality and unfavourable outcome.",
+    "items": [
+      {
+        "id": "sdh",
+        "label": "Mass lesion type: subdural hematoma",
+        "check": true,
+        "points": 2
+      },
+      {
+        "id": "ich",
+        "label": "Mass lesion type: intracerebral hematoma / contusion",
+        "check": true,
+        "points": 2
+      },
+      {
+        "id": "edh",
+        "label": "Mass lesion type: epidural hematoma",
+        "check": true,
+        "points": -3
+      },
+      {
+        "id": "vol",
+        "label": "Mass lesion volume >25 cm³",
+        "check": true,
+        "points": 2
+      },
+      {
+        "id": "ivh",
+        "label": "Intraventricular hemorrhage",
+        "check": true,
+        "points": 3
+      },
+      {
+        "id": "cisterns",
+        "label": "Suprasellar cisterns",
+        "options": [
+          {
+            "label": "Normal",
+            "points": 0
+          },
+          {
+            "label": "Compressed",
+            "points": 1
+          },
+          {
+            "label": "Obliterated",
+            "points": 5
+          }
+        ]
+      }
+    ],
+    "notes": "Lesion-type points are additive when more than one type is present. Higher scores indicate worse prognosis; outcome probabilities by score are given in Raj 2014. Outperformed Marshall and Rotterdam scores in the derivation and some external cohorts.",
+    "tags": [
+      "tbi",
+      "ct",
+      "imaging",
+      "prognosis"
+    ],
+    "references": [
+      {
+        "citation": "Raj R, Siironen J, Skrifvars MB, Hernesniemi J, Kivisaari R. Predicting outcome in traumatic brain injury: development of a novel computerized tomography classification system (Helsinki computerized tomography score). Neurosurgery. 2014;75(6):632-646.",
+        "pmid": "25181434",
+        "doi": "10.1227/NEU.0000000000000533",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Point values cross-checked only against secondary sources (calculator site and citing articles); confirm against Raj 2014 Table. Outcome probabilities per score not entered."
+      ]
+    }
+  },
+  {
+    "id": "stockholm-ct",
+    "name": "Stockholm CT Score",
+    "abbr": "",
+    "aliases": [
+      "Stockholm score"
+    ],
+    "category": "trauma",
+    "kind": "score",
+    "type": "reference",
+    "summary": "CT score for TBI that treats midline shift as a continuous variable and grades traumatic SAH separately; predicts unfavourable outcome.",
+    "notes": "Components (as summarised in secondary sources): midline shift in mm divided by 10 (capped at 2 points); epidural hematoma present −1; bilateral acute subdural hematoma +1; diffuse axonal injury +1; traumatic SAH/IVH subscore divided by 2; plus 1. The tSAH subscore grades the amount and location of subarachnoid and intraventricular blood. A logistic transformation converts the score to probability of unfavourable outcome. Listed as reference until the components and the tSAH subscore are verified against the original paper.",
+    "tags": [
+      "tbi",
+      "ct",
+      "imaging",
+      "prognosis"
+    ],
+    "references": [
+      {
+        "citation": "Nelson DW, Nyström H, MacCallum RM, et al. Extended analysis of early computed tomography scans of traumatic brain injured patients and relations to outcome. J Neurotrauma. 2010;27(1):51-64.",
+        "pmid": "19698072",
+        "doi": "10.1089/neu.2009.0986",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Component weights and tSAH subscore definition not verified against Nelson 2010 (only secondary calculator source found). Do not convert to 'formula' type until verified."
+      ]
+    }
+  },
+  {
+    "id": "canadian-ct-head",
+    "name": "Canadian CT Head Rule",
+    "abbr": "CCHR",
+    "aliases": [
+      "Canadian head CT rule"
+    ],
+    "category": "trauma",
+    "kind": "criteria",
+    "type": "sum",
+    "summary": "Decision rule for CT in adults with minor head injury (GCS 13-15 with witnessed LOC, definite amnesia or witnessed disorientation). Any one criterion means CT is indicated.",
+    "items": [
+      {
+        "id": "gcs2h",
+        "label": "High risk: GCS <15 at 2 h after injury",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "skullfx",
+        "label": "High risk: suspected open or depressed skull fracture",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "basal",
+        "label": "High risk: any sign of basal skull fracture (hemotympanum, raccoon eyes, CSF otorrhea/rhinorrhea, Battle's sign)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "vomit",
+        "label": "High risk: vomiting ≥2 episodes",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "age65",
+        "label": "High risk: age ≥65 years",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "amnesia",
+        "label": "Medium risk: retrograde amnesia (before impact) ≥30 min",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "mech",
+        "label": "Medium risk: dangerous mechanism (pedestrian struck by vehicle, occupant ejected, fall from >3 ft / 0.9 m or 5 stairs)",
+        "check": true,
+        "points": 1
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0,
+        "label": "Rule negative",
+        "detail": "CT not required by the rule (applies only to eligible patients)."
+      },
+      {
+        "min": 1,
+        "max": 7,
+        "label": "CT indicated",
+        "detail": "High-risk criteria predict need for neurosurgical intervention; medium-risk criteria predict clinically important brain injury on CT."
+      }
+    ],
+    "notes": "Not applicable to: age <16, anticoagulation or bleeding disorder, obvious open skull fracture, GCS <13, seizure after injury, no LOC/amnesia/disorientation (excluded in derivation), unstable vital signs, pregnancy. Count is not a severity score: any positive item triggers CT.",
+    "tags": [
+      "tbi",
+      "minor head injury",
+      "ct",
+      "decision rule",
+      "emergency"
+    ],
+    "references": [
+      {
+        "citation": "Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396.",
+        "pmid": "11356436",
+        "doi": "10.1016/s0140-6736(00)04561-x",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "new-orleans",
+    "name": "New Orleans Criteria",
+    "abbr": "NOC",
+    "aliases": [
+      "New Orleans head CT rule"
+    ],
+    "category": "trauma",
+    "kind": "criteria",
+    "type": "sum",
+    "summary": "Decision rule for CT in minor head injury with loss of consciousness and GCS 15. Any one criterion means CT is indicated.",
+    "items": [
+      {
+        "id": "headache",
+        "label": "Headache",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "vomit",
+        "label": "Vomiting",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "age60",
+        "label": "Age >60 years",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "intox",
+        "label": "Drug or alcohol intoxication",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "amnesia",
+        "label": "Persistent anterograde amnesia (short-term memory deficit)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "trauma",
+        "label": "Visible trauma above the clavicle",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "seizure",
+        "label": "Seizure",
+        "check": true,
+        "points": 1
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0,
+        "label": "Rule negative",
+        "detail": "CT not required by the rule."
+      },
+      {
+        "min": 1,
+        "max": 7,
+        "label": "CT indicated",
+        "detail": "Sensitivity 100% for positive CT in derivation/validation; low specificity."
+      }
+    ],
+    "notes": "Applies only to patients ≥3 years with LOC and normal GCS (15) and a normal brief neurological exam. Less specific than the Canadian CT Head Rule.",
+    "tags": [
+      "tbi",
+      "minor head injury",
+      "ct",
+      "decision rule",
+      "emergency"
+    ],
+    "references": [
+      {
+        "citation": "Haydel MJ, Preston CA, Mills TJ, Luber S, Blaudeau E, DeBlieux PM. Indications for computed tomography in patients with minor head injury. N Engl J Med. 2000;343(2):100-105.",
+        "pmid": "10891517",
+        "doi": "10.1056/NEJM200007133430204",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "pecarn-head",
+    "name": "PECARN Pediatric Head Injury Rule",
+    "abbr": "PECARN",
+    "aliases": [
+      "PECARN head CT rule"
+    ],
+    "category": "trauma",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Age-split decision rule identifying children with GCS 14-15 after head trauma at very low risk of clinically important TBI, for whom CT can be avoided.",
+    "grades": [
+      {
+        "value": "<2y high",
+        "label": "Age <2 y: CT recommended",
+        "description": "GCS 14 or other signs of altered mental status, or palpable skull fracture.",
+        "detail": "Risk of clinically important TBI about 4.4%."
+      },
+      {
+        "value": "<2y intermediate",
+        "label": "Age <2 y: observation vs CT",
+        "description": "Occipital, parietal or temporal scalp hematoma; LOC ≥5 s; severe mechanism; or not acting normally per parent.",
+        "detail": "Risk about 0.9%; decide by clinician experience, multiple findings, worsening, age <3 months, parental preference."
+      },
+      {
+        "value": "<2y low",
+        "label": "Age <2 y: CT not recommended",
+        "description": "None of the above.",
+        "detail": "Risk <0.02%."
+      },
+      {
+        "value": "≥2y high",
+        "label": "Age ≥2 y: CT recommended",
+        "description": "GCS 14 or other signs of altered mental status, or signs of basilar skull fracture.",
+        "detail": "Risk about 4.3%."
+      },
+      {
+        "value": "≥2y intermediate",
+        "label": "Age ≥2 y: observation vs CT",
+        "description": "History of LOC, vomiting, severe mechanism, or severe headache.",
+        "detail": "Risk about 0.9%."
+      },
+      {
+        "value": "≥2y low",
+        "label": "Age ≥2 y: CT not recommended",
+        "description": "None of the above.",
+        "detail": "Risk <0.05%."
+      }
+    ],
+    "notes": "Altered mental status: agitation, somnolence, repetitive questioning or slow response. Severe mechanism: MVC with ejection, death of another passenger or rollover; pedestrian or unhelmeted cyclist struck by motor vehicle; fall >0.9 m (3 ft) if <2 y or >1.5 m (5 ft) if ≥2 y; head struck by high-impact object. Applies within 24 h of injury; excludes trivial mechanisms, penetrating trauma, known tumours, pre-existing neurological disorders, bleeding disorders, shunts.",
+    "tags": [
+      "tbi",
+      "pediatric",
+      "ct",
+      "decision rule",
+      "emergency"
+    ],
+    "references": [
+      {
+        "citation": "Kuppermann N, Holmes JF, Dayan PS, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. Lancet. 2009;374(9696):1160-1170.",
+        "pmid": "19758692",
+        "doi": "10.1016/S0140-6736(09)61558-0",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Risk percentages quoted from memory of Kuppermann 2009 validation cohorts; verify exact figures against the paper."
+      ]
+    }
+  },
+  {
+    "id": "nexus-cspine",
+    "name": "NEXUS Low-Risk Criteria (Cervical Spine)",
+    "abbr": "NEXUS",
+    "aliases": [
+      "NEXUS criteria",
+      "National Emergency X-Radiography Utilization Study"
+    ],
+    "category": "trauma",
+    "kind": "criteria",
+    "type": "sum",
+    "summary": "Clinical rule to rule out cervical spine injury in blunt trauma without imaging. Imaging is indicated unless all five low-risk criteria are met.",
+    "items": [
+      {
+        "id": "tender",
+        "label": "Posterior midline cervical spine tenderness",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "intox",
+        "label": "Evidence of intoxication",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "alert",
+        "label": "Altered level of alertness",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "neuro",
+        "label": "Focal neurological deficit",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "distract",
+        "label": "Painful distracting injury",
+        "check": true,
+        "points": 1
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0,
+        "label": "Low risk",
+        "detail": "All low-risk criteria met: imaging not required (sensitivity 99.6% for clinically significant injury in derivation)."
+      },
+      {
+        "min": 1,
+        "max": 5,
+        "label": "Imaging indicated",
+        "detail": "At least one criterion present."
+      }
+    ],
+    "notes": "Items are the inverse of the five low-risk criteria (checked = criterion NOT met). Less validated in age ≥65; many guidelines image older adults regardless.",
+    "tags": [
+      "cervical spine",
+      "c-spine",
+      "imaging",
+      "decision rule",
+      "emergency",
+      "spine trauma"
+    ],
+    "references": [
+      {
+        "citation": "Hoffman JR, Mower WR, Wolfson AB, Todd KH, Zucker MI. Validity of a set of clinical criteria to rule out injury to the cervical spine in patients with blunt trauma. National Emergency X-Radiography Utilization Study Group. N Engl J Med. 2000;343(2):94-99.",
+        "pmid": "10891516",
+        "doi": "10.1056/NEJM200007133430203",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "canadian-cspine",
+    "name": "Canadian C-Spine Rule",
+    "abbr": "CCR",
+    "aliases": [
+      "Canadian cervical spine rule"
+    ],
+    "category": "trauma",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Three-step decision rule for cervical spine radiography in alert (GCS 15), stable adult trauma patients.",
+    "grades": [
+      {
+        "value": "Step 1",
+        "label": "Any high-risk factor? → image",
+        "description": "Age ≥65 years; dangerous mechanism (fall from ≥3 ft / 5 stairs, axial load to head, MVC at high speed >100 km/h, rollover or ejection, motorized recreational vehicle, bicycle collision); or paresthesias in extremities."
+      },
+      {
+        "value": "Step 2",
+        "label": "Any low-risk factor allowing safe assessment of range of motion? If none → image",
+        "description": "Simple rear-end MVC; sitting position in ED; ambulatory at any time; delayed onset of neck pain; absence of midline c-spine tenderness."
+      },
+      {
+        "value": "Step 3",
+        "label": "Able to actively rotate neck 45° left and right? If unable → image; if able → no imaging",
+        "description": ""
+      }
+    ],
+    "notes": "Simple rear-end MVC excludes being pushed into oncoming traffic, hit by bus/large truck, rollover, or hit by high-speed vehicle. Excludes: GCS <15, unstable vital signs, age <16, acute paralysis, known vertebral disease, previous c-spine surgery, penetrating trauma, pregnancy. More sensitive and specific than NEXUS in the head-to-head comparison by Stiell 2003.",
+    "tags": [
+      "cervical spine",
+      "c-spine",
+      "imaging",
+      "decision rule",
+      "emergency",
+      "spine trauma"
+    ],
+    "references": [
+      {
+        "citation": "Stiell IG, Wells GA, Vandemheen KL, et al. The Canadian C-spine rule for radiography in alert and stable trauma patients. JAMA. 2001;286(15):1841-1848.",
+        "pmid": "11597285",
+        "doi": "10.1001/jama.286.15.1841",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "big",
+    "name": "Brain Injury Guidelines",
+    "abbr": "BIG",
+    "aliases": [
+      "BIG criteria",
+      "BIG 1 2 3"
+    ],
+    "category": "trauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Classifies patients with traumatic intracranial hemorrhage on CT into three categories to guide observation, repeat CT and neurosurgical consultation.",
+    "grades": [
+      {
+        "value": "BIG 1",
+        "label": "Minimal injury",
+        "description": "Normal neuro exam; not intoxicated; no anticoagulant/antiplatelet; no skull fracture; SDH ≤4 mm; EDH ≤4 mm; IPH ≤4 mm in 1 location; SAH ≤3 sulci and ≤1 mm; no IVH.",
+        "detail": "Observation (about 6 h); no repeat CT; no neurosurgical consultation."
+      },
+      {
+        "value": "BIG 2",
+        "label": "Intermediate",
+        "description": "Normal neuro exam; intoxication allowed; no anticoagulant/antiplatelet; non-displaced skull fracture; SDH 5-7 mm; EDH 5-7 mm; IPH 4-7 mm or 2 locations; SAH single hemisphere; no IVH.",
+        "detail": "Hospital admission; no routine repeat CT; no routine neurosurgical consultation."
+      },
+      {
+        "value": "BIG 3",
+        "label": "Higher risk",
+        "description": "Abnormal neuro exam; or anticoagulant/antiplatelet; or displaced skull fracture; SDH ≥8 mm; EDH ≥8 mm; IPH ≥8 mm or multiple locations; SAH bihemispheric; or IVH present.",
+        "detail": "Admission, repeat CT and neurosurgical consultation."
+      }
+    ],
+    "notes": "Developed by acute care surgeons retrospectively; later modified versions (mBIG) changed some thresholds. Any single BIG 3 feature places the patient in BIG 3. Not applicable to penetrating injury.",
+    "tags": [
+      "tbi",
+      "ct",
+      "triage",
+      "mild tbi"
+    ],
+    "references": [
+      {
+        "citation": "Joseph B, Friese RS, Sadoun M, et al. The BIG (brain injury guidelines) project: defining the management of traumatic brain injury by acute care surgeons. J Trauma Acute Care Surg. 2014;76(4):965-969.",
+        "pmid": "24662858",
+        "doi": "10.1097/TA.0000000000000161",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Thresholds reproduced from memory of Joseph 2014 Table; confirm each cut-off (especially IPH and SAH definitions) and decide whether to present original BIG or modified BIG (Joseph 2018 / Khan 2023)."
+      ]
+    }
+  },
+  {
+    "id": "crash-model",
+    "name": "CRASH Prognostic Model",
+    "abbr": "CRASH",
+    "aliases": [
+      "CRASH calculator",
+      "CRASH TBI model"
+    ],
+    "category": "trauma",
+    "kind": "score",
+    "type": "reference",
+    "summary": "Logistic models predicting 14-day mortality and 6-month unfavourable outcome (death or severe disability) after TBI with GCS ≤14, derived from the CRASH trial (10,008 patients).",
+    "notes": "Basic model: country income level (high vs low/middle), age, GCS, pupil reactivity, major extracranial injury. CT model adds: petechial haemorrhages, obliteration of the third ventricle or basal cisterns, subarachnoid bleeding, midline shift, non-evacuated haematoma. Too complex to reproduce reliably; use the official web calculator (CRASH trial, London School of Hygiene & Tropical Medicine). Predictions apply to populations, not individual treatment decisions.",
+    "tags": [
+      "tbi",
+      "prognosis",
+      "model",
+      "calculator"
+    ],
+    "references": [
+      {
+        "citation": "MRC CRASH Trial Collaborators; Perel P, Arango M, Clayton T, et al. Predicting outcome after traumatic brain injury: practical prognostic models based on large cohort of international patients. BMJ. 2008;336(7641):425-429.",
+        "pmid": "18270239",
+        "doi": "10.1136/bmj.39461.643438.25",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "impact-model",
+    "name": "IMPACT Prognostic Model",
+    "abbr": "IMPACT",
+    "aliases": [
+      "IMPACT calculator",
+      "IMPACT TBI model"
+    ],
+    "category": "trauma",
+    "kind": "score",
+    "type": "reference",
+    "summary": "Logistic models predicting 6-month mortality and unfavourable outcome (GOS) after moderate and severe TBI (GCS ≤12), from 8,509 patients in the IMPACT database.",
+    "notes": "Core model: age, GCS motor score, pupil reactivity. Extended: adds hypoxia, hypotension, Marshall CT class, traumatic SAH, epidural mass. Lab: adds glucose and haemoglobin. Each variable has a published point score and a logistic transformation; use the official calculator (tbi-impact.org). Population-level estimates; not for individual withdrawal-of-care decisions.",
+    "tags": [
+      "tbi",
+      "prognosis",
+      "model",
+      "calculator"
+    ],
+    "references": [
+      {
+        "citation": "Steyerberg EW, Mushkudiani N, Perel P, et al. Predicting outcome after traumatic brain injury: development and international validation of prognostic scores based on admission characteristics. PLoS Med. 2008;5(8):e165.",
+        "pmid": "18684008",
+        "doi": "10.1371/journal.pmed.0050165",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "markwalder",
+    "name": "Markwalder Grading Scale (Chronic SDH)",
+    "abbr": "MGS",
+    "aliases": [
+      "Markwalder grade",
+      "Markwalder classification"
+    ],
+    "category": "trauma",
+    "kind": "grading",
+    "type": "select",
+    "summary": "Clinical grading of neurological status in chronic subdural hematoma (grade 0-4), used for presentation and outcome reporting.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "Grade 0",
+        "description": "Neurologically normal."
+      },
+      {
+        "value": "1",
+        "label": "Grade 1",
+        "description": "Alert and oriented; mild symptoms such as headache; absent or mild neurological deficit such as reflex asymmetry."
+      },
+      {
+        "value": "2",
+        "label": "Grade 2",
+        "description": "Drowsy or disoriented with variable neurological deficit, such as hemiparesis."
+      },
+      {
+        "value": "3",
+        "label": "Grade 3",
+        "description": "Stuporous but responding appropriately to noxious stimuli; severe focal signs such as hemiplegia."
+      },
+      {
+        "value": "4",
+        "label": "Grade 4",
+        "description": "Comatose with absent motor responses to painful stimuli; decerebrate or decorticate posturing."
+      }
+    ],
+    "notes": "Proposed in Markwalder's 1981 review. Widely used in cSDH trials alongside mRS.",
+    "tags": [
+      "chronic subdural hematoma",
+      "csdh",
+      "grading"
+    ],
+    "references": [
+      {
+        "citation": "Markwalder TM. Chronic subdural hematomas: a review. J Neurosurg. 1981;54(5):637-645.",
+        "pmid": "7014792",
+        "doi": "10.3171/jns.1981.54.5.0637",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "nakaguchi",
+    "name": "Nakaguchi Classification (Chronic SDH)",
+    "abbr": "",
+    "aliases": [
+      "Nakaguchi CT classification",
+      "chronic SDH internal architecture"
+    ],
+    "category": "trauma",
+    "kind": "classification",
+    "type": "select",
+    "summary": "CT classification of chronic subdural hematoma by internal architecture, reflecting the hematoma's natural history and recurrence risk after surgery.",
+    "grades": [
+      {
+        "value": "Homogeneous",
+        "label": "Homogeneous type",
+        "description": "Uniform density throughout (hypo-, iso- or hyperdense).",
+        "detail": "Early stage."
+      },
+      {
+        "value": "Laminar",
+        "label": "Laminar type",
+        "description": "Thin high-density layer along the inner membrane."
+      },
+      {
+        "value": "Separated",
+        "label": "Separated type",
+        "description": "Two components of different density with a clear boundary; lower-density above, higher-density below (includes 'gradation' subtype with indistinct boundary).",
+        "detail": "Highest recurrence rate in Nakaguchi 2001."
+      },
+      {
+        "value": "Trabecular",
+        "label": "Trabecular type",
+        "description": "Inhomogeneous contents with high-density septa running between inner and outer membranes on a low-to-isodense background.",
+        "detail": "Late (resolving) stage; lowest recurrence."
+      }
+    ],
+    "notes": "Nakaguchi proposed a natural history from homogeneous → laminar → separated → trabecular. Laminar and separated types had higher recurrence; trabecular lowest.",
+    "tags": [
+      "chronic subdural hematoma",
+      "csdh",
+      "ct",
+      "recurrence"
+    ],
+    "references": [
+      {
+        "citation": "Nakaguchi H, Tanishima T, Yoshimasu N. Factors in the natural history of chronic subdural hematomas that influence their postoperative recurrence. J Neurosurg. 2001;95(2):256-262.",
+        "pmid": "11780895",
+        "doi": "10.3171/jns.2001.95.2.0256",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Recurrence rates per type not entered; confirm 'laminar' recurrence finding and the 'gradation' subtype wording against Nakaguchi 2001."
+      ]
+    }
+  },
+  {
+    "id": "ais",
+    "name": "Abbreviated Injury Scale",
+    "abbr": "AIS",
+    "aliases": [
+      "AIS severity"
+    ],
+    "category": "trauma",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Anatomical injury severity coding system (AAAM) assigning each injury a severity of 1-6; basis of the ISS and NISS.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Minor",
+        "description": ""
+      },
+      {
+        "value": "2",
+        "label": "Moderate",
+        "description": ""
+      },
+      {
+        "value": "3",
+        "label": "Serious",
+        "description": ""
+      },
+      {
+        "value": "4",
+        "label": "Severe",
+        "description": ""
+      },
+      {
+        "value": "5",
+        "label": "Critical",
+        "description": ""
+      },
+      {
+        "value": "6",
+        "label": "Maximal (currently untreatable)",
+        "description": ""
+      }
+    ],
+    "notes": "The AIS dictionary (current AIS 2005 Update 2008 and later releases) is copyrighted by the Association for the Advancement of Automotive Medicine (AAAM); injury-specific codes must be taken from the licensed dictionary and assigned by trained coders. Not a measure of overall patient severity.",
+    "tags": [
+      "trauma",
+      "polytrauma",
+      "injury coding"
+    ],
+    "references": [
+      {
+        "citation": "Baker SP, O'Neill B, Haddon W Jr, Long WB. The injury severity score: a method for describing patients with multiple injuries and evaluating emergency care. J Trauma. 1974;14(3):187-196.",
+        "pmid": "4814394",
+        "doi": "",
+        "role": "review"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "No primary PubMed-indexed source for the AIS itself (AAAM manual); reference is the ISS paper that applied it."
+      ]
+    }
+  },
+  {
+    "id": "iss",
+    "name": "Injury Severity Score",
+    "abbr": "ISS",
+    "aliases": [
+      "ISS score"
+    ],
+    "category": "trauma",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "Anatomical severity score for multiple trauma: sum of squares of the highest AIS in each of the three most severely injured ISS body regions (range 0-75).",
+    "inputs": [
+      {
+        "id": "a",
+        "label": "Highest AIS, most injured region",
+        "min": 0,
+        "max": 6
+      },
+      {
+        "id": "b",
+        "label": "Highest AIS, second region",
+        "min": 0,
+        "max": 6
+      },
+      {
+        "id": "c",
+        "label": "Highest AIS, third region",
+        "min": 0,
+        "max": 6
+      }
+    ],
+    "formula": "max(max(a, b), c) >= 6 ? 75 : a^2 + b^2 + c^2",
+    "unit": "",
+    "decimals": 0,
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 15,
+        "label": "ISS ≤15",
+        "detail": ""
+      },
+      {
+        "min": 16,
+        "max": 75,
+        "label": "ISS >15: major trauma",
+        "detail": "Common registry definition of major trauma (convention)."
+      }
+    ],
+    "notes": "Six ISS body regions: head/neck, face, chest, abdomen/pelvic contents, extremities/pelvic girdle, external. The three AIS values must come from three different regions. Any AIS 6 injury sets ISS to 75 by convention. The New ISS (NISS, Osler 1997) uses the three highest AIS regardless of region and predicts mortality better.",
+    "tags": [
+      "trauma",
+      "polytrauma",
+      "severity"
+    ],
+    "references": [
+      {
+        "citation": "Baker SP, O'Neill B, Haddon W Jr, Long WB. The injury severity score: a method for describing patients with multiple injuries and evaluating emergency care. J Trauma. 1974;14(3):187-196.",
+        "pmid": "4814394",
+        "doi": "",
+        "role": "original"
+      },
+      {
+        "citation": "Osler T, Baker SP, Long W. A modification of the injury severity score that both improves accuracy and simplifies scoring. J Trauma. 1997;43(6):922-925.",
+        "pmid": "9420106",
+        "doi": "10.1097/00005373-199712000-00009",
+        "role": "variant"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "ISS >15 major-trauma threshold is a convention, not from Baker 1974. Formula uses comparison inside ternary; confirm the app's expression parser supports '>='."
+      ]
+    }
+  },
+  {
+    "id": "rts",
+    "name": "Revised Trauma Score",
+    "abbr": "RTS",
+    "aliases": [
+      "revised trauma score"
+    ],
+    "category": "trauma",
+    "kind": "formula",
+    "type": "formula",
+    "summary": "Physiological trauma severity score from coded GCS, systolic BP and respiratory rate; weighted version (0-7.84) used for outcome prediction.",
+    "inputs": [
+      {
+        "id": "g",
+        "label": "GCS",
+        "options": [
+          {
+            "label": "13-15",
+            "value": 4
+          },
+          {
+            "label": "9-12",
+            "value": 3
+          },
+          {
+            "label": "6-8",
+            "value": 2
+          },
+          {
+            "label": "4-5",
+            "value": 1
+          },
+          {
+            "label": "3",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "s",
+        "label": "Systolic BP (mmHg)",
+        "options": [
+          {
+            "label": ">89",
+            "value": 4
+          },
+          {
+            "label": "76-89",
+            "value": 3
+          },
+          {
+            "label": "50-75",
+            "value": 2
+          },
+          {
+            "label": "1-49",
+            "value": 1
+          },
+          {
+            "label": "0",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "r",
+        "label": "Respiratory rate (/min)",
+        "options": [
+          {
+            "label": "10-29",
+            "value": 4
+          },
+          {
+            "label": ">29",
+            "value": 3
+          },
+          {
+            "label": "6-9",
+            "value": 2
+          },
+          {
+            "label": "1-5",
+            "value": 1
+          },
+          {
+            "label": "0",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "formula": "0.9368 * g + 0.7326 * s + 0.2908 * r",
+    "unit": "",
+    "decimals": 2,
+    "notes": "Lower score = more severe. The triage version (T-RTS) is the unweighted sum of the coded values (0-12); T-RTS <11 suggested trauma-centre triage. RTS is combined with ISS and age in TRISS.",
+    "tags": [
+      "trauma",
+      "triage",
+      "physiology"
+    ],
+    "references": [
+      {
+        "citation": "Champion HR, Sacco WJ, Copes WS, Gann DS, Gennarelli TA, Flanagan ME. A revision of the Trauma Score. J Trauma. 1989;29(5):623-629.",
+        "pmid": "2657085",
+        "doi": "10.1097/00005373-198905000-00017",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "rass",
+    "name": "Richmond Agitation-Sedation Scale",
+    "abbr": "RASS",
+    "aliases": [
+      "Richmond scale",
+      "sedation scale"
+    ],
+    "category": "critical",
+    "kind": "scale",
+    "type": "select",
+    "summary": "10-level scale (+4 to −5) of agitation and sedation in ICU patients; used to titrate sedation and as the first step of CAM-ICU.",
+    "grades": [
+      {
+        "value": "+4",
+        "label": "Combative",
+        "description": "Overtly combative, violent, immediate danger to staff."
+      },
+      {
+        "value": "+3",
+        "label": "Very agitated",
+        "description": "Pulls or removes tubes or catheters; aggressive."
+      },
+      {
+        "value": "+2",
+        "label": "Agitated",
+        "description": "Frequent non-purposeful movement; fights ventilator."
+      },
+      {
+        "value": "+1",
+        "label": "Restless",
+        "description": "Anxious but movements not aggressive or vigorous."
+      },
+      {
+        "value": "0",
+        "label": "Alert and calm",
+        "description": ""
+      },
+      {
+        "value": "-1",
+        "label": "Drowsy",
+        "description": "Not fully alert, but sustained awakening (eye opening/eye contact) to voice ≥10 s."
+      },
+      {
+        "value": "-2",
+        "label": "Light sedation",
+        "description": "Briefly awakens with eye contact to voice <10 s."
+      },
+      {
+        "value": "-3",
+        "label": "Moderate sedation",
+        "description": "Movement or eye opening to voice but no eye contact."
+      },
+      {
+        "value": "-4",
+        "label": "Deep sedation",
+        "description": "No response to voice, but movement or eye opening to physical stimulation."
+      },
+      {
+        "value": "-5",
+        "label": "Unarousable",
+        "description": "No response to voice or physical stimulation."
+      }
+    ],
+    "notes": "Procedure: observe; if not alert, call name and ask to open eyes and look at speaker; if no response, physically stimulate (shake shoulder, then sternal rub). Typical light-sedation target is RASS 0 to −2 unless deeper sedation is indicated (e.g. refractory intracranial hypertension).",
+    "tags": [
+      "icu",
+      "sedation",
+      "agitation",
+      "delirium"
+    ],
+    "references": [
+      {
+        "citation": "Sessler CN, Gosnell MS, Grap MJ, et al. The Richmond Agitation-Sedation Scale: validity and reliability in adult intensive care unit patients. Am J Respir Crit Care Med. 2002;166(10):1338-1344.",
+        "pmid": "12421743",
+        "doi": "10.1164/rccm.2107138",
+        "role": "original"
+      },
+      {
+        "citation": "Ely EW, Truman B, Shintani A, et al. Monitoring sedation status over time in ICU patients: reliability and validity of the Richmond Agitation-Sedation Scale (RASS). JAMA. 2003;289(22):2983-2991.",
+        "pmid": "12799407",
+        "doi": "10.1001/jama.289.22.2983",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "ramsay",
+    "name": "Ramsay Sedation Scale",
+    "abbr": "RSS",
+    "aliases": [
+      "Ramsay score"
+    ],
+    "category": "critical",
+    "kind": "scale",
+    "type": "select",
+    "summary": "Six-level sedation scale originally described for ICU sedation monitoring.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Level 1",
+        "description": "Anxious and agitated or restless, or both."
+      },
+      {
+        "value": "2",
+        "label": "Level 2",
+        "description": "Cooperative, oriented and tranquil."
+      },
+      {
+        "value": "3",
+        "label": "Level 3",
+        "description": "Responds to commands only."
+      },
+      {
+        "value": "4",
+        "label": "Level 4",
+        "description": "Brisk response to a light glabellar tap or loud auditory stimulus (asleep)."
+      },
+      {
+        "value": "5",
+        "label": "Level 5",
+        "description": "Sluggish response to a light glabellar tap or loud auditory stimulus."
+      },
+      {
+        "value": "6",
+        "label": "Level 6",
+        "description": "No response."
+      }
+    ],
+    "notes": "Does not grade agitation severity; largely replaced by RASS in modern ICU practice.",
+    "tags": [
+      "icu",
+      "sedation"
+    ],
+    "references": [
+      {
+        "citation": "Ramsay MA, Savege TM, Simpson BR, Goodwin R. Controlled sedation with alphaxalone-alphadolone. Br Med J. 1974;2(5920):656-659.",
+        "pmid": "4835444",
+        "doi": "10.1136/bmj.2.5920.656",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "cam-icu",
+    "name": "Confusion Assessment Method for the ICU",
+    "abbr": "CAM-ICU",
+    "aliases": [
+      "CAM ICU",
+      "ICU delirium screen"
+    ],
+    "category": "critical",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Validated bedside delirium screen for ICU patients, including those who are intubated.",
+    "grades": [
+      {
+        "value": "Feature 1",
+        "label": "Acute change or fluctuating course of mental status",
+        "description": ""
+      },
+      {
+        "value": "Feature 2",
+        "label": "Inattention",
+        "description": "Letter attention test (squeeze on the letter 'A'); >2 errors positive."
+      },
+      {
+        "value": "Feature 3",
+        "label": "Altered level of consciousness",
+        "description": "Current RASS other than 0."
+      },
+      {
+        "value": "Feature 4",
+        "label": "Disorganized thinking",
+        "description": "Yes/no questions and a two-step command; >1 error positive."
+      }
+    ],
+    "notes": "Delirium present (CAM-ICU positive) = Feature 1 AND Feature 2 AND (Feature 3 OR Feature 4). Not assessable if RASS −4 or −5 (re-assess later). Training manual and worksheets are freely available from the ICU Liberation / Vanderbilt ICU Delirium group; copyright E. Wesley Ely and Vanderbilt University.",
+    "tags": [
+      "icu",
+      "delirium",
+      "screening"
+    ],
+    "references": [
+      {
+        "citation": "Ely EW, Inouye SK, Bernard GR, et al. Delirium in mechanically ventilated patients: validity and reliability of the confusion assessment method for the intensive care unit (CAM-ICU). JAMA. 2001;286(21):2703-2710.",
+        "pmid": "11730446",
+        "doi": "10.1001/jama.286.21.2703",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "nihss",
+    "name": "National Institutes of Health Stroke Scale",
+    "abbr": "NIHSS",
+    "aliases": [
+      "NIH stroke scale",
+      "NIH Stroke Score"
+    ],
+    "category": "critical",
+    "kind": "scale",
+    "type": "sum",
+    "summary": "15-item standardized neurological examination quantifying stroke-related deficit; total 0-42. Used for thrombolysis/thrombectomy decisions and to track change.",
+    "items": [
+      {
+        "id": "1a",
+        "label": "1a Level of consciousness",
+        "options": [
+          {
+            "label": "Alert",
+            "points": 0
+          },
+          {
+            "label": "Not alert, arousable by minor stimulation",
+            "points": 1
+          },
+          {
+            "label": "Not alert, requires repeated or strong/painful stimulation",
+            "points": 2
+          },
+          {
+            "label": "Unresponsive or reflex responses only",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "1b",
+        "label": "1b LOC questions (month, age)",
+        "options": [
+          {
+            "label": "Answers both correctly",
+            "points": 0
+          },
+          {
+            "label": "Answers one correctly",
+            "points": 1
+          },
+          {
+            "label": "Answers neither correctly",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "1c",
+        "label": "1c LOC commands (open/close eyes, grip/release hand)",
+        "options": [
+          {
+            "label": "Performs both correctly",
+            "points": 0
+          },
+          {
+            "label": "Performs one correctly",
+            "points": 1
+          },
+          {
+            "label": "Performs neither correctly",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "label": "2 Best gaze",
+        "options": [
+          {
+            "label": "Normal",
+            "points": 0
+          },
+          {
+            "label": "Partial gaze palsy",
+            "points": 1
+          },
+          {
+            "label": "Forced deviation or total gaze paresis",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "label": "3 Visual fields",
+        "options": [
+          {
+            "label": "No visual loss",
+            "points": 0
+          },
+          {
+            "label": "Partial hemianopia",
+            "points": 1
+          },
+          {
+            "label": "Complete hemianopia",
+            "points": 2
+          },
+          {
+            "label": "Bilateral hemianopia (including cortical blindness)",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "label": "4 Facial palsy",
+        "options": [
+          {
+            "label": "Normal",
+            "points": 0
+          },
+          {
+            "label": "Minor paralysis",
+            "points": 1
+          },
+          {
+            "label": "Partial paralysis (lower face)",
+            "points": 2
+          },
+          {
+            "label": "Complete paralysis (upper and lower face)",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "5a",
+        "label": "5a Motor arm, left",
+        "options": [
+          {
+            "label": "No drift for 10 s",
+            "points": 0
+          },
+          {
+            "label": "Drift, does not hit bed",
+            "points": 1
+          },
+          {
+            "label": "Some effort against gravity",
+            "points": 2
+          },
+          {
+            "label": "No effort against gravity, falls",
+            "points": 3
+          },
+          {
+            "label": "No movement",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "5b",
+        "label": "5b Motor arm, right",
+        "options": [
+          {
+            "label": "No drift for 10 s",
+            "points": 0
+          },
+          {
+            "label": "Drift, does not hit bed",
+            "points": 1
+          },
+          {
+            "label": "Some effort against gravity",
+            "points": 2
+          },
+          {
+            "label": "No effort against gravity, falls",
+            "points": 3
+          },
+          {
+            "label": "No movement",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "6a",
+        "label": "6a Motor leg, left",
+        "options": [
+          {
+            "label": "No drift for 5 s",
+            "points": 0
+          },
+          {
+            "label": "Drift, does not hit bed",
+            "points": 1
+          },
+          {
+            "label": "Some effort against gravity",
+            "points": 2
+          },
+          {
+            "label": "No effort against gravity, falls",
+            "points": 3
+          },
+          {
+            "label": "No movement",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "6b",
+        "label": "6b Motor leg, right",
+        "options": [
+          {
+            "label": "No drift for 5 s",
+            "points": 0
+          },
+          {
+            "label": "Drift, does not hit bed",
+            "points": 1
+          },
+          {
+            "label": "Some effort against gravity",
+            "points": 2
+          },
+          {
+            "label": "No effort against gravity, falls",
+            "points": 3
+          },
+          {
+            "label": "No movement",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "label": "7 Limb ataxia",
+        "options": [
+          {
+            "label": "Absent",
+            "points": 0
+          },
+          {
+            "label": "Present in one limb",
+            "points": 1
+          },
+          {
+            "label": "Present in two limbs",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "8",
+        "label": "8 Sensory",
+        "options": [
+          {
+            "label": "Normal",
+            "points": 0
+          },
+          {
+            "label": "Mild-to-moderate loss",
+            "points": 1
+          },
+          {
+            "label": "Severe to total loss",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "9",
+        "label": "9 Best language",
+        "options": [
+          {
+            "label": "No aphasia",
+            "points": 0
+          },
+          {
+            "label": "Mild-to-moderate aphasia",
+            "points": 1
+          },
+          {
+            "label": "Severe aphasia",
+            "points": 2
+          },
+          {
+            "label": "Mute, global aphasia",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "label": "10 Dysarthria",
+        "options": [
+          {
+            "label": "Normal",
+            "points": 0
+          },
+          {
+            "label": "Mild-to-moderate",
+            "points": 1
+          },
+          {
+            "label": "Severe (unintelligible) or mute",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "label": "11 Extinction and inattention",
+        "options": [
+          {
+            "label": "No abnormality",
+            "points": 0
+          },
+          {
+            "label": "Inattention or extinction in one modality",
+            "points": 1
+          },
+          {
+            "label": "Profound hemi-inattention or extinction in more than one modality",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0,
+        "label": "No measurable deficit",
+        "detail": ""
+      },
+      {
+        "min": 1,
+        "max": 4,
+        "label": "Minor stroke",
+        "detail": ""
+      },
+      {
+        "min": 5,
+        "max": 15,
+        "label": "Moderate stroke",
+        "detail": ""
+      },
+      {
+        "min": 16,
+        "max": 20,
+        "label": "Moderate to severe stroke",
+        "detail": ""
+      },
+      {
+        "min": 21,
+        "max": 42,
+        "label": "Severe stroke",
+        "detail": ""
+      }
+    ],
+    "notes": "Score what the patient does, not what you think they can do; record the first response. Limb items scored UN (untestable: amputation or joint fusion) contribute 0 here; document UN separately. Ataxia is scored only if out of proportion to weakness (0 if the patient cannot move). If 1a = 3 (coma), the remaining items are scored by the conventions in the NINDS instructions. The scale is public domain (NINDS); certification training is recommended. Item wording is shortened here; use the official NINDS form for exam instructions.",
+    "tags": [
+      "stroke",
+      "neuro exam",
+      "icu",
+      "thrombolysis"
+    ],
+    "references": [
+      {
+        "citation": "Brott T, Adams HP Jr, Olinger CP, et al. Measurements of acute cerebral infarction: a clinical examination scale. Stroke. 1989;20(7):864-870.",
+        "pmid": "2749846",
+        "doi": "10.1161/01.str.20.7.864",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Severity bands are widely used conventions, not from Brott 1989; editor to confirm preferred bands. Option labels are abbreviated paraphrases of the NINDS form."
+      ]
+    }
+  },
+  {
+    "id": "asa-ps",
+    "name": "ASA Physical Status Classification",
+    "abbr": "ASA",
+    "aliases": [
+      "ASA grade",
+      "ASA class",
+      "ASA score"
+    ],
+    "category": "critical",
+    "kind": "classification",
+    "type": "select",
+    "summary": "American Society of Anesthesiologists classification of preoperative physical status (I-VI), with suffix E for emergency surgery.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "ASA I",
+        "description": "A normal healthy patient."
+      },
+      {
+        "value": "II",
+        "label": "ASA II",
+        "description": "A patient with mild systemic disease (e.g. well-controlled hypertension or diabetes, current smoker, BMI 30-40)."
+      },
+      {
+        "value": "III",
+        "label": "ASA III",
+        "description": "A patient with severe systemic disease (substantive functional limitation; e.g. poorly controlled diabetes or hypertension, COPD, BMI ≥40)."
+      },
+      {
+        "value": "IV",
+        "label": "ASA IV",
+        "description": "A patient with severe systemic disease that is a constant threat to life (e.g. recent MI/stroke/TIA <3 months, ongoing cardiac ischaemia, sepsis)."
+      },
+      {
+        "value": "V",
+        "label": "ASA V",
+        "description": "A moribund patient who is not expected to survive without the operation (e.g. massive intracranial haemorrhage with mass effect, ruptured aneurysm)."
+      },
+      {
+        "value": "VI",
+        "label": "ASA VI",
+        "description": "A declared brain-dead patient whose organs are being removed for donor purposes."
+      }
+    ],
+    "notes": "Add 'E' for emergency surgery (delay would significantly increase threat to life or body part). Examples follow the current ASA statement (last amended 2020); they are illustrative and subject to clinician judgement. Not a risk score by itself.",
+    "tags": [
+      "perioperative",
+      "anesthesia",
+      "risk"
+    ],
+    "references": [
+      {
+        "citation": "Owens WD, Felts JA, Spitznagel EL Jr. ASA physical status classifications: a study of consistency of ratings. Anesthesiology. 1978;49(4):239-243.",
+        "pmid": "697077",
+        "doi": "10.1097/00000542-197810000-00003",
+        "role": "review"
+      },
+      {
+        "citation": "Mayhew D, Mendonca V, Murthy BVS. A review of ASA physical status - historical perspectives and modern developments. Anaesthesia. 2019;74(3):373-379.",
+        "pmid": "30648259",
+        "doi": "10.1111/anae.14569",
+        "role": "review"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Original Saklad 1941 / Dripps 1963 sources not in PubMed; current definitions are from the ASA website statement (amended Dec 2020), cited only via review. Confirm example wording against the current ASA statement."
+      ]
+    }
+  },
+  {
+    "id": "charlson",
+    "name": "Charlson Comorbidity Index",
+    "abbr": "CCI",
+    "aliases": [
+      "Charlson index",
+      "Charlson score",
+      "age-adjusted Charlson"
+    ],
+    "category": "critical",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Weighted comorbidity index predicting mortality; optional age adjustment (1 point per decade from age 50).",
+    "items": [
+      {
+        "id": "mi",
+        "label": "Myocardial infarction (history)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "chf",
+        "label": "Congestive heart failure",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "pvd",
+        "label": "Peripheral vascular disease (or aortic aneurysm ≥6 cm)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "cvd",
+        "label": "Cerebrovascular disease (CVA with mild or no residua, or TIA)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "dementia",
+        "label": "Dementia",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "copd",
+        "label": "Chronic pulmonary disease",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "ctd",
+        "label": "Connective tissue disease",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "pud",
+        "label": "Peptic ulcer disease",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "liver",
+        "label": "Liver disease",
+        "options": [
+          {
+            "label": "None",
+            "points": 0
+          },
+          {
+            "label": "Mild (chronic hepatitis or cirrhosis without portal hypertension)",
+            "points": 1
+          },
+          {
+            "label": "Moderate or severe (cirrhosis with portal hypertension ± variceal bleeding)",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "id": "dm",
+        "label": "Diabetes mellitus",
+        "options": [
+          {
+            "label": "None or diet-controlled",
+            "points": 0
+          },
+          {
+            "label": "Uncomplicated (treated)",
+            "points": 1
+          },
+          {
+            "label": "With end-organ damage",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "hemi",
+        "label": "Hemiplegia",
+        "check": true,
+        "points": 2
+      },
+      {
+        "id": "renal",
+        "label": "Moderate or severe renal disease",
+        "check": true,
+        "points": 2
+      },
+      {
+        "id": "tumor",
+        "label": "Solid tumour",
+        "options": [
+          {
+            "label": "None",
+            "points": 0
+          },
+          {
+            "label": "Localized (non-metastatic) within last 5 years",
+            "points": 2
+          },
+          {
+            "label": "Metastatic solid tumour",
+            "points": 6
+          }
+        ]
+      },
+      {
+        "id": "leuk",
+        "label": "Leukaemia",
+        "check": true,
+        "points": 2
+      },
+      {
+        "id": "lymph",
+        "label": "Lymphoma",
+        "check": true,
+        "points": 2
+      },
+      {
+        "id": "aids",
+        "label": "AIDS (not just HIV positive)",
+        "check": true,
+        "points": 6
+      },
+      {
+        "id": "age",
+        "label": "Age (age-adjusted CCI, Charlson 1994)",
+        "options": [
+          {
+            "label": "<50 or not adjusting for age",
+            "points": 0
+          },
+          {
+            "label": "50-59",
+            "points": 1
+          },
+          {
+            "label": "60-69",
+            "points": 2
+          },
+          {
+            "label": "70-79",
+            "points": 3
+          },
+          {
+            "label": "≥80",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0,
+        "label": "0",
+        "detail": "1-year mortality 12% in the 1987 derivation cohort (medical inpatients)."
+      },
+      {
+        "min": 1,
+        "max": 2,
+        "label": "1-2",
+        "detail": "1-year mortality 26% (derivation cohort)."
+      },
+      {
+        "min": 3,
+        "max": 4,
+        "label": "3-4",
+        "detail": "1-year mortality 52% (derivation cohort)."
+      },
+      {
+        "min": 5,
+        "max": 99,
+        "label": "≥5",
+        "detail": "1-year mortality 85% (derivation cohort)."
+      }
+    ],
+    "notes": "Mutually exclusive tiers are entered as single choices (count only the higher tier for liver disease, diabetes and solid tumour). Mortality bands apply to the original 1987 medical cohort and to the unadjusted index; they are not transferable to elective neurosurgical patients. Updated weights (Quan 2011) and ICD coding algorithms exist for administrative data.",
+    "tags": [
+      "comorbidity",
+      "perioperative",
+      "risk",
+      "prognosis"
+    ],
+    "references": [
+      {
+        "citation": "Charlson ME, Pompei P, Ales KL, MacKenzie CR. A new method of classifying prognostic comorbidity in longitudinal studies: development and validation. J Chronic Dis. 1987;40(5):373-383.",
+        "pmid": "3558716",
+        "doi": "10.1016/0021-9681(87)90171-8",
+        "role": "original"
+      },
+      {
+        "citation": "Charlson M, Szatrowski TP, Peterson J, Gold J. Validation of a combined comorbidity index. J Clin Epidemiol. 1994;47(11):1245-1251.",
+        "pmid": "7722560",
+        "doi": "10.1016/0895-4356(94)90129-5",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "1-year mortality bands (12/26/52/85%) quoted from memory of Charlson 1987; verify. Confirm the age-adjustment scheme (1 point per decade over 40, i.e. 50-59 = 1) against Charlson 1994."
+      ]
+    }
+  },
+  {
+    "id": "mfi-5",
+    "name": "Modified Frailty Index (5-item)",
+    "abbr": "mFI-5",
+    "aliases": [
+      "5-factor modified frailty index",
+      "mFI5"
+    ],
+    "category": "critical",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Five-item frailty index derived from NSQIP variables; predicts postoperative complications and mortality, widely used in neurosurgical outcome studies.",
+    "items": [
+      {
+        "id": "func",
+        "label": "Functional status partially or totally dependent (not independent)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "dm",
+        "label": "Diabetes mellitus (oral agents or insulin)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "copd",
+        "label": "History of COPD or current pneumonia",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "chf",
+        "label": "Congestive heart failure (within 30 days before surgery)",
+        "check": true,
+        "points": 1
+      },
+      {
+        "id": "htn",
+        "label": "Hypertension requiring medication",
+        "check": true,
+        "points": 1
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 0,
+        "label": "Not frail",
+        "detail": ""
+      },
+      {
+        "min": 1,
+        "max": 1,
+        "label": "Pre-frail",
+        "detail": ""
+      },
+      {
+        "min": 2,
+        "max": 5,
+        "label": "Frail (≥2)",
+        "detail": "Associated with higher complication and mortality risk."
+      }
+    ],
+    "notes": "Some authors report the score as a fraction (score/5). Comparable predictive performance to the 11-item mFI in NSQIP data. Frailty cut-offs vary between studies.",
+    "tags": [
+      "frailty",
+      "perioperative",
+      "risk"
+    ],
+    "references": [
+      {
+        "citation": "Subramaniam S, Aalberg JJ, Soriano RP, Divino CM. New 5-Factor Modified Frailty Index Using American College of Surgeons NSQIP Data. J Am Coll Surg. 2018;226(2):173-181.e8.",
+        "pmid": "29155268",
+        "doi": "10.1016/j.jamcollsurg.2017.11.005",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Interpretation bands (0 / 1 / ≥2) are a common convention, not defined in Subramaniam 2018; editor to decide."
+      ]
+    }
+  },
+  {
+    "id": "clinical-frailty-scale",
+    "name": "Clinical Frailty Scale",
+    "abbr": "CFS",
+    "aliases": [
+      "Rockwood frailty scale",
+      "CSHA frailty scale"
+    ],
+    "category": "critical",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Judgement-based 9-level frailty scale assessing baseline function about 2 weeks before acute illness.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Very fit",
+        "description": ""
+      },
+      {
+        "value": "2",
+        "label": "Fit",
+        "description": ""
+      },
+      {
+        "value": "3",
+        "label": "Managing well",
+        "description": ""
+      },
+      {
+        "value": "4",
+        "label": "Living with very mild frailty",
+        "description": ""
+      },
+      {
+        "value": "5",
+        "label": "Living with mild frailty",
+        "description": ""
+      },
+      {
+        "value": "6",
+        "label": "Living with moderate frailty",
+        "description": ""
+      },
+      {
+        "value": "7",
+        "label": "Living with severe frailty",
+        "description": ""
+      },
+      {
+        "value": "8",
+        "label": "Living with very severe frailty",
+        "description": ""
+      },
+      {
+        "value": "9",
+        "label": "Terminally ill",
+        "description": "Life expectancy <6 months, otherwise not evidently frail."
+      }
+    ],
+    "notes": "Level names follow CFS version 2.0 (2020). The 2005 original had 7 levels. Full descriptors and pictograms are copyrighted (Geriatric Medicine Research, Dalhousie University); free for clinical, education and non-commercial research use with permission. Not validated in people <65 or with stable single-system disability.",
+    "tags": [
+      "frailty",
+      "geriatrics",
+      "perioperative"
+    ],
+    "references": [
+      {
+        "citation": "Rockwood K, Song X, MacKnight C, et al. A global clinical measure of fitness and frailty in elderly people. CMAJ. 2005;173(5):489-495.",
+        "pmid": "16129869",
+        "doi": "10.1503/cmaj.050051",
+        "role": "original"
+      },
+      {
+        "citation": "Rockwood K, Theou O. Using the Clinical Frailty Scale in allocating scarce health care resources. Can Geriatr J. 2020;23(3):210-215.",
+        "pmid": "32904824",
+        "doi": "10.5770/cgj.23.463",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "caprini",
+    "name": "Caprini Risk Assessment Model",
+    "abbr": "Caprini",
+    "aliases": [
+      "Caprini score",
+      "Caprini VTE score"
+    ],
+    "category": "critical",
+    "kind": "score",
+    "type": "reference",
+    "summary": "Weighted VTE risk score for surgical patients (risk factors scored 1, 2, 3 or 5 points) used to choose thromboprophylaxis.",
+    "notes": "Roughly 40 risk factors: 1 point (e.g. age 41-60, minor surgery, BMI >25, swollen legs, varicose veins), 2 points (e.g. age 61-74, major surgery >45 min, arthroscopic or laparoscopic surgery, malignancy, central venous access, bed rest >72 h), 3 points (e.g. age ≥75, history of VTE, family history of VTE, thrombophilia), 5 points (e.g. stroke <1 month, elective arthroplasty, hip/pelvis/leg fracture, acute spinal cord injury <1 month). Risk categories in Caprini 2005: 0-1 low, 2 moderate, 3-4 high, ≥5 highest. Several versions exist (2005, 2013) with different items; not specifically validated in cranial neurosurgery, where bleeding risk must be weighed.",
+    "tags": [
+      "vte",
+      "thromboprophylaxis",
+      "perioperative",
+      "risk"
+    ],
+    "references": [
+      {
+        "citation": "Caprini JA. Thrombosis risk assessment as a guide to quality patient care. Dis Mon. 2005;51(2-3):70-78.",
+        "pmid": "15900257",
+        "doi": "10.1016/j.disamonth.2005.02.003",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Multiple published versions; item list and bands summarised from memory of the 2005 version. Verify before conversion to sum type."
+      ]
+    }
+  },
+  {
+    "id": "sofa",
+    "name": "Sequential Organ Failure Assessment",
+    "abbr": "SOFA",
+    "aliases": [
+      "Sepsis-related Organ Failure Assessment",
+      "SOFA score"
+    ],
+    "category": "critical",
+    "kind": "score",
+    "type": "sum",
+    "summary": "Daily organ dysfunction score across six systems (each 0-4, total 0-24). An acute rise of ≥2 points with infection defines sepsis (Sepsis-3).",
+    "items": [
+      {
+        "id": "resp",
+        "label": "Respiration: PaO2/FiO2 (mmHg)",
+        "options": [
+          {
+            "label": "≥400",
+            "points": 0
+          },
+          {
+            "label": "<400",
+            "points": 1
+          },
+          {
+            "label": "<300",
+            "points": 2
+          },
+          {
+            "label": "<200 with respiratory support",
+            "points": 3
+          },
+          {
+            "label": "<100 with respiratory support",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "coag",
+        "label": "Coagulation: platelets (×10³/µL)",
+        "options": [
+          {
+            "label": "≥150",
+            "points": 0
+          },
+          {
+            "label": "<150",
+            "points": 1
+          },
+          {
+            "label": "<100",
+            "points": 2
+          },
+          {
+            "label": "<50",
+            "points": 3
+          },
+          {
+            "label": "<20",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "liver",
+        "label": "Liver: bilirubin mg/dL (µmol/L)",
+        "options": [
+          {
+            "label": "<1.2 (<20)",
+            "points": 0
+          },
+          {
+            "label": "1.2-1.9 (20-32)",
+            "points": 1
+          },
+          {
+            "label": "2.0-5.9 (33-101)",
+            "points": 2
+          },
+          {
+            "label": "6.0-11.9 (102-204)",
+            "points": 3
+          },
+          {
+            "label": "≥12.0 (>204)",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "label": "Cardiovascular: hypotension / vasopressors (µg/kg/min, ≥1 h)",
+        "options": [
+          {
+            "label": "No hypotension",
+            "points": 0
+          },
+          {
+            "label": "MAP <70 mmHg",
+            "points": 1
+          },
+          {
+            "label": "Dopamine ≤5 or dobutamine (any dose)",
+            "points": 2
+          },
+          {
+            "label": "Dopamine >5 or epinephrine ≤0.1 or norepinephrine ≤0.1",
+            "points": 3
+          },
+          {
+            "label": "Dopamine >15 or epinephrine >0.1 or norepinephrine >0.1",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "cns",
+        "label": "CNS: Glasgow Coma Scale",
+        "options": [
+          {
+            "label": "15",
+            "points": 0
+          },
+          {
+            "label": "13-14",
+            "points": 1
+          },
+          {
+            "label": "10-12",
+            "points": 2
+          },
+          {
+            "label": "6-9",
+            "points": 3
+          },
+          {
+            "label": "<6",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "id": "renal",
+        "label": "Renal: creatinine mg/dL (µmol/L) or urine output",
+        "options": [
+          {
+            "label": "<1.2 (<110)",
+            "points": 0
+          },
+          {
+            "label": "1.2-1.9 (110-170)",
+            "points": 1
+          },
+          {
+            "label": "2.0-3.4 (171-299)",
+            "points": 2
+          },
+          {
+            "label": "3.5-4.9 (300-440) or urine <500 mL/day",
+            "points": 3
+          },
+          {
+            "label": "≥5.0 (>440) or urine <200 mL/day",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "notes": "Use the worst value in each 24 h period. In sedated patients score the GCS presumed without sedation, or as assessed before sedation. Baseline assumed 0 if no known pre-existing dysfunction. A revised SOFA-2 (2025) has been published with updated components; this entry reproduces the original 1996 version.",
+    "tags": [
+      "icu",
+      "sepsis",
+      "organ failure"
+    ],
+    "references": [
+      {
+        "citation": "Vincent JL, Moreno R, Takala J, et al. The SOFA (Sepsis-related Organ Failure Assessment) score to describe organ dysfunction/failure. On behalf of the Working Group on Sepsis-Related Problems of the European Society of Intensive Care Medicine. Intensive Care Med. 1996;22(7):707-710.",
+        "pmid": "8844239",
+        "doi": "10.1007/BF01709751",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Original 1996 SOFA reproduced; SOFA-2 (2025) exists and may supersede it, PMID not checked here. Bilirubin and creatinine µmol/L conversions follow common tables; verify against Vincent 1996 Table."
+      ]
+    }
+  },
+  {
+    "id": "apache-ii",
+    "name": "APACHE II",
+    "abbr": "APACHE II",
+    "aliases": [
+      "Acute Physiology and Chronic Health Evaluation II"
+    ],
+    "category": "critical",
+    "kind": "score",
+    "type": "reference",
+    "summary": "ICU severity-of-illness score (0-71) from the worst values of 12 physiological variables in the first 24 h, plus age and chronic health points.",
+    "notes": "Acute Physiology Score: temperature, MAP, heart rate, respiratory rate, oxygenation (A-a gradient or PaO2), arterial pH, sodium, potassium, creatinine (double points in acute renal failure), haematocrit, white cell count, GCS (15 minus GCS). Age points 0-6; chronic health points 2 (elective postoperative) or 5 (non-operative or emergency postoperative) for severe organ insufficiency or immunocompromise. Mortality prediction requires a diagnostic category weight. Too many items for safe reproduction here; use a validated calculator.",
+    "tags": [
+      "icu",
+      "severity",
+      "prognosis"
+    ],
+    "references": [
+      {
+        "citation": "Knaus WA, Draper EA, Wagner DP, Zimmerman JE. APACHE II: a severity of disease classification system. Crit Care Med. 1985;13(10):818-829.",
+        "pmid": "3928249",
+        "doi": "",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "brain-death",
+    "name": "Brain Death / Death by Neurologic Criteria",
+    "abbr": "BD/DNC",
+    "aliases": [
+      "brain death criteria",
+      "death by neurological criteria",
+      "brainstem death"
+    ],
+    "category": "critical",
+    "kind": "criteria",
+    "type": "reference",
+    "summary": "Consensus criteria for determining death by neurologic criteria: established cause, prerequisites, clinical examination showing coma, brainstem areflexia and apnea, and ancillary testing when the exam cannot be completed.",
+    "grades": [
+      {
+        "value": "Prerequisites",
+        "label": "Prerequisites",
+        "description": "Known irreversible catastrophic brain injury; exclusion of confounders (sedatives/neuromuscular blockade cleared, core temperature ≥36 °C, SBP ≥100 mmHg or MAP ≥60 mmHg, no severe metabolic/endocrine disturbance); adequate observation period."
+      },
+      {
+        "value": "Exam",
+        "label": "Clinical examination",
+        "description": "Coma with no response to noxious stimuli (spinal reflexes allowed); absent pupillary light, corneal, oculocephalic, oculovestibular, gag and cough reflexes; no facial movement to stimulation."
+      },
+      {
+        "value": "Apnea",
+        "label": "Apnea test",
+        "description": "No respiratory effort with PaCO2 ≥60 mmHg and ≥20 mmHg above baseline, and pH ≤7.30 (2023 AAN/AAP/CNS/SCCM guideline)."
+      },
+      {
+        "value": "Ancillary",
+        "label": "Ancillary tests",
+        "description": "When the examination or apnea test cannot be completed: tests of absent cerebral blood flow (e.g. 4-vessel angiography, radionuclide perfusion scintigraphy, transcranial Doppler)."
+      }
+    ],
+    "notes": "Legal requirements and number of examinations/examiners vary by country and jurisdiction; follow local law and protocol. Pediatric criteria differ (two exams and observation intervals in children; age-specific prerequisites).",
+    "tags": [
+      "icu",
+      "brain death",
+      "ethics",
+      "organ donation"
+    ],
+    "references": [
+      {
+        "citation": "Greer DM, Kirschen MP, Lewis A, et al. Pediatric and adult brain death/death by neurologic criteria consensus guideline. Neurology. 2023;101(24):1112-1132.",
+        "pmid": "37821233",
+        "doi": "10.1212/WNL.0000000000207740",
+        "role": "guideline"
+      },
+      {
+        "citation": "Greer DM, Shemie SD, Lewis A, et al. Determination of brain death/death by neurologic criteria: the World Brain Death Project. JAMA. 2020;324(11):1078-1097.",
+        "pmid": "32761206",
+        "doi": "10.1001/jama.2020.11586",
+        "role": "guideline"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Prerequisite thresholds summarised from the 2023 guideline; verify exact values (temperature, BP, apnea test pH/PaCO2) against Greer 2023 and local legislation."
+      ]
+    }
+  },
+  {
+    "id": "mrs",
+    "name": "Modified Rankin Scale",
+    "abbr": "mRS",
+    "aliases": [
+      "Rankin scale",
+      "modified Rankin score"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "select",
+    "summary": "Global disability scale (0-6) widely used as the primary outcome in stroke and neurosurgical trials.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "No symptoms at all",
+        "description": ""
+      },
+      {
+        "value": "1",
+        "label": "No significant disability despite symptoms",
+        "description": "Able to carry out all usual duties and activities."
+      },
+      {
+        "value": "2",
+        "label": "Slight disability",
+        "description": "Unable to carry out all previous activities, but able to look after own affairs without assistance."
+      },
+      {
+        "value": "3",
+        "label": "Moderate disability",
+        "description": "Requiring some help, but able to walk without assistance."
+      },
+      {
+        "value": "4",
+        "label": "Moderately severe disability",
+        "description": "Unable to walk without assistance and unable to attend to own bodily needs without assistance."
+      },
+      {
+        "value": "5",
+        "label": "Severe disability",
+        "description": "Bedridden, incontinent and requiring constant nursing care and attention."
+      },
+      {
+        "value": "6",
+        "label": "Dead",
+        "description": ""
+      }
+    ],
+    "notes": "Favourable outcome is commonly defined as mRS 0-2 (sometimes 0-1 or 0-3, depending on the trial). Use a structured interview (e.g. mRS-9Q or Rankin Focused Assessment) to improve reliability. Grade 6 was added in trials, not in van Swieten 1988.",
+    "tags": [
+      "outcome",
+      "disability",
+      "stroke"
+    ],
+    "references": [
+      {
+        "citation": "Rankin J. Cerebral vascular accidents in patients over the age of 60. II. Prognosis. Scott Med J. 1957;2(5):200-215.",
+        "pmid": "13432835",
+        "doi": "10.1177/003693305700200504",
+        "role": "original"
+      },
+      {
+        "citation": "van Swieten JC, Koudstaal PJ, Visser MC, Schouten HJ, van Gijn J. Interobserver agreement for the assessment of handicap in stroke patients. Stroke. 1988;19(5):604-607.",
+        "pmid": "3363593",
+        "doi": "10.1161/01.str.19.5.604",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "mrs-9q",
+    "name": "mRS-9Q Structured Questionnaire",
+    "abbr": "mRS-9Q",
+    "aliases": [
+      "mRS 9 questions",
+      "simplified modified Rankin questionnaire"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Nine yes/no questions that determine the mRS score in a simple, reproducible way; usable by phone and by non-physicians.",
+    "notes": "Questions are answered in order and the first applicable answer sets the mRS grade (0-5); death = 6. High interrater agreement reported in neurosurgical and neurological patients. The questionnaire text is published in Patel 2012 (open use for clinical and research purposes); reproduce from the source.",
+    "tags": [
+      "outcome",
+      "disability",
+      "questionnaire"
+    ],
+    "references": [
+      {
+        "citation": "Patel N, Rao VA, Heilman-Espinoza ER, Lai R, Quesada RA, Flint AC. Simple and reliable determination of the modified Rankin Scale score in neurosurgical and neurological patients: the mRS-9Q. Neurosurgery. 2012;71(5):971-975.",
+        "pmid": "22843133",
+        "doi": "10.1227/NEU.0b013e31826a8a56",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "gos",
+    "name": "Glasgow Outcome Scale",
+    "abbr": "GOS",
+    "aliases": [
+      "Glasgow outcome"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "select",
+    "summary": "Five-category global outcome scale after brain injury.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Death",
+        "description": ""
+      },
+      {
+        "value": "2",
+        "label": "Persistent vegetative state",
+        "description": "Unresponsive and speechless; no evidence of meaningful responsiveness."
+      },
+      {
+        "value": "3",
+        "label": "Severe disability",
+        "description": "Conscious but dependent for daily support."
+      },
+      {
+        "value": "4",
+        "label": "Moderate disability",
+        "description": "Disabled but independent in daily life; can travel by public transport and work in a sheltered environment."
+      },
+      {
+        "value": "5",
+        "label": "Good recovery",
+        "description": "Resumption of normal life despite minor deficits."
+      }
+    ],
+    "notes": "Unfavourable outcome = GOS 1-3, favourable = 4-5. Note some older papers number the scale in reverse (1 = good recovery). Prefer the GOS-E with a structured interview for trials.",
+    "tags": [
+      "outcome",
+      "tbi",
+      "disability"
+    ],
+    "references": [
+      {
+        "citation": "Jennett B, Bond M. Assessment of outcome after severe brain damage. Lancet. 1975;1(7905):480-484.",
+        "pmid": "46957",
+        "doi": "10.1016/s0140-6736(75)92830-5",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "gose",
+    "name": "Glasgow Outcome Scale - Extended",
+    "abbr": "GOS-E",
+    "aliases": [
+      "GOSE",
+      "extended Glasgow Outcome Scale"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "select",
+    "summary": "Eight-category extension of the GOS, splitting severe, moderate disability and good recovery into upper and lower bands; standard TBI trial outcome.",
+    "grades": [
+      {
+        "value": "1",
+        "label": "Death",
+        "description": ""
+      },
+      {
+        "value": "2",
+        "label": "Vegetative state",
+        "description": ""
+      },
+      {
+        "value": "3",
+        "label": "Lower severe disability",
+        "description": "Dependent on others for help most of the time; cannot be left alone >8 h."
+      },
+      {
+        "value": "4",
+        "label": "Upper severe disability",
+        "description": "Can be left alone at home for up to 8 h but dependent for activities outside the home."
+      },
+      {
+        "value": "5",
+        "label": "Lower moderate disability",
+        "description": "Independent at home; unable to work or only in sheltered work."
+      },
+      {
+        "value": "6",
+        "label": "Upper moderate disability",
+        "description": "Able to return to work at reduced capacity; reduced participation in social/leisure activities."
+      },
+      {
+        "value": "7",
+        "label": "Lower good recovery",
+        "description": "Good recovery with some disabling problems affecting daily life."
+      },
+      {
+        "value": "8",
+        "label": "Upper good recovery",
+        "description": "Full recovery or minor problems not affecting daily life."
+      }
+    ],
+    "notes": "Assign by structured interview (Wilson 1998); the lowest category on any domain determines the score. Unfavourable outcome usually GOS-E 1-4. GOS-E Peds exists for children.",
+    "tags": [
+      "outcome",
+      "tbi",
+      "disability"
+    ],
+    "references": [
+      {
+        "citation": "Jennett B, Snoek J, Bond MR, Brooks N. Disability after severe head injury: observations on the use of the Glasgow Outcome Scale. J Neurol Neurosurg Psychiatry. 1981;44(4):285-293.",
+        "pmid": "6453957",
+        "doi": "10.1136/jnnp.44.4.285",
+        "role": "original"
+      },
+      {
+        "citation": "Wilson JT, Pettigrew LE, Teasdale GM. Structured interviews for the Glasgow Outcome Scale and the extended Glasgow Outcome Scale: guidelines for their use. J Neurotrauma. 1998;15(8):573-585.",
+        "pmid": "9726257",
+        "doi": "10.1089/neu.1998.15.573",
+        "role": "revision"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Band descriptors are short paraphrases of the structured interview; confirm exact boundaries (e.g. 8-h rule, work capacity) against Wilson 1998."
+      ]
+    }
+  },
+  {
+    "id": "kps",
+    "name": "Karnofsky Performance Status",
+    "abbr": "KPS",
+    "aliases": [
+      "Karnofsky score",
+      "Karnofsky index"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "select",
+    "summary": "Functional performance scale from 100 (normal) to 0 (dead) in steps of 10; widely used in neuro-oncology for prognosis and treatment eligibility.",
+    "grades": [
+      {
+        "value": "100",
+        "label": "Normal",
+        "description": "No complaints; no evidence of disease."
+      },
+      {
+        "value": "90",
+        "label": "Able to carry on normal activity",
+        "description": "Minor signs or symptoms of disease."
+      },
+      {
+        "value": "80",
+        "label": "Normal activity with effort",
+        "description": "Some signs or symptoms of disease."
+      },
+      {
+        "value": "70",
+        "label": "Cares for self",
+        "description": "Unable to carry on normal activity or to do active work."
+      },
+      {
+        "value": "60",
+        "label": "Requires occasional assistance",
+        "description": "Able to care for most personal needs."
+      },
+      {
+        "value": "50",
+        "label": "Requires considerable assistance",
+        "description": "Frequent medical care."
+      },
+      {
+        "value": "40",
+        "label": "Disabled",
+        "description": "Requires special care and assistance."
+      },
+      {
+        "value": "30",
+        "label": "Severely disabled",
+        "description": "Hospital admission indicated although death not imminent."
+      },
+      {
+        "value": "20",
+        "label": "Very sick",
+        "description": "Hospital admission necessary; active supportive treatment necessary."
+      },
+      {
+        "value": "10",
+        "label": "Moribund",
+        "description": "Fatal processes progressing rapidly."
+      },
+      {
+        "value": "0",
+        "label": "Dead",
+        "description": ""
+      }
+    ],
+    "notes": "Groups: 80-100 able to work and carry on normal activity; 50-70 unable to work, lives at home, cares for most needs; 0-40 unable to care for self. KPS ≥70 is a common eligibility threshold in glioma and brain metastasis trials.",
+    "tags": [
+      "outcome",
+      "oncology",
+      "performance status"
+    ],
+    "references": [
+      {
+        "citation": "Karnofsky DA, Abelmann WH, Craver LF, Burchenal JH. The use of the nitrogen mustards in the palliative treatment of carcinoma. Cancer. 1948;1(4):634-656.",
+        "pmid": "",
+        "doi": "",
+        "role": "original"
+      },
+      {
+        "citation": "Schag CC, Heinrich RL, Ganz PA. Karnofsky performance status revisited: reliability, validity, and guidelines. J Clin Oncol. 1984;2(3):187-193.",
+        "pmid": "6699671",
+        "doi": "10.1200/JCO.1984.2.3.187",
+        "role": "validation"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": [
+        "Karnofsky 1948 (Cancer 1:634) is not indexed in PubMed; citation kept without PMID. Schag 1984 verified."
+      ]
+    }
+  },
+  {
+    "id": "ecog",
+    "name": "ECOG / WHO Performance Status",
+    "abbr": "ECOG PS",
+    "aliases": [
+      "WHO performance status",
+      "Zubrod score",
+      "ECOG score"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "select",
+    "summary": "Six-level performance status scale (0-5) used in oncology trials.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "Fully active",
+        "description": "Able to carry on all pre-disease performance without restriction."
+      },
+      {
+        "value": "1",
+        "label": "Restricted in strenuous activity",
+        "description": "Ambulatory and able to carry out work of a light or sedentary nature."
+      },
+      {
+        "value": "2",
+        "label": "Ambulatory, capable of all self-care",
+        "description": "Unable to carry out any work activities; up and about more than 50% of waking hours."
+      },
+      {
+        "value": "3",
+        "label": "Capable of only limited self-care",
+        "description": "Confined to bed or chair more than 50% of waking hours."
+      },
+      {
+        "value": "4",
+        "label": "Completely disabled",
+        "description": "Cannot carry on any self-care; totally confined to bed or chair."
+      },
+      {
+        "value": "5",
+        "label": "Dead",
+        "description": ""
+      }
+    ],
+    "notes": "Equivalent to the WHO/Zubrod scale. Approximate KPS correspondence: ECOG 0 ≈ KPS 100-90, 1 ≈ 80-70, 2 ≈ 60-50, 3 ≈ 40-30, 4 ≈ 20-10 (approximate only).",
+    "tags": [
+      "outcome",
+      "oncology",
+      "performance status"
+    ],
+    "references": [
+      {
+        "citation": "Oken MM, Creech RH, Tormey DC, et al. Toxicity and response criteria of the Eastern Cooperative Oncology Group. Am J Clin Oncol. 1982;5(6):649-655.",
+        "pmid": "7165009",
+        "doi": "",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "barthel",
+    "name": "Barthel Index",
+    "abbr": "BI",
+    "aliases": [
+      "Barthel ADL index",
+      "Barthel score"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "sum",
+    "summary": "Ten-item measure of independence in activities of daily living; total 0-100 (higher = more independent).",
+    "items": [
+      {
+        "id": "feeding",
+        "label": "Feeding",
+        "options": [
+          {
+            "label": "Independent",
+            "points": 10
+          },
+          {
+            "label": "Needs help (e.g. cutting)",
+            "points": 5
+          },
+          {
+            "label": "Unable",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "bathing",
+        "label": "Bathing",
+        "options": [
+          {
+            "label": "Independent",
+            "points": 5
+          },
+          {
+            "label": "Dependent",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "grooming",
+        "label": "Grooming (face, hair, teeth, shaving)",
+        "options": [
+          {
+            "label": "Independent",
+            "points": 5
+          },
+          {
+            "label": "Needs help",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "dressing",
+        "label": "Dressing",
+        "options": [
+          {
+            "label": "Independent (incl. buttons, zips, laces)",
+            "points": 10
+          },
+          {
+            "label": "Needs help, does about half unaided",
+            "points": 5
+          },
+          {
+            "label": "Dependent",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "bowels",
+        "label": "Bowels",
+        "options": [
+          {
+            "label": "Continent",
+            "points": 10
+          },
+          {
+            "label": "Occasional accident",
+            "points": 5
+          },
+          {
+            "label": "Incontinent (or needs enemas)",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "bladder",
+        "label": "Bladder",
+        "options": [
+          {
+            "label": "Continent",
+            "points": 10
+          },
+          {
+            "label": "Occasional accident",
+            "points": 5
+          },
+          {
+            "label": "Incontinent or catheterized and unable to manage",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "toilet",
+        "label": "Toilet use",
+        "options": [
+          {
+            "label": "Independent",
+            "points": 10
+          },
+          {
+            "label": "Needs some help",
+            "points": 5
+          },
+          {
+            "label": "Dependent",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "transfer",
+        "label": "Transfers (bed to chair and back)",
+        "options": [
+          {
+            "label": "Independent",
+            "points": 15
+          },
+          {
+            "label": "Minor help (verbal or physical)",
+            "points": 10
+          },
+          {
+            "label": "Major help, can sit",
+            "points": 5
+          },
+          {
+            "label": "Unable, no sitting balance",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "mobility",
+        "label": "Mobility on level surfaces",
+        "options": [
+          {
+            "label": "Independent >50 m (may use aid)",
+            "points": 15
+          },
+          {
+            "label": "Walks with help of one person >50 m",
+            "points": 10
+          },
+          {
+            "label": "Wheelchair independent >50 m",
+            "points": 5
+          },
+          {
+            "label": "Immobile or <50 m",
+            "points": 0
+          }
+        ]
+      },
+      {
+        "id": "stairs",
+        "label": "Stairs",
+        "options": [
+          {
+            "label": "Independent",
+            "points": 10
+          },
+          {
+            "label": "Needs help",
+            "points": 5
+          },
+          {
+            "label": "Unable",
+            "points": 0
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      {
+        "min": 0,
+        "max": 20,
+        "label": "Total dependency",
+        "detail": ""
+      },
+      {
+        "min": 21,
+        "max": 60,
+        "label": "Severe dependency",
+        "detail": ""
+      },
+      {
+        "min": 61,
+        "max": 90,
+        "label": "Moderate dependency",
+        "detail": ""
+      },
+      {
+        "min": 91,
+        "max": 99,
+        "label": "Slight dependency",
+        "detail": ""
+      },
+      {
+        "min": 100,
+        "max": 100,
+        "label": "Independent",
+        "detail": ""
+      }
+    ],
+    "notes": "Score what the patient actually does, not what they could do. The Collin/Wade 1988 version scores 0-20 (divide by 5). Ceiling effect in mild disability. Option wording here is condensed. Copyright Maryland State Medical Society; permitted free for non-commercial use.",
+    "tags": [
+      "outcome",
+      "adl",
+      "disability",
+      "rehabilitation"
+    ],
+    "references": [
+      {
+        "citation": "Mahoney FI, Barthel DW. Functional evaluation: the Barthel Index. Md State Med J. 1965;14:61-65.",
+        "pmid": "14258950",
+        "doi": "",
+        "role": "original"
+      },
+      {
+        "citation": "Collin C, Wade DT, Davies S, Horne V. The Barthel ADL Index: a reliability study. Int Disabil Stud. 1988;10(2):61-63.",
+        "pmid": "3403500",
+        "doi": "10.3109/09638288809164103",
+        "role": "variant"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Dependency bands (Shah et al. 1989) are a common convention, not from Mahoney 1965; PMID for Shah 1989 not checked. Option labels condensed; check the 'mobility' 50 m wording (original used 50 yards)."
+      ]
+    }
+  },
+  {
+    "id": "drs",
+    "name": "Disability Rating Scale",
+    "abbr": "DRS",
+    "aliases": [
+      "Rappaport disability rating scale"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Eight-item scale (total 0-29, higher = more disabled) tracking recovery after severe TBI from coma to community.",
+    "grades": [
+      {
+        "value": "0",
+        "label": "None",
+        "description": ""
+      },
+      {
+        "value": "1",
+        "label": "Mild",
+        "description": ""
+      },
+      {
+        "value": "2-3",
+        "label": "Partial",
+        "description": ""
+      },
+      {
+        "value": "4-6",
+        "label": "Moderate",
+        "description": ""
+      },
+      {
+        "value": "7-11",
+        "label": "Moderately severe",
+        "description": ""
+      },
+      {
+        "value": "12-16",
+        "label": "Severe",
+        "description": ""
+      },
+      {
+        "value": "17-21",
+        "label": "Extremely severe",
+        "description": ""
+      },
+      {
+        "value": "22-24",
+        "label": "Vegetative state",
+        "description": ""
+      },
+      {
+        "value": "25-29",
+        "label": "Extreme vegetative state",
+        "description": ""
+      }
+    ],
+    "notes": "Items: eye opening (0-3), communication ability (0-4), motor response (0-5) (arousal); cognitive ability for feeding, toileting and grooming (0-3 each); level of functioning (0-5); employability (0-3). Item definitions are available from the Center for Outcome Measurement in Brain Injury (COMBI).",
+    "tags": [
+      "outcome",
+      "tbi",
+      "rehabilitation",
+      "disability"
+    ],
+    "references": [
+      {
+        "citation": "Rappaport M, Hall KM, Hopkins K, Belleza T, Cope DN. Disability rating scale for severe head trauma: coma to community. Arch Phys Med Rehabil. 1982;63(3):118-123.",
+        "pmid": "7073452",
+        "doi": "",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "Disability bands quoted from memory of COMBI/Rappaport materials; verify."
+      ]
+    }
+  },
+  {
+    "id": "crs-r",
+    "name": "JFK Coma Recovery Scale-Revised",
+    "abbr": "CRS-R",
+    "aliases": [
+      "Coma Recovery Scale Revised",
+      "CRS-R"
+    ],
+    "category": "outcome",
+    "kind": "scale",
+    "type": "reference",
+    "summary": "Standardised assessment to distinguish vegetative state/unresponsive wakefulness, minimally conscious state and emergence, using six hierarchically ordered subscales (total 0-23).",
+    "notes": "Subscales: auditory (0-4), visual (0-5), motor (0-6), oromotor/verbal (0-3), communication (0-2), arousal (0-3). Diagnosis depends on specific item responses (e.g. visual pursuit or fixation = MCS; functional object use or functional accurate communication = emergence from MCS), not on the total. Repeated assessments (≥5 in a short interval) reduce misdiagnosis. Administration manual from JFK Johnson Rehabilitation Institute; free for clinical use.",
+    "tags": [
+      "outcome",
+      "disorders of consciousness",
+      "coma",
+      "rehabilitation"
+    ],
+    "references": [
+      {
+        "citation": "Giacino JT, Kalmar K, Whyte J. The JFK Coma Recovery Scale-Revised: measurement characteristics and diagnostic utility. Arch Phys Med Rehabil. 2004;85(12):2020-2029.",
+        "pmid": "15605342",
+        "doi": "10.1016/j.apmr.2004.02.033",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "clavien-dindo",
+    "name": "Clavien-Dindo Classification",
+    "abbr": "CDC",
+    "aliases": [
+      "Clavien-Dindo grading",
+      "Dindo classification",
+      "Clavien classification"
+    ],
+    "category": "outcome",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Grades postoperative complications by the therapy needed to treat them; standard for surgical complication reporting.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Grade I",
+        "description": "Any deviation from the normal postoperative course without need for pharmacological treatment or surgical, endoscopic or radiological intervention. Allowed: antiemetics, antipyretics, analgesics, diuretics, electrolytes, physiotherapy; wound infections opened at the bedside."
+      },
+      {
+        "value": "II",
+        "label": "Grade II",
+        "description": "Requiring pharmacological treatment with drugs other than those allowed for grade I; includes blood transfusion and total parenteral nutrition."
+      },
+      {
+        "value": "IIIa",
+        "label": "Grade IIIa",
+        "description": "Requiring surgical, endoscopic or radiological intervention not under general anaesthesia."
+      },
+      {
+        "value": "IIIb",
+        "label": "Grade IIIb",
+        "description": "Requiring intervention under general anaesthesia."
+      },
+      {
+        "value": "IVa",
+        "label": "Grade IVa",
+        "description": "Life-threatening complication requiring IC/ICU management: single organ dysfunction (including dialysis). Includes CNS complications (brain haemorrhage, ischaemic stroke, SAH; excludes TIA)."
+      },
+      {
+        "value": "IVb",
+        "label": "Grade IVb",
+        "description": "Life-threatening complication requiring IC/ICU management: multi-organ dysfunction."
+      },
+      {
+        "value": "V",
+        "label": "Grade V",
+        "description": "Death of a patient."
+      }
+    ],
+    "notes": "Suffix 'd' (disability) is added to the grade if the patient still has the complication at discharge, indicating need for follow-up. For neurosurgery, a new neurological deficit may be poorly captured; see Landriel Ibañez classification. Comprehensive Complication Index (CCI) aggregates all complications.",
+    "tags": [
+      "outcome",
+      "complications",
+      "quality"
+    ],
+    "references": [
+      {
+        "citation": "Dindo D, Demartines N, Clavien PA. Classification of surgical complications: a new proposal with evaluation in a cohort of 6336 patients and results of a survey. Ann Surg. 2004;240(2):205-213.",
+        "pmid": "15273542",
+        "doi": "10.1097/01.sla.0000133083.54934.ae",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "landriel-ibanez",
+    "name": "Landriel Ibañez Classification of Neurosurgical Complications",
+    "abbr": "LIC",
+    "aliases": [
+      "Landriel classification",
+      "Landriel-Ibanez grading"
+    ],
+    "category": "outcome",
+    "kind": "classification",
+    "type": "select",
+    "summary": "Therapy-based grading of complications adapted from Clavien-Dindo for cranial and spinal neurosurgery.",
+    "grades": [
+      {
+        "value": "I",
+        "label": "Grade I",
+        "description": "Any non-life-threatening complication treated without invasive procedures (includes complications treated with medication only)."
+      },
+      {
+        "value": "IIa",
+        "label": "Grade IIa",
+        "description": "Complication requiring invasive management (surgical, endoscopic or endovascular) without general anaesthesia."
+      },
+      {
+        "value": "IIb",
+        "label": "Grade IIb",
+        "description": "Complication requiring invasive management under general anaesthesia."
+      },
+      {
+        "value": "III",
+        "label": "Grade III",
+        "description": "Life-threatening adverse event requiring management in an ICU."
+      },
+      {
+        "value": "IV",
+        "label": "Grade IV",
+        "description": "Death as a result of a complication."
+      }
+    ],
+    "notes": "Complications are also classified as medical or surgical. Neurological deficits are graded by the treatment they require, so a permanent deficit treated conservatively is grade I; the 2021 Therapy-Disability-Neurology (TDN) grade adds disability and neurological dimensions.",
+    "tags": [
+      "outcome",
+      "complications",
+      "quality",
+      "neurosurgery"
+    ],
+    "references": [
+      {
+        "citation": "Landriel Ibañez FA, Hem S, Ajler P, et al. A new classification of complications in neurosurgery. World Neurosurg. 2011;75(5-6):709-715.",
+        "pmid": "21704941",
+        "doi": "10.1016/j.wneu.2010.11.010",
+        "role": "original"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": [
+        "IIa/IIb subdivision recalled from Landriel Ibañez 2011 but not confirmed by an independent source during drafting; verify against the paper."
+      ]
+    }
+  }
+]

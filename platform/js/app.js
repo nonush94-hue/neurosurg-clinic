@@ -229,6 +229,7 @@ function viewScore({ args }) {
       <div id="res" class="resbar" hidden></div>
       ${s.interpretation && s.interpretation.length ? `<h3>${t('interpretation')}</h3><table class="bands"><tbody>${s.interpretation.map((b) => `<tr><td class="num">${b.min ?? ''}${b.max != null && b.max !== b.min ? '–' + b.max : b.min == null && b.max != null ? '≤' + b.max : ''}</td><td><b>${esc(b.label)}</b>${b.detail ? `<br><span>${esc(b.detail)}</span>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}
       ${s.notes ? `<h3>${t('notes')}</h3><p>${esc(s.notes)}</p>` : ''}
+      ${evidenceBlock(s.evidence)}
       ${refs(s.references)}
       ${relatedFor(s)}
       <p class="review ${rv.status === 'reviewed' ? 'ok' : ''}">${rv.status === 'reviewed' ? t('reviewed') : t('draft')}${rv.flags && rv.flags.length ? `<br><b>${t('flags')}:</b> ${rv.flags.map(esc).join(' · ')}` : ''}</p>
@@ -245,6 +246,18 @@ function viewScore({ args }) {
       <button class="iconbtn" id="cp" aria-label="${t('copy')}">${icon('copy')}</button>`;
     document.getElementById('cp').onclick = async () => { if (await copyText(r.text)) toast(t('copied')); };
   });
+}
+
+// "Validated where?": derivation cohort, external validations and an overall level.
+function evidenceBlock(ev) {
+  if (!ev) return '';
+  const cite = (r) => `${esc(r.citation || '')}${r.pmid ? ` <a href="${pm.pubmedUrl(r.pmid)}" target="_blank" rel="noopener">PMID ${esc(r.pmid)}</a>` : ''}`;
+  const facts = (r) => [r.n ? 'n = ' + Number(r.n).toLocaleString() : '', r.setting, r.outcome, r.performance, r.design].filter(Boolean).map(esc).join(' · ');
+  return `<h3>${t('evidence')}</h3><div class="evidence">
+    <p><span class="lvl lvl-${esc(ev.level)}">${esc(t('lvl_' + ev.level))}</span> ${esc(ev.summary || '')}</p>
+    ${ev.derivation ? `<p class="evrow"><b>${t('derivation')}</b><span>${facts(ev.derivation)}</span><small>${cite(ev.derivation)}</small></p>` : ''}
+    ${(ev.validations || []).map((v) => `<p class="evrow"><b>${t('validation')}</b><span>${facts(v)}</span><small>${cite(v)}</small></p>`).join('')}
+  </div>`;
 }
 
 // Guidelines in the same category, and other scores sharing tags.

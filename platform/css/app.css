@@ -211,3 +211,14 @@ button.grade{cursor:pointer}
 .rec .seg.mini{flex:1 1 100%;display:flex;border-radius:10px}
 .rec .seg.mini button{flex:1;border-radius:8px}
 @media (min-width:640px){.rec .seg.mini{flex:0 0 auto}}
+
+/* Evidence */
+.evidence{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.evidence p{margin:0}
+.evrow{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:8px}
+.evrow b{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.evrow small{color:var(--muted)}
+.lvl{display:inline-block;font:500 12px var(--f-mono);padding:2px 8px;border-radius:999px;margin-right:6px;background:var(--surface2);color:var(--muted)}
+.lvl-extensive{background:var(--ok);color:var(--surface)}
+.lvl-moderate{background:var(--accent-soft);color:var(--accent)}
+.lvl-limited{background:var(--warn-soft);color:var(--warn)}

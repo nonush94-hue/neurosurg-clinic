@@ -35,6 +35,8 @@ const S = {
     editorialDesc: 'Drafts and flags awaiting expert review.', events: 'Congresses & courses', eventsDesc: 'Upcoming neurosurgical meetings, with abstract deadlines.',
     eventsNote: 'Dates marked ≈ are provisional. Always confirm on the organiser’s website.',
     tba: 'Date to be announced', generalTopic: 'General neurosurgery', addCalendar: 'Add to calendar',
+    evidence: 'Validated where?', derivation: 'Derivation', validation: 'Validation',
+    lvl_extensive: 'Extensively validated', lvl_moderate: 'Externally validated', lvl_limited: 'Limited validation', lvl_none: 'Not externally validated',
   },
   it: {
     home: 'Home', scores: 'Score', guidelines: 'Linee guida', literature: 'Letteratura', tools: 'Strumenti', more: 'Altro',
@@ -69,6 +71,8 @@ const S = {
     editorialDesc: 'Bozze e segnalazioni in attesa di revisione esperta.', events: 'Congressi e corsi', eventsDesc: 'Prossimi congressi neurochirurgici, con le scadenze per gli abstract.',
     eventsNote: 'Le date con ≈ sono provvisorie. Verifica sempre sul sito degli organizzatori.',
     tba: 'Data da annunciare', generalTopic: 'Neurochirurgia generale', addCalendar: 'Aggiungi al calendario',
+    evidence: 'Dove è stato validato?', derivation: 'Derivazione', validation: 'Validazione',
+    lvl_extensive: 'Ampiamente validato', lvl_moderate: 'Validato esternamente', lvl_limited: 'Validazione limitata', lvl_none: 'Nessuna validazione esterna',
   },
 };
 

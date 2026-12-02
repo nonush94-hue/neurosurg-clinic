@@ -106,6 +106,22 @@ if (existsSync(ef)) {
   }
 }
 
+// Evidence ("validated where?") is kept in its own file and merged by score id.
+const vf = join(root, 'evidence.json');
+if (existsSync(vf)) {
+  let ev = {};
+  try { ev = JSON.parse(readFileSync(vf, 'utf8')); } catch (e) { err('evidence.json', e.message); }
+  const LEVELS = ['extensive', 'moderate', 'limited', 'none'];
+  for (const [id, v] of Object.entries(ev)) {
+    if (id.startsWith('_')) continue;
+    const s = scores.find((x) => x.id === id);
+    if (!s) { warn('evidence ' + id, 'no score with this id'); continue; }
+    if (!LEVELS.includes(v.level)) warn('evidence ' + id, 'unknown level ' + v.level);
+    for (const r of [v.derivation, ...(v.validations || [])].filter(Boolean)) if (r.pmid && !/^\d{1,9}$/.test(String(r.pmid))) err('evidence ' + id, 'bad pmid ' + r.pmid);
+    s.evidence = v;
+  }
+}
+
 scores.sort((a, b) => a.name.localeCompare(b.name));
 const out = { built: new Date().toISOString().slice(0, 10), scores, guidelines, events };
 writeFileSync(join(root, 'content.json'), JSON.stringify(out));

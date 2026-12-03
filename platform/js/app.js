@@ -290,9 +290,37 @@ function viewEditorial({ q }) {
     <p class="actions"><button class="btn" id="edcsv">CSV</button></p>
     <div class="list">${items.map((x) => `<a class="row" href="${x.url}"><span class="kind ${(x.review.flags || []).length ? 'k-alert' : ''}">${(x.review.flags || []).length || '✓'}</span><span><b>${esc(x.title)}</b><small>${esc(catLabel(x.cat))}${x.review.pmidVerified ? ' · PMID ✓' : ' · PMID ?'}${(x.review.flags || []).length ? ' · ' + esc(x.review.flags[0]).slice(0, 140) : ''}</small></span></a>`).join('')}</div>`;
   document.getElementById('edcsv').onclick = () => {
-    const qv = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
-    const rows = items.map((x) => [x.kind, x.id, x.title, x.cat, x.review.pmidVerified ? 'yes' : 'no', (x.review.flags || []).join(' | '), '', ''].map(qv).join(','));
-    download('editorial-queue.csv', ['kind,id,title,category,pmid_verified,flags,reviewer,decision', ...rows].join('\n'), 'text/csv');
+    const qv = (v) => {
+      const value = String(v ?? '');
+      const safe = /^[\t\r ]*[=+\-@]/.test(value) ? `'${value}` : value;
+      return '"' + safe.replace(/"/g, '""') + '"';
+    };
+    const rows = items.map((x) => {
+      const refs = x.kind === 'score'
+        ? byId.score[x.id].references || []
+        : [byId.guideline[x.id]].filter(Boolean).map((g) => ({
+          citation: `${g.org} (${g.year}). ${g.title}`,
+          pmid: g.pmid,
+          doi: g.doi,
+          url: g.url,
+        }));
+      const referenceText = refs.map((r) => [
+        r.citation,
+        r.pmid ? `PMID ${r.pmid}` : '',
+        r.doi ? `DOI ${r.doi}` : '',
+        r.url || '',
+      ].filter(Boolean).join(' · ')).join(' | ');
+      return [
+        x.kind, x.id, x.title, x.cat, x.review.status,
+        x.review.pmidVerified ? 'yes' : 'no',
+        (x.review.flags || []).join(' | '), referenceText,
+        x.review.reviewer, x.review.reviewedAt, x.review.decision, x.review.notes,
+      ].map(qv).join(',');
+    });
+    download('editorial-queue.csv', [
+      'kind,id,title,category,status,pmid_verified,flags,references,reviewer,reviewed_at,decision,notes',
+      ...rows,
+    ].join('\n'), 'text/csv');
   };
 }
 

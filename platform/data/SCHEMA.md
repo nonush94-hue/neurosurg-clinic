@@ -26,9 +26,25 @@ The file is a JSON array of entries:
     { "citation": "Teasdale G, Jennett B. Assessment of coma and impaired consciousness. Lancet. 1974;2(7872):81-84.",
       "pmid": "4136544", "doi": "10.1016/s0140-6736(74)91639-0", "role": "original" }
   ],
-  "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  "review": {
+    "status": "draft",
+    "pmidVerified": true,
+    "flags": [],
+    "reviewer": null,
+    "reviewedAt": null,
+    "decision": null,
+    "notes": ""
+  }
 }
 ```
+
+`review.status` is `draft` or `reviewed`. A completed review record uses a named `reviewer`, `reviewedAt` in `YYYY-MM-DD` format, and one `decision`:
+
+- `approved`: set `status` to `reviewed` only after checking the source, score inputs and calculations, cut-offs, interpretation, variants, and copyright.
+- `changes-requested`: keep `status` as `draft`, describe the required corrections in `notes`, and preserve unresolved items in `flags`.
+- `unable-to-verify`: keep `status` as `draft` and explain the blocker in `notes`.
+
+The content builder rejects inconsistent completed review records. Drafts without a completed review record may leave these fields unset.
 
 ### type "sum"
 `items` is a list. Each item is either a single choice or a checkbox:
@@ -97,6 +113,24 @@ Information only, for example a classification too complex to calculate, or a co
   "pmid": "27654000", "doi": "...",
   "status": "current",               // current | superseded | update-pending
   "supersededBy": null,
-  "review": { "status": "draft", "pmidVerified": true, "flags": [] }
+  "review": {
+    "status": "draft",
+    "pmidVerified": true,
+    "flags": [],
+    "reviewer": null,
+    "reviewedAt": null,
+    "decision": null,
+    "notes": ""
+  }
 }
 ```
+
+Guidelines use the same review record and decision rules as scores. Confirm that the document is authoritative and current, verify its source and bibliographic identifiers, and ensure summaries are paraphrased.
+
+## Review workflow
+1. Open `#/editorial` and export the CSV worksheet. Assign entries to qualified reviewers; keep one row per entry.
+2. Review the source and each item listed in `flags`. Record `reviewer`, `reviewed_at`, a `decision` (`approved`, `changes-requested`, or `unable-to-verify`), and concise `notes`.
+3. Apply the decision and any evidence-based corrections to the source JSON. Only `approved` entries may be marked `status: "reviewed"`; the builder checks the reviewer, date, and decision are present and consistent.
+4. Rebuild and run the content tests. Keep unresolved or inaccessible-source entries as drafts; do not infer approval from a checked PMID alone.
+
+The CSV is an assignment and review worksheet, not itself the source of truth. Persist final review decisions and corrections in the JSON content files.

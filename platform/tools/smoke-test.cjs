@@ -54,7 +54,7 @@ const fetchXml = `<?xml version="1.0"?><PubmedArticleSet><PubmedArticle><Medline
     });
     await step('star', async () => { await page.click('.vh .star'); if (await page.getAttribute('.vh .star', 'aria-pressed') !== 'true') throw new Error('not starred'); });
     await step('check sum', async () => { await page.goto(base + '#/score/ich-score'); await page.check('input[type=checkbox] >> nth=0'); const v = await page.textContent('.resbar .rv b'); if (v.trim() !== '1') throw new Error(v); });
-    await step('select', async () => { await page.goto(base + '#/score/sm'); await page.click('.grade >> nth=1'); const v = await page.textContent('.resbar .rv b'); if (v.trim() !== 'II') throw new Error(v); });
+    await step('select', async () => { await page.goto(base + '#/score/ramsay'); await page.click('.grade >> nth=1'); const v = await page.textContent('.resbar .rv b'); if (v.trim() !== '2') throw new Error(v); });
     await step('formula', async () => {
       await page.goto(base + '#/score/abc2'); const ins = await page.$$('.inputs input');
       for (const [i, v] of [[0, '4'], [1, '5'], [2, '3']]) await ins[i].fill(v);
@@ -86,6 +86,12 @@ const fetchXml = `<?xml version="1.0"?><PubmedArticleSet><PubmedArticle><Medline
     await step('load more', async () => { await page.goto(base + '#/literature/search?q=x'); await page.waitForSelector('.more'); await page.click('.more'); await page.waitForFunction(() => document.querySelectorAll('.art').length >= 10); });
     await step('trials', async () => { await page.goto(base + '#/literature/trials'); await page.fill('input[name=cond]', 'subdural'); await page.click('#tf button'); await page.waitForSelector('#tl .row'); });
     await step('tools', async () => { await page.goto(base + '#/tools'); await page.waitForSelector('.tool'); await shot('tools'); });
+    await step('editorial worksheet', async () => {
+      await page.goto(base + '#/editorial'); await page.waitForSelector('#edcsv');
+      const [download] = await Promise.all([page.waitForEvent('download'), page.click('#edcsv')]);
+      const csv = fs.readFileSync(await download.path(), 'utf8');
+      if (!csv.startsWith('kind,id,title,category,status,pmid_verified,flags,references,reviewer,reviewed_at,decision,notes')) throw new Error('review worksheet columns missing');
+    });
     await step('settings it', async () => { await page.goto(base + '#/settings'); await page.click('#sl button[data-v="it"]'); await page.waitForFunction(() => document.querySelector('.nav').textContent.includes('Linee guida')); await page.click('#st button[data-v="dark"]'); await page.goto(base + '#/home'); await shot('home-it-dark'); });
     await step('no h-scroll', async () => { for (const r of ['home', 'scores', 'score/gcs', 'literature/feed', 'literature/search']) { await page.goto(base + '#/' + r); await page.waitForTimeout(150); const w = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth); if (w > 1) throw new Error(r + ' overflows by ' + w); } });
     await page.close();

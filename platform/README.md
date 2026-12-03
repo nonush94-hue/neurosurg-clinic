@@ -15,7 +15,7 @@ Open `platform/index.html` through any static server, for example GitHub Pages a
 | Validate | `js/validate.js`, `js/stats.js` | Prospective validation of any score: anonymous study codes, outcome at follow-up, AUC with 95% CI, event rate by score value, CSV export. Data stays on the device |
 | Editorial queue | `#/editorial` | Every draft and its review flags, with CSV export for the editorial board |
 
-All content is **draft pending editorial review**. Each entry lists its references with PubMed IDs that were checked against PubMed, and `review.flags` says exactly what still needs checking against the original paper.
+All content is **draft pending editorial review**. Each entry lists its references with PubMed IDs that were checked against PubMed, and `review.flags` says exactly what still needs checking against the original paper. Use `#/editorial` to export the review worksheet; record reviewer, date, decision and notes in the source JSON, and mark an entry reviewed only after checking its source and content. See `data/SCHEMA.md` for the decision rules.
 
 ## Workflow
 ```sh

@@ -10,9 +10,28 @@ const root = process.env.DATA_DIR || join(dirname(fileURLToPath(import.meta.url)
 const CATS = ['trauma', 'critical', 'outcome', 'vascular', 'oncology', 'skullbase', 'spine', 'spinetrauma', 'spineonc', 'deformity', 'hydrocephalus', 'pediatric', 'functional', 'epilepsy', 'peripheral', 'imaging'];
 const KINDS = ['score', 'classification', 'grading', 'scale', 'criteria', 'formula'];
 const TYPES = ['sum', 'select', 'formula', 'reference'];
+const REVIEW_DECISIONS = ['approved', 'changes-requested', 'unable-to-verify'];
 const errors = [], warnings = [];
 const err = (id, m) => errors.push(`${id}: ${m}`);
 const warn = (id, m) => warnings.push(`${id}: ${m}`);
+const validateReview = (item, id) => {
+  if (!item.review) item.review = { status: 'draft', pmidVerified: false, flags: [] };
+  const review = item.review;
+  if (!['draft', 'reviewed'].includes(review.status)) err(id, 'review.status must be draft or reviewed');
+  if (review.decision != null && !REVIEW_DECISIONS.includes(review.decision)) err(id, 'invalid review.decision');
+  const hasRecord = review.reviewer != null || review.reviewedAt != null || review.decision != null;
+  if (hasRecord) {
+    if (typeof review.reviewer !== 'string' || !review.reviewer.trim()) err(id, 'review.reviewer is required for a review decision');
+    if (typeof review.reviewedAt !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(review.reviewedAt) ||
+      Number.isNaN(Date.parse(review.reviewedAt)) || new Date(`${review.reviewedAt}T00:00:00Z`).toISOString().slice(0, 10) !== review.reviewedAt) {
+      err(id, 'review.reviewedAt must be a valid YYYY-MM-DD date');
+    }
+    if (!review.decision) err(id, 'review.decision is required with reviewer and reviewedAt');
+  }
+  if (review.status === 'reviewed' && review.decision !== 'approved') err(id, 'reviewed entries require an approved decision');
+  if (review.decision === 'approved' && review.status !== 'reviewed') err(id, 'approved entries must have review.status reviewed');
+  if (review.notes != null && typeof review.notes !== 'string') err(id, 'review.notes must be a string');
+};
 
 const scores = [];
 const dir = join(root, 'scores');
@@ -86,7 +105,7 @@ for (const s of scores) {
   }
   if (NOMINAL.has(s.id)) s.ordinal = false;
   if (['bilsky-escc', 'cognard'].includes(s.id)) s.ordinal = true; // ordered scales with non-numeric labels, listed least to most severe
-  if (!s.review) s.review = { status: 'draft', pmidVerified: false, flags: [] };
+  validateReview(s, id);
   for (const b of s.interpretation || []) for (const k of ['min', 'max']) if (b[k] != null && typeof b[k] !== 'number') err(id, `interpretation ${k} must be a number`);
   for (const inp of s.inputs || []) for (const k of ['min', 'max']) if (inp[k] != null && typeof inp[k] !== 'number') err(id, `input ${inp.id} ${k} must be a number`);
   delete s._file; delete s._range;
@@ -99,6 +118,7 @@ if (existsSync(gf)) {
   const gs = new Set();
   for (const g of guidelines) {
     const id = 'guideline ' + (g.id || '?');
+    validateReview(g, id);
     if (!/^[a-z0-9-]+$/.test(g.id || '')) err(id, 'bad id');
     if (gs.has(g.id)) err(id, 'duplicate id'); gs.add(g.id);
     if (!g.title || !g.org || !Number.isInteger(g.year)) err(id, 'missing title/org or non-integer year');

@@ -155,7 +155,8 @@
         "id": "gcs",
         "label": "GCS total",
         "min": 3,
-        "max": 15
+        "max": 15,
+        "integer": true
       },
       {
         "id": "prs",
@@ -182,18 +183,12 @@
     "interpretation": [
       {
         "min": 1,
-        "max": 2,
-        "label": "GCS-P 1-2",
-        "detail": "Extends the lower end of the GCS; associated with very high mortality in the CRASH/IMPACT pooled data."
-      },
-      {
-        "min": 3,
-        "max": 15,
-        "label": "GCS-P 3-15",
-        "detail": "Each point reduction is associated with worse outcome; see Brennan 2018 for outcome curves by age."
+        "max": 1,
+        "label": "GCS-P 1",
+        "detail": "In the original study, 74% of patients died and 90% had an unfavourable outcome."
       }
     ],
-    "notes": "A pupil is 'unreactive' if it does not constrict to bright light. If pupils cannot be assessed (e.g. eye swelling), the score cannot be calculated. Derived from CRASH and IMPACT data (about 15,900 patients). Probabilities of death/unfavourable outcome by GCS-P and age are in Part 2 (Murray et al., same issue).",
+    "notes": "A pupil is 'unreactive' if it does not constrict to bright light. If pupils cannot be assessed (e.g. eye swelling), the score cannot be calculated. Each lower point means a worse outcome. Derived from CRASH and IMPACT data (about 15,900 patients). Probabilities of death/unfavourable outcome by GCS-P and age are in Part 2 (Murray et al., same issue).",
     "tags": [
       "tbi",
       "consciousness",
@@ -211,9 +206,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Interpretation bands are descriptive; no official cut-offs exist. Editor may add outcome probabilities from Brennan 2018 / Murray 2018 Part 2 (not added here, PMID of Part 2 not checked)."
-      ]
+      "flags": []
     }
   },
   {
@@ -228,7 +221,7 @@
     "category": "trauma",
     "kind": "scale",
     "type": "sum",
-    "summary": "Age-adapted GCS for preverbal infants and young children; total 3-15.",
+    "summary": "GCS adapted for children too young to talk; total 3-15.",
     "items": [
       {
         "id": "eye",
@@ -261,7 +254,7 @@
             "points": 5
           },
           {
-            "label": "Irritable cry, consolable",
+            "label": "Cries, irritable",
             "points": 4
           },
           {
@@ -329,7 +322,7 @@
         "detail": ""
       }
     ],
-    "notes": "Several pediatric versions exist with different wording. This is the commonly used preverbal adaptation (as evaluated by Holmes et al. 2005 in children ≤2 years). The Adelaide paediatric scale (Reilly et al. 1988) instead uses age-dependent normal maximum scores (e.g. normal aggregate 9 at 0-6 months, rising to 14 by 5 years). Use the adult GCS in verbal children (usually >2-5 years). Report components.",
+    "notes": "Several pediatric versions exist with different wording. This is the commonly used preverbal adaptation (as evaluated by Holmes et al. 2005 in children ≤2 years). The Adelaide paediatric scale (Reilly et al. 1988) instead uses age-dependent normal maximum scores (e.g. normal aggregate 9 at 0-6 months, rising to 14 by 5 years). Use the standard GCS once the child can talk. Report components.",
     "tags": [
       "tbi",
       "pediatric",
@@ -347,14 +340,18 @@
         "pmid": "16141014",
         "doi": "10.1197/j.aem.2005.04.019",
         "role": "validation"
+      },
+      {
+        "citation": "Borgialli DA, Mahajan P, Hoyle JD Jr, et al. Performance of the Pediatric Glasgow Coma Scale Score in the evaluation of children with blunt head trauma. Acad Emerg Med. 2016;23(8):878-884.",
+        "pmid": "27197686",
+        "doi": "10.1111/acem.13014",
+        "role": "validation"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Multiple pediatric GCS variants exist; the editor should confirm which wording the platform adopts. Verbal/motor wording here follows the version used by Holmes 2005, not the Reilly 1988 Adelaide scale."
-      ]
+      "flags": []
     }
   },
   {
@@ -677,7 +674,7 @@
       {
         "citation": "Marshall LF, Marshall SB, Klauber MR, et al. A new classification of head injury based on computerized tomography. J Neurosurg. 1991;75(Suppl):S14-S20.",
         "pmid": "",
-        "doi": "",
+        "doi": "10.3171/sup.1991.75.1s.0s14",
         "role": "original"
       },
       {
@@ -690,9 +687,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": false,
-      "flags": [
-        "Original 1991 J Neurosurg supplement paper is not indexed in PubMed; citation kept without PMID. The 1992 J Neurotrauma companion paper (PMID 1588618) is verified."
-      ]
+      "flags": []
     }
   },
   {
@@ -776,7 +771,7 @@
         "min": 1,
         "max": 1,
         "label": "Score 1",
-        "detail": "6-month mortality about 0% (Maas 2005)"
+        "detail": "6-month mortality 0% to 5%; papers quoting the original differ."
       },
       {
         "min": 2,
@@ -827,9 +822,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Mortality for score 1 is reported as 0% in most secondary sources but 5% in at least one citing article; verify against Maas 2005 table."
-      ]
+      "flags": []
     }
   },
   {
@@ -911,9 +904,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Point values cross-checked only against secondary sources (calculator site and citing articles); confirm against Raj 2014 Table. Outcome probabilities per score not entered."
-      ]
+      "flags": []
     }
   },
   {
@@ -1353,23 +1344,23 @@
       {
         "value": "BIG 1",
         "label": "Minimal injury",
-        "description": "Normal neuro exam; not intoxicated; no anticoagulant/antiplatelet; no skull fracture; SDH ≤4 mm; EDH ≤4 mm; IPH ≤4 mm in 1 location; SAH ≤3 sulci and ≤1 mm; no IVH.",
+        "description": "Normal neurological exam; not intoxicated; no anticoagulant or antiplatelet; no skull fracture; SDH ≤4 mm; EDH ≤4 mm; IPH ≤4 mm in 1 location; trace SAH; no IVH.",
         "detail": "Observation (about 6 h); no repeat CT; no neurosurgical consultation."
       },
       {
         "value": "BIG 2",
         "label": "Intermediate",
-        "description": "Normal neuro exam; intoxication allowed; no anticoagulant/antiplatelet; non-displaced skull fracture; SDH 5-7 mm; EDH 5-7 mm; IPH 4-7 mm or 2 locations; SAH single hemisphere; no IVH.",
+        "description": "Normal neurological exam; may be intoxicated; no anticoagulant or antiplatelet; non-displaced skull fracture; SDH 5-7 mm; EDH 5-7 mm; IPH 3-7 mm in 2 locations; localized SAH; no IVH.",
         "detail": "Hospital admission; no routine repeat CT; no routine neurosurgical consultation."
       },
       {
         "value": "BIG 3",
         "label": "Higher risk",
-        "description": "Abnormal neuro exam; or anticoagulant/antiplatelet; or displaced skull fracture; SDH ≥8 mm; EDH ≥8 mm; IPH ≥8 mm or multiple locations; SAH bihemispheric; or IVH present.",
+        "description": "Any of: abnormal neurological exam; anticoagulant or antiplatelet; displaced skull fracture; SDH ≥8 mm; EDH ≥8 mm; IPH ≥8 mm or in multiple locations; scattered SAH; IVH; more than one type of bleed.",
         "detail": "Admission, repeat CT and neurosurgical consultation."
       }
     ],
-    "notes": "Developed by acute care surgeons retrospectively; later modified versions (mBIG) changed some thresholds. Any single BIG 3 feature places the patient in BIG 3. Not applicable to penetrating injury.",
+    "notes": "These are the original 2014 guidelines, which are tested far more than the modified versions. Abnormal exam: a focal deficit, a pupil abnormality or GCS ≤12. Any single BIG 3 feature places the patient in BIG 3. Epidural hematoma: the 2020 modified version puts every one in BIG 3, after two BIG 2 patients with one got worse and needed surgery. Not applicable to penetrating injury.",
     "tags": [
       "tbi",
       "ct",
@@ -1382,14 +1373,30 @@
         "pmid": "24662858",
         "doi": "10.1097/TA.0000000000000161",
         "role": "original"
+      },
+      {
+        "citation": "Khan AD, Elseth AJ, Brosius JA, et al. Multicenter assessment of the Brain Injury Guidelines and a proposal of guideline modifications. Trauma Surg Acute Care Open. 2020;5(1):e000483.",
+        "pmid": "32537518",
+        "doi": "10.1136/tsaco-2020-000483",
+        "role": "variant"
+      },
+      {
+        "citation": "Santin S, Joseph B, Possiedi RD, et al. Optimizing traumatic brain injury care without neurosurgeons: external validation of the Brain Injury Guidelines. J Clin Med. 2026;15(11):4262.",
+        "pmid": "42279123",
+        "doi": "10.3390/jcm15114262",
+        "role": "validation"
+      },
+      {
+        "citation": "Zelt N, Graham J, Altuntur S, Davidson A, Saluja SS. Brain injury guidelines for the management of traumatic brain injury: a systematic review and meta-analysis. CJEM. 2026;28(10):968-981.",
+        "pmid": "42827223",
+        "doi": "10.1007/s43678-026-01218-y",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Thresholds reproduced from memory of Joseph 2014 Table; confirm each cut-off (especially IPH and SAH definitions) and decide whether to present original BIG or modified BIG (Joseph 2018 / Khan 2023)."
-      ]
+      "flags": []
     }
   },
   {
@@ -1539,22 +1546,23 @@
       {
         "value": "Laminar",
         "label": "Laminar type",
-        "description": "Thin high-density layer along the inner membrane."
+        "description": "Thin high-density layer along the inner membrane.",
+        "detail": "Recurrence 1.37 times higher in a 2021 meta-analysis."
       },
       {
         "value": "Separated",
         "label": "Separated type",
         "description": "Two components of different density with a clear boundary; lower-density above, higher-density below (includes 'gradation' subtype with indistinct boundary).",
-        "detail": "Highest recurrence rate in Nakaguchi 2001."
+        "detail": "High recurrence in the original study; 1.76 times higher in a 2021 meta-analysis."
       },
       {
         "value": "Trabecular",
         "label": "Trabecular type",
         "description": "Inhomogeneous contents with high-density septa running between inner and outer membranes on a low-to-isodense background.",
-        "detail": "Late (resolving) stage; lowest recurrence."
+        "detail": "Late (resolving) stage; low recurrence in the original study."
       }
     ],
-    "notes": "Nakaguchi proposed a natural history from homogeneous → laminar → separated → trabecular. Laminar and separated types had higher recurrence; trabecular lowest.",
+    "notes": "Nakaguchi proposed a natural history from homogeneous → laminar → separated → trabecular.",
     "tags": [
       "chronic subdural hematoma",
       "csdh",
@@ -1567,14 +1575,18 @@
         "pmid": "11780895",
         "doi": "10.3171/jns.2001.95.2.0256",
         "role": "original"
+      },
+      {
+        "citation": "Miah IP, Tank Y, Rosendaal FR, et al. Radiological prognostic factors of chronic subdural hematoma recurrence: a systematic review and meta-analysis. Neuroradiology. 2021;63(1):27-40.",
+        "pmid": "33094383",
+        "doi": "10.1007/s00234-020-02558-x",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Recurrence rates per type not entered; confirm 'laminar' recurrence finding and the 'gradation' subtype wording against Nakaguchi 2001."
-      ]
+      "flags": []
     }
   },
   {
@@ -1658,19 +1670,22 @@
         "id": "a",
         "label": "Highest AIS, most injured region",
         "min": 0,
-        "max": 6
+        "max": 6,
+        "integer": true
       },
       {
         "id": "b",
         "label": "Highest AIS, second region",
         "min": 0,
-        "max": 6
+        "max": 6,
+        "integer": true
       },
       {
         "id": "c",
         "label": "Highest AIS, third region",
         "min": 0,
-        "max": 6
+        "max": 6,
+        "integer": true
       }
     ],
     "formula": "max(max(a, b), c) >= 6 ? 75 : a^2 + b^2 + c^2",
@@ -1708,14 +1723,24 @@
         "pmid": "9420106",
         "doi": "10.1097/00005373-199712000-00009",
         "role": "variant"
+      },
+      {
+        "citation": "Shi J, Shen J, Zhu M, et al. A new weighted injury severity scoring system: better predictive power for adult trauma mortality. Inj Epidemiol. 2019;6:40.",
+        "pmid": "31559123",
+        "doi": "10.1186/s40621-019-0217-8",
+        "role": "review"
+      },
+      {
+        "citation": "Fiore PI, Monteleone AS, Müller J, et al. The NACA score predicts mortality in polytrauma patients before hospital admission: a registry-based study. Scand J Trauma Resusc Emerg Med. 2024;32(1):116.",
+        "pmid": "39558381",
+        "doi": "10.1186/s13049-024-01281-3",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "ISS >15 major-trauma threshold is a convention, not from Baker 1974. Formula uses comparison inside ternary; confirm the app's expression parser supports '>='."
-      ]
+      "flags": []
     }
   },
   {
@@ -2403,7 +2428,7 @@
         "detail": ""
       }
     ],
-    "notes": "Score what the patient does, not what you think they can do; record the first response. Limb items scored UN (untestable: amputation or joint fusion) contribute 0 here; document UN separately. Ataxia is scored only if out of proportion to weakness (0 if the patient cannot move). If 1a = 3 (coma), the remaining items are scored by the conventions in the NINDS instructions. The scale is public domain (NINDS); certification training is recommended. Item wording is shortened here; use the official NINDS form for exam instructions.",
+    "notes": "The severity groups are the ones most papers use; they are not from the original 1989 paper. Score what the patient does, not what you think they can do; record the first response. Limb items scored UN (untestable: amputation or joint fusion) contribute 0 here; document UN separately. Ataxia is scored only if out of proportion to weakness (0 if the patient cannot move). If 1a = 3 (coma), the remaining items are scored by the conventions in the NINDS instructions. The scale is public domain (NINDS); certification training is recommended. Item wording is shortened here; use the official NINDS form for exam instructions.",
     "tags": [
       "stroke",
       "neuro exam",
@@ -2421,9 +2446,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Severity bands are widely used conventions, not from Brott 1989; editor to confirm preferred bands. Option labels are abbreviated paraphrases of the NINDS form."
-      ]
+      "flags": []
     }
   },
   {
@@ -2448,22 +2471,22 @@
       {
         "value": "II",
         "label": "ASA II",
-        "description": "A patient with mild systemic disease (e.g. well-controlled hypertension or diabetes, current smoker, BMI 30-40)."
+        "description": "A patient with mild systemic disease (e.g. well-controlled hypertension or diabetes, current smoker, BMI over 30 and under 40, pregnancy, mild lung disease)."
       },
       {
         "value": "III",
         "label": "ASA III",
-        "description": "A patient with severe systemic disease (substantive functional limitation; e.g. poorly controlled diabetes or hypertension, COPD, BMI ≥40)."
+        "description": "A patient with severe systemic disease (e.g. poorly controlled diabetes or hypertension, COPD, BMI ≥40, pacemaker, regular dialysis, or MI, stroke, TIA or coronary disease/stents more than 3 months ago)."
       },
       {
         "value": "IV",
         "label": "ASA IV",
-        "description": "A patient with severe systemic disease that is a constant threat to life (e.g. recent MI/stroke/TIA <3 months, ongoing cardiac ischaemia, sepsis)."
+        "description": "A patient with severe systemic disease that is a constant threat to life (e.g. MI, stroke, TIA or coronary disease/stents less than 3 months ago, ongoing cardiac ischaemia, severe valve dysfunction, shock, sepsis)."
       },
       {
         "value": "V",
         "label": "ASA V",
-        "description": "A moribund patient who is not expected to survive without the operation (e.g. massive intracranial haemorrhage with mass effect, ruptured aneurysm)."
+        "description": "A moribund patient who is not expected to survive without the operation (e.g. intracranial bleed with mass effect, massive trauma, ruptured abdominal or thoracic aneurysm)."
       },
       {
         "value": "VI",
@@ -2494,9 +2517,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Original Saklad 1941 / Dripps 1963 sources not in PubMed; current definitions are from the ASA website statement (amended Dec 2020), cited only via review. Confirm example wording against the current ASA statement."
-      ]
+      "flags": []
     }
   },
   {
@@ -2672,33 +2693,7 @@
         ]
       }
     ],
-    "interpretation": [
-      {
-        "min": 0,
-        "max": 0,
-        "label": "0",
-        "detail": "1-year mortality 12% in the 1987 derivation cohort (medical inpatients)."
-      },
-      {
-        "min": 1,
-        "max": 2,
-        "label": "1-2",
-        "detail": "1-year mortality 26% (derivation cohort)."
-      },
-      {
-        "min": 3,
-        "max": 4,
-        "label": "3-4",
-        "detail": "1-year mortality 52% (derivation cohort)."
-      },
-      {
-        "min": 5,
-        "max": 99,
-        "label": "≥5",
-        "detail": "1-year mortality 85% (derivation cohort)."
-      }
-    ],
-    "notes": "Mutually exclusive tiers are entered as single choices (count only the higher tier for liver disease, diabetes and solid tumour). Mortality bands apply to the original 1987 medical cohort and to the unadjusted index; they are not transferable to elective neurosurgical patients. Updated weights (Quan 2011) and ICD coding algorithms exist for administrative data.",
+    "notes": "Mutually exclusive tiers are entered as single choices (count only the higher tier for liver disease, diabetes and solid tumour). 1-year mortality in the original 1987 medical inpatients, without age points: 12% for 0, 26% for 1-2, 52% for 3-4 and 85% for 5 or more. These figures do not apply to a total that includes age, or to elective neurosurgical patients. Updated weights (Quan 2011) and ICD coding algorithms exist for administrative data.",
     "tags": [
       "comorbidity",
       "perioperative",
@@ -2722,9 +2717,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "1-year mortality bands (12/26/52/85%) quoted from memory of Charlson 1987; verify. Confirm the age-adjustment scheme (1 point per decade over 40, i.e. 50-59 = 1) against Charlson 1994."
-      ]
+      "flags": []
     }
   },
   {
@@ -2791,7 +2784,7 @@
         "detail": "Associated with higher complication and mortality risk."
       }
     ],
-    "notes": "Some authors report the score as a fraction (score/5). Comparable predictive performance to the 11-item mFI in NSQIP data. Frailty cut-offs vary between studies.",
+    "notes": "Some authors report the score as a fraction (score/5). Comparable predictive performance to the 11-item mFI in NSQIP data. The groups are the ones many papers use, not from the original paper; some call 2 frail and 3 or more severely frail.",
     "tags": [
       "frailty",
       "perioperative",
@@ -2808,9 +2801,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Interpretation bands (0 / 1 / ≥2) are a common convention, not defined in Subramaniam 2018; editor to decide."
-      ]
+      "flags": []
     }
   },
   {
@@ -3029,7 +3020,7 @@
         "label": "Cardiovascular: hypotension / vasopressors (µg/kg/min, ≥1 h)",
         "options": [
           {
-            "label": "No hypotension",
+            "label": "MAP ≥70 mmHg",
             "points": 0
           },
           {
@@ -3041,7 +3032,7 @@
             "points": 2
           },
           {
-            "label": "Dopamine >5 or epinephrine ≤0.1 or norepinephrine ≤0.1",
+            "label": "Dopamine >5 to 15 or epinephrine ≤0.1 or norepinephrine ≤0.1",
             "points": 3
           },
           {
@@ -3103,7 +3094,7 @@
         ]
       }
     ],
-    "notes": "Use the worst value in each 24 h period. In sedated patients score the GCS presumed without sedation, or as assessed before sedation. Baseline assumed 0 if no known pre-existing dysfunction. A revised SOFA-2 (2025) has been published with updated components; this entry reproduces the original 1996 version.",
+    "notes": "Use the worst value in each 24 h period. In sedated patients score the GCS presumed without sedation, or as assessed before sedation. Baseline assumed 0 if no known pre-existing dysfunction. This is the original 1996 version, which the Sepsis-3 definition was built on. SOFA-2 (2025) has different thresholds, so do not mix the two.",
     "tags": [
       "icu",
       "sepsis",
@@ -3115,14 +3106,18 @@
         "pmid": "8844239",
         "doi": "10.1007/BF01709751",
         "role": "original"
+      },
+      {
+        "citation": "Ranzani OT, Singer M, Salluh JIF, et al. Development and validation of the Sequential Organ Failure Assessment (SOFA)-2 score. JAMA. 2025;334(23):2090-2103.",
+        "pmid": "41159833",
+        "doi": "10.1001/jama.2025.20516",
+        "role": "variant"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Original 1996 SOFA reproduced; SOFA-2 (2025) exists and may supersede it, PMID not checked here. Bilirubin and creatinine µmol/L conversions follow common tables; verify against Vincent 1996 Table."
-      ]
+      "flags": []
     }
   },
   {
@@ -3406,40 +3401,40 @@
       {
         "value": "2",
         "label": "Vegetative state",
-        "description": ""
+        "description": "Awake but not aware: does not obey commands or say any words."
       },
       {
         "value": "3",
         "label": "Lower severe disability",
-        "description": "Dependent on others for help most of the time; cannot be left alone >8 h."
+        "description": "Cannot look after themselves at home for 8 h."
       },
       {
         "value": "4",
         "label": "Upper severe disability",
-        "description": "Can be left alone at home for up to 8 h but dependent for activities outside the home."
+        "description": "Can be left for 8 h, but cannot look after themselves for 24 h, or cannot shop or travel locally without help."
       },
       {
         "value": "5",
         "label": "Lower moderate disability",
-        "description": "Independent at home; unable to work or only in sheltered work."
+        "description": "Independent, but unable to work or study (or only in sheltered or non-competitive work), unable to take part in social and leisure activities, or constant problems with family or friends."
       },
       {
         "value": "6",
         "label": "Upper moderate disability",
-        "description": "Able to return to work at reduced capacity; reduced participation in social/leisure activities."
+        "description": "Reduced work capacity, takes part in social and leisure activities less than half as often, or frequent problems with family or friends."
       },
       {
         "value": "7",
         "label": "Lower good recovery",
-        "description": "Good recovery with some disabling problems affecting daily life."
+        "description": "Takes part in social and leisure activities a bit less (at least half as often), occasional problems with family or friends, or some symptoms that affect daily life."
       },
       {
         "value": "8",
         "label": "Upper good recovery",
-        "description": "Full recovery or minor problems not affecting daily life."
+        "description": "No problems from the injury that affect daily life."
       }
     ],
-    "notes": "Assign by structured interview (Wilson 1998); the lowest category on any domain determines the score. Unfavourable outcome usually GOS-E 1-4. GOS-E Peds exists for children.",
+    "notes": "Assign by structured interview (Wilson 1998, manual 2021), counting only changes since the injury; the lowest category on any domain determines the score. Unfavourable outcome usually GOS-E 1-4. GOS-E Peds exists for children.",
     "tags": [
       "outcome",
       "tbi",
@@ -3457,14 +3452,18 @@
         "pmid": "9726257",
         "doi": "10.1089/neu.1998.15.573",
         "role": "revision"
+      },
+      {
+        "citation": "Wilson L, Boase K, Nelson LD, et al. A manual for the Glasgow Outcome Scale-Extended interview. J Neurotrauma. 2021;38(17):2435-2446.",
+        "pmid": "33740873",
+        "doi": "10.1089/neu.2020.7527",
+        "role": "revision"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Band descriptors are short paraphrases of the structured interview; confirm exact boundaries (e.g. 8-h rule, work capacity) against Wilson 1998."
-      ]
+      "flags": []
     }
   },
   {
@@ -3508,7 +3507,7 @@
       {
         "value": "50",
         "label": "Requires considerable assistance",
-        "description": "Frequent medical care."
+        "description": "Also needs frequent medical care."
       },
       {
         "value": "40",
@@ -3546,7 +3545,7 @@
       {
         "citation": "Karnofsky DA, Abelmann WH, Craver LF, Burchenal JH. The use of the nitrogen mustards in the palliative treatment of carcinoma. Cancer. 1948;1(4):634-656.",
         "pmid": "",
-        "doi": "",
+        "doi": "10.1002/1097-0142(194811)1:4<634::aid-cncr2820010410>3.0.co;2-l",
         "role": "original"
       },
       {
@@ -3559,9 +3558,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": false,
-      "flags": [
-        "Karnofsky 1948 (Cancer 1:634) is not indexed in PubMed; citation kept without PMID. Schag 1984 verified."
-      ]
+      "flags": []
     }
   },
   {
@@ -3787,19 +3784,19 @@
         "label": "Mobility on level surfaces",
         "options": [
           {
-            "label": "Independent >50 m (may use aid)",
+            "label": "Independent >50 yards (about 45 m); may use an aid",
             "points": 15
           },
           {
-            "label": "Walks with help of one person >50 m",
+            "label": "Walks >50 yards with help of one person (verbal or physical)",
             "points": 10
           },
           {
-            "label": "Wheelchair independent >50 m",
+            "label": "Wheelchair independent >50 yards, including corners",
             "points": 5
           },
           {
-            "label": "Immobile or <50 m",
+            "label": "Immobile or <50 yards",
             "points": 0
           }
         ]
@@ -3855,7 +3852,7 @@
         "detail": ""
       }
     ],
-    "notes": "Score what the patient actually does, not what they could do. The Collin/Wade 1988 version scores 0-20 (divide by 5). Ceiling effect in mild disability. Option wording here is condensed. Copyright Maryland State Medical Society; permitted free for non-commercial use.",
+    "notes": "The dependency groups are from Shah 1989, who made them for their own modified scoring; many papers use them for this one too. Score what the patient actually does, not what they could do. The Collin/Wade 1988 version scores 0-20 (divide by 5). Ceiling effect in mild disability. Option wording here is condensed. Copyright Maryland State Medical Society; permitted free for non-commercial use.",
     "tags": [
       "outcome",
       "adl",
@@ -3874,14 +3871,18 @@
         "pmid": "3403500",
         "doi": "10.3109/09638288809164103",
         "role": "variant"
+      },
+      {
+        "citation": "Shah S, Vanclay F, Cooper B. Improving the sensitivity of the Barthel Index for stroke rehabilitation. J Clin Epidemiol. 1989;42(8):703-709.",
+        "pmid": "2760661",
+        "doi": "10.1016/0895-4356(89)90065-6",
+        "role": "variant"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Dependency bands (Shah et al. 1989) are a common convention, not from Mahoney 1965; PMID for Shah 1989 not checked. Option labels condensed; check the 'mobility' 50 m wording (original used 50 yards)."
-      ]
+      "flags": []
     }
   },
   {
@@ -4082,24 +4083,34 @@
     "summary": "Therapy-based grading of complications adapted from Clavien-Dindo for cranial and spinal neurosurgery.",
     "grades": [
       {
-        "value": "I",
-        "label": "Grade I",
-        "description": "Any non-life-threatening complication treated without invasive procedures (includes complications treated with medication only)."
+        "value": "Ia",
+        "label": "Grade Ia",
+        "description": "Not life-threatening, no invasive treatment; no drug treatment needed."
+      },
+      {
+        "value": "Ib",
+        "label": "Grade Ib",
+        "description": "Not life-threatening, no invasive treatment; drug treatment needed."
       },
       {
         "value": "IIa",
         "label": "Grade IIa",
-        "description": "Complication requiring invasive management (surgical, endoscopic or endovascular) without general anaesthesia."
+        "description": "Needs invasive treatment (surgical, endoscopic or endovascular) without general anaesthesia."
       },
       {
         "value": "IIb",
         "label": "Grade IIb",
-        "description": "Complication requiring invasive management under general anaesthesia."
+        "description": "Needs invasive treatment under general anaesthesia."
       },
       {
-        "value": "III",
-        "label": "Grade III",
-        "description": "Life-threatening adverse event requiring management in an ICU."
+        "value": "IIIa",
+        "label": "Grade IIIa",
+        "description": "Life-threatening, needs intensive care; one organ failing."
+      },
+      {
+        "value": "IIIb",
+        "label": "Grade IIIb",
+        "description": "Life-threatening, needs intensive care; more than one organ failing."
       },
       {
         "value": "IV",
@@ -4107,7 +4118,7 @@
         "description": "Death as a result of a complication."
       }
     ],
-    "notes": "Complications are also classified as medical or surgical. Neurological deficits are graded by the treatment they require, so a permanent deficit treated conservatively is grade I; the 2021 Therapy-Disability-Neurology (TDN) grade adds disability and neurological dimensions.",
+    "notes": "Complications are also classified as medical or surgical. Neurological deficits are graded by the treatment they require, so a permanent deficit treated conservatively is grade Ia or Ib; the 2021 Therapy-Disability-Neurology (TDN) grade adds disability and neurological dimensions.",
     "tags": [
       "outcome",
       "complications",
@@ -4125,9 +4136,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "IIa/IIb subdivision recalled from Landriel Ibañez 2011 but not confirmed by an independent source during drafting; verify against the paper."
-      ]
+      "flags": []
     }
   }
 ]

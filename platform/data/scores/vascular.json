@@ -14,9 +14,19 @@
     "summary": "Clinical grading of aneurysmal subarachnoid haemorrhage on admission, originally to estimate surgical risk and guide timing of surgery.",
     "grades": [
       {
+        "value": "0",
+        "label": "Unruptured aneurysm (Hunt and Kosnik, 1974)",
+        "description": "Unruptured aneurysm."
+      },
+      {
         "value": "I",
         "label": "Asymptomatic or minimal headache",
         "description": "Asymptomatic, or minimal headache and slight nuchal rigidity."
+      },
+      {
+        "value": "Ia",
+        "label": "Fixed deficit only (Hunt and Kosnik, 1974)",
+        "description": "No acute meningeal or brain reaction, but a fixed neurological deficit."
       },
       {
         "value": "II",
@@ -39,7 +49,7 @@
         "description": "Deep coma, decerebrate rigidity, moribund appearance."
       }
     ],
-    "notes": "In the original scheme, serious systemic disease (e.g. hypertension, diabetes, severe arteriosclerosis, chronic pulmonary disease) or severe vasospasm on angiography moves the patient to the next less favourable grade. Hunt and Kosnik (1974) added grade 0 (unruptured aneurysm) and grade Ia (no acute meningeal or brain reaction but fixed neurological deficit). Interobserver agreement is moderate for the middle grades; WFNS (GCS based) is often preferred for research.",
+    "notes": "In the original scheme, serious systemic disease (e.g. hypertension, diabetes, severe arteriosclerosis, chronic pulmonary disease) or severe vasospasm on angiography moves the patient to the next less favourable grade. Grades 0 and Ia were added by Hunt and Kosnik in 1974. Interobserver agreement is moderate for the middle grades; WFNS (GCS based) is often preferred for research.",
     "tags": [
       "sah",
       "aneurysm",
@@ -62,10 +72,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Check exact original wording of grade descriptors against Hunt & Hess 1968 (full text not reviewed).",
-        "Historic mortality by grade (often quoted as I 11%, II 26%, III 37%, IV 71%, V 100%) intentionally omitted pending check against the original table."
-      ]
+      "flags": []
     }
   },
   {
@@ -193,9 +200,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Grades IV and V of the modified scale are assumed unchanged from original WFNS (GCS 7-12, 3-6); confirm against Sano 2016 committee report."
-      ]
+      "flags": []
     }
   },
   {
@@ -297,7 +302,7 @@
         "detail": "Crude OR 2.2 vs grades 0-1."
       }
     ],
-    "notes": "Derived from 1355 placebo-arm patients of the tirilazad trials (33% symptomatic vasospasm overall). Thick SAH means blood completely filling at least one cistern or fissure. Used in VASOGRADE.",
+    "notes": "Derived from 1355 placebo-arm patients of the tirilazad trials (33% symptomatic vasospasm overall). Used in VASOGRADE.",
     "tags": [
       "sah",
       "vasospasm",
@@ -316,7 +321,7 @@
       "status": "draft",
       "pmidVerified": true,
       "flags": [
-        "Definition of \"thick\" (completely filling >=1 cistern or fissure) taken from secondary sources; confirm in Frontera 2006 methods."
+        "Definition of \"thick\" SAH removed until it is read in the methods of Frontera 2006; secondary sources disagree."
       ]
     }
   },
@@ -376,9 +381,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Grade definitions written from memory/secondary sources; verify wording and DCI rates against Claassen 2001 Table."
-      ]
+      "flags": []
     }
   },
   {
@@ -623,7 +626,7 @@
             "points": 0
           },
           {
-            "label": "1 - Sedimentation in the posterior part",
+            "label": "1 - Sedimentation of blood",
             "points": 1
           },
           {
@@ -645,7 +648,7 @@
             "points": 0
           },
           {
-            "label": "1 - Sedimentation in the posterior part",
+            "label": "1 - Sedimentation of blood",
             "points": 1
           },
           {
@@ -667,7 +670,7 @@
             "points": 0
           },
           {
-            "label": "1 - Sedimentation in the posterior part",
+            "label": "1 - Sedimentation of blood",
             "points": 1
           },
           {
@@ -689,7 +692,7 @@
             "points": 0
           },
           {
-            "label": "1 - Sedimentation in the posterior part",
+            "label": "1 - Sedimentation of blood",
             "points": 1
           },
           {
@@ -729,9 +732,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Ventricular grade wording (\"sedimentation in the posterior part\", \"partly filled\") taken from secondary sources; confirm against Hijdra 1990."
-      ]
+      "flags": []
     }
   },
   {
@@ -791,9 +792,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Thickness bands from secondary sources; confirm boundaries (<=5, >5-10, >10-15, >15 mm) against Wilson 2012."
-      ]
+      "flags": []
     }
   },
   {
@@ -818,16 +817,16 @@
         "value": "Yellow",
         "label": "WFNS 1-3 and mFisher 3-4",
         "description": "WFNS grade 1-3 and modified Fisher 3-4.",
-        "detail": "Intermediate DCI risk."
+        "detail": "Intermediate DCI risk: odds ratio 1.31 vs Green (95% CI 0.77-2.23)."
       },
       {
         "value": "Red",
         "label": "WFNS 4-5",
         "description": "WFNS grade 4-5, any modified Fisher grade.",
-        "detail": "Highest DCI risk."
+        "detail": "Highest DCI risk: odds ratio 3.19 vs Green (95% CI 2.07-4.50)."
       }
     ],
-    "notes": "Derived from pooled trial and registry data (SAHIT investigators). Combinations not listed (e.g. WFNS 3 with mFisher 1-2) are not explicitly assigned in some reproductions; check the original figure.",
+    "notes": "Derived from pooled trial and registry data (SAHIT investigators). VASOGRADE doesn't cover WFNS 3 with modified Fisher 1-2, or WFNS 1-3 with modified Fisher 0.",
     "tags": [
       "sah",
       "dci",
@@ -844,10 +843,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Confirm how WFNS 3 with mFisher 1-2 is categorised in the original paper.",
-        "DCI odds ratios per category not included; add from original if desired."
-      ]
+      "flags": []
     }
   },
   {
@@ -923,11 +919,11 @@
             "points": 0
           },
           {
-            "label": "60-80 years",
+            "label": "60-79 years",
             "points": 1
           },
           {
-            "label": "> 80 years",
+            "label": ">= 80 years",
             "points": 2
           }
         ]
@@ -940,7 +936,7 @@
       },
       {
         "id": "rerupture",
-        "label": "Re-rupture (rebleed)",
+        "label": "Re-rupture (rebleed) within 24 hours",
         "check": true,
         "points": 1
       }
@@ -1012,9 +1008,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Per-component point values (HH I-III 0 / IV 1 / V 4; age <60 0 / 60-80 1 / >80 2) are from memory and consistent with the published 0-8 range, but were not seen in the original table; verify, including age boundary handling at exactly 60 and 80."
-      ]
+      "flags": []
     }
   },
   {
@@ -1064,24 +1058,12 @@
     "interpretation": [
       {
         "min": 0,
-        "max": 1,
-        "label": "Grade 0-1",
-        "detail": "Most favourable expected surgical outcome."
-      },
-      {
-        "min": 2,
-        "max": 3,
-        "label": "Grade 2-3",
-        "detail": "Intermediate."
-      },
-      {
-        "min": 4,
         "max": 5,
-        "label": "Grade 4-5",
-        "detail": "Least favourable expected outcome."
+        "label": "Grade out of 5",
+        "detail": "Higher grades mean a less favourable expected outcome after surgery."
       }
     ],
-    "notes": "Total points give the Ogilvy-Carter grade 0-5. The interpretation bands here are descriptive, not from the original paper.",
+    "notes": "Total points give the Ogilvy-Carter grade 0-5.",
     "tags": [
       "sah",
       "aneurysm",
@@ -1099,10 +1081,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Fifth item wording (giant posterior circulation aneurysm >=25 mm) and whether \">10 mm\" is strictly greater should be checked against Ogilvy & Carter 1998.",
-        "Outcome percentages by grade not included; interpretation bands are descriptive only."
-      ]
+      "flags": []
     }
   },
   {
@@ -1279,9 +1258,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "5-year risk by score band reproduced from memory of the PHASES chart; verify each value against Greving 2014 Figure/Table."
-      ]
+      "flags": []
     }
   },
   {
@@ -1353,8 +1330,20 @@
             "points": 4
           },
           {
-            "label": "> 80 years",
+            "label": "81-85 years",
             "points": 5
+          },
+          {
+            "label": "86-90 years",
+            "points": 6
+          },
+          {
+            "label": "91-95 years",
+            "points": 7
+          },
+          {
+            "label": "96-100 years",
+            "points": 8
           }
         ]
       },
@@ -1422,19 +1411,37 @@
         "min": 0,
         "max": 4,
         "label": "< 5",
-        "detail": "Lowest risk group: 3-year growth risk about 5%, 5-year about 8%."
+        "detail": "Growth risk 5% at 3 years, 8.4% at 5 years."
       },
       {
         "min": 5,
+        "max": 9,
+        "label": "5-9",
+        "detail": "Growth risk 7.8% at 3 years, 13% at 5 years."
+      },
+      {
+        "min": 10,
+        "max": 14,
+        "label": "10-14",
+        "detail": "Growth risk 11.7% at 3 years, 19.3% at 5 years."
+      },
+      {
+        "min": 15,
+        "max": 19,
+        "label": "15-19",
+        "detail": "Growth risk 17.5% at 3 years, 28.1% at 5 years."
+      },
+      {
+        "min": 20,
         "max": 24,
-        "label": "5-24",
-        "detail": "Intermediate groups; growth risk increases with each 5-point band (see original chart)."
+        "label": "20-24",
+        "detail": "Growth risk 25.8% at 3 years, 39.9% at 5 years."
       },
       {
         "min": 25,
-        "max": 44,
+        "max": 47,
         "label": ">= 25",
-        "detail": "Highest risk group: 3-year growth risk about 43%, 5-year about 61%."
+        "detail": "Growth risk 42.7% at 3 years, 60.8% at 5 years."
       }
     ],
     "notes": "Note the inverted item: a history of earlier SAH lowers the growth risk (0 points), no earlier SAH scores 1. Derived from 10 cohorts (1507 patients). External validation shows good calibration but modest discrimination; poor performance reported in some Finnish and Asian cohorts.",
@@ -1450,16 +1457,24 @@
         "pmid": "28363976",
         "doi": "10.1212/WNL.0000000000003865",
         "role": "original"
+      },
+      {
+        "citation": "Sanchez S, Miller JM, Samaniego EA. Clinical scales in aneurysm rupture prediction. Stroke Vasc Interv Neurol. 2024;4(1):e000625.",
+        "pmid": "41586042",
+        "doi": "10.1161/SVIN.123.000625",
+        "role": "review"
+      },
+      {
+        "citation": "Tsuji M, Ishida F, Yasuda R, et al. Comparison of ELAPSS score and computational fluid dynamics for predicting growth of small unruptured cerebral aneurysms. Neurol Med Chir (Tokyo). 2025;65(5):239-246.",
+        "pmid": "40189269",
+        "doi": "10.2176/jns-nmc.2024-0289",
+        "role": "validation"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Age ladder above 70 years (71-75 = 3, 76-80 = 4, >80 = 5) is extrapolated from \"1 point per 5 years over 60\"; only <=60/61-65/66-70 were confirmed from secondary sources. Verify against Backes 2017 chart, including the upper cap.",
-        "Intermediate risk bands (5-9, 10-14, 15-19, 20-24) not reproduced; add exact 3- and 5-year risks from the original.",
-        "Item points confirmed from a published reproduction (J Clin Med 2020;9:3339, PMC7603243), not from the original paper."
-      ]
+      "flags": []
     }
   },
   {
@@ -1683,7 +1698,7 @@
         "detail": "Spetzler-Ponce class C. High surgical risk; generally observation."
       }
     ],
-    "notes": "Eloquent areas: sensorimotor, language and visual cortex; hypothalamus and thalamus; internal capsule; brainstem; cerebellar peduncles; deep cerebellar nuclei. Deep drainage: any drainage into the deep venous system (for posterior fossa AVMs, all drainage is deep except into the straight sinus or transverse sinus directly from cerebellar hemispheric veins, per common usage). Grade VI denotes inoperable lesions and is not calculated. Size is measured on angiography.",
+    "notes": "Eloquent areas: sensorimotor, language and visual cortex; hypothalamus and thalamus; internal capsule; brainstem; cerebellar peduncles; deep cerebellar nuclei. Deep drainage: any drainage into the deep venous system (in the posterior fossa, all drainage is deep except \"cerebellar hemispheric veins that drain directly into the straight sinus or transverse sinus\"). Grade VI denotes inoperable lesions and is not calculated. Size is measured on angiography.",
     "tags": [
       "avm",
       "surgery",
@@ -1695,15 +1710,18 @@
         "pmid": "3760956",
         "doi": "10.3171/jns.1986.65.4.0476",
         "role": "original"
+      },
+      {
+        "citation": "Rodríguez-Hernández A, Kim H, Pourmohamad T, et al. Cerebellar arteriovenous malformations: anatomic subtypes, surgical results, and increased predictive accuracy of the supplementary grading system. Neurosurgery. 2012;71(6):1111-1124.",
+        "pmid": "22986595",
+        "doi": "10.1227/NEU.0b013e318271c081",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Original postoperative deficit rates by grade not included; add from Spetzler & Martin 1986 if wanted.",
-        "Posterior fossa deep-drainage convention is from secondary teaching sources; confirm wording."
-      ]
+      "flags": []
     }
   },
   {
@@ -1802,7 +1820,7 @@
         "min": 2,
         "max": 6,
         "label": "Supp-SM <= 6",
-        "detail": "Acceptable surgical risk in the derivation cohort."
+        "detail": "Low or moderate risk, with \"acceptably low surgical morbidity\" (Lawton 2010)."
       },
       {
         "min": 7,
@@ -1828,9 +1846,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Cut-off of 6 as \"acceptable risk\" is widely quoted; confirm phrasing in Lawton 2010."
-      ]
+      "flags": []
     }
   },
   {
@@ -1980,14 +1996,18 @@
         "pmid": "25657856",
         "doi": "10.4103/2152-7806.148847",
         "role": "original"
+      },
+      {
+        "citation": "Mansour MA, Malaeb RW, Mostafa HN, et al. Diagnostic and therapeutic dilemmas of asymptomatic intracranial AVMs: a case report and evidence-based review. Radiol Case Rep. 2024;19(12):6452-6459.",
+        "pmid": "39380823",
+        "doi": "10.1016/j.radcr.2024.08.154",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Point values reconstructed: consistent with published grade range I-V (single large pedicle non-eloquent = I; >=5 small pedicles eloquent = V) but the original Table 1 was not seen. Verify."
-      ]
+      "flags": []
     }
   },
   {
@@ -2000,7 +2020,7 @@
     ],
     "kind": "score",
     "type": "sum",
-    "summary": "Estimates the likelihood of haemorrhagic presentation (rupture risk) of a brain AVM from race, size, exclusively deep location, deep venous drainage and monoarterial feeding.",
+    "summary": "Estimates the likelihood of haemorrhagic presentation of a brain AVM from race, size, exclusively deep location, deep venous drainage and monoarterial feeding.",
     "items": [
       {
         "id": "race",
@@ -2054,7 +2074,7 @@
         "min": 0,
         "max": 6,
         "label": "R2eD 0-6",
-        "detail": "Higher scores indicate higher probability of rupture. External validation showed poor discrimination (C-statistic 0.60); use with caution."
+        "detail": "Probability that the AVM presented with haemorrhage rises from 16% (score 0) to 78% (score 6). This is not a yearly rupture risk. External validation showed poor discrimination (C-statistic 0.60); use with caution."
       }
     ],
     "notes": "Derived from AVMs with known presentation, assuming that features of ruptured lesions predict rupture in unruptured lesions. Does not address the higher risk of re-bleeding in previously ruptured AVMs.",
@@ -2079,10 +2099,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Point values taken from the external validation paper (PMID 35435515, Table 1), not from Feghali 2019 directly. The validation table labels drainage as \"deep venous drainage\"; derivation describes \"exclusively deep drainage\"; confirm definitions.",
-        "Original risk percentages per score not included."
-      ]
+      "flags": []
     }
   },
   {
@@ -2134,19 +2151,19 @@
         "min": 0,
         "max": 1,
         "label": "0-1",
-        "detail": "Highest likelihood of favourable outcome."
+        "detail": "Favourable outcome in 80% of patients."
       },
       {
         "min": 2,
         "max": 2,
         "label": "2",
-        "detail": "Intermediate."
+        "detail": "Favourable outcome in 70% of patients."
       },
       {
         "min": 3,
         "max": 4,
         "label": "3-4",
-        "detail": "Lowest likelihood of favourable outcome."
+        "detail": "Favourable outcome in 45% of patients."
       }
     ],
     "notes": "Derived from 1012 patients treated with Gamma Knife at the University of Virginia.",
@@ -2166,10 +2183,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Point values from memory; verify volume cut-offs (<2, 2-4, >4 cm3) against Starke 2013.",
-        "Favourable outcome rates by score not included; add from original."
-      ]
+      "flags": []
     }
   },
   {
@@ -2242,10 +2256,10 @@
         "min": 2.005,
         "max": 100,
         "label": "> 2.00",
-        "detail": "Lowest likelihood of excellent outcome (reported below 50%)."
+        "detail": "Lowest likelihood of excellent outcome."
       }
     ],
-    "notes": "The 2002 original used a three-tier location variable and prior embolisation; the 2008 modification simplified location to deep vs other and dropped embolisation. Reported outcome rates per band vary between cohorts and endpoints.",
+    "notes": "The 2002 original used a three-tier location variable and prior embolisation; the 2008 modification simplified location to deep vs other and dropped embolisation. The abstract of the 2008 paper gives 0.3 for the location term; 0.5 is used here, as tested on 293 patients by Wegner 2011. The 2008 outcome rates are left out because they belong to the formula with 0.3.",
     "tags": [
       "avm",
       "radiosurgery",
@@ -2263,15 +2277,18 @@
         "pmid": "18797353",
         "doi": "10.1227/01.NEU.0000315861.24920.92",
         "role": "modification"
+      },
+      {
+        "citation": "Wegner RE, Oysul K, Pollock BE, et al. A modified radiosurgery-based arteriovenous malformation grading scale and its correlation with outcomes. Int J Radiat Oncol Biol Phys. 2011;79(4):1147-1150.",
+        "pmid": "20605347",
+        "doi": "10.1016/j.ijrobp.2009.12.056",
+        "role": "validation"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Confirm that the 2008 modification uses location 0/1 (deep = basal ganglia, thalamus, brainstem) with coefficient 0.5; secondary sources agree but original not read.",
-        "Outcome percentages by band deliberately omitted because sources disagree."
-      ]
+      "flags": []
     }
   },
   {
@@ -2392,14 +2409,18 @@
         "pmid": "7815143",
         "doi": "10.3171/jns.1995.82.2.0166",
         "role": "original"
+      },
+      {
+        "citation": "Kang YS, Cho WS, Lee SH, et al. Role of surgery in management of intracranial dural arteriovenous fistulas. J Cerebrovasc Endovasc Neurosurg. 2023;25(2):117-131.",
+        "pmid": "36597557",
+        "doi": "10.7461/jcen.2023.E2022.10.006",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Subtype a/b (simple vs multiple fistulas) taken from secondary sources; confirm in Borden 1995."
-      ]
+      "flags": []
     }
   },
   {
@@ -2494,7 +2515,7 @@
         "detail": "Typical of familial multiple cavernomas."
       }
     ],
-    "notes": "Described in familial cavernous malformation cohorts. A type V (extralesional haemorrhage) has been proposed later by other authors. Types I and II are associated with higher (re)bleeding rates in later series.",
+    "notes": "Described in familial cavernous malformation cohorts. A type V (extralesional haemorrhage) was proposed by Nikoubashman 2015. Types I and II are associated with higher (re)bleeding rates in later series.",
     "tags": [
       "cavernoma",
       "ccm",
@@ -2506,15 +2527,24 @@
         "pmid": "8113854",
         "doi": "10.3171/jns.1994.80.3.0422",
         "role": "original"
+      },
+      {
+        "citation": "Nikoubashman O, Di Rocco F, Davagnanam I, et al. Prospective hemorrhage rates of cerebral cavernous malformations in children and adolescents based on MRI appearance. AJNR Am J Neuroradiol. 2015;36(11):2177-2183.",
+        "pmid": "26272978",
+        "doi": "10.3174/ajnr.A4427",
+        "role": "modification"
+      },
+      {
+        "citation": "Becker L, Gebauer J, Küchler J, et al. Are radiation-induced cavernomas clinically relevant findings? Results from long-term follow-up with brain magnetic resonance imaging of childhood cancer survivors. Radiol Oncol. 2021;55(3):274-283.",
+        "pmid": "34384013",
+        "doi": "10.2478/raon-2021-0032",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Signal descriptions from standard secondary reproductions; verify wording against Zabramski 1994 table.",
-        "Type V proposal (Nikoubashman 2015) mentioned without citation."
-      ]
+      "flags": []
     }
   },
   {
@@ -2632,14 +2662,18 @@
         "pmid": "5775283",
         "doi": "10.1001/archneur.1969.00480090076012",
         "role": "original"
+      },
+      {
+        "citation": "Uchiyama S, Fujimura M. Adult moyamoya disease and moyamoya syndrome: what is new? Cerebrovasc Dis Extra. 2024;14(1):86-94.",
+        "pmid": "39043157",
+        "doi": "10.1159/000540254",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Stage descriptors paraphrased from secondary reproductions; confirm against Suzuki & Takaku 1969."
-      ]
+      "flags": []
     }
   },
   {
@@ -2807,7 +2841,7 @@
       "status": "draft",
       "pmidVerified": true,
       "flags": [
-        "Per-score mortality percentages for 1-4 recalled from the original Figure; verify (0% for score 0 and 100% for 5 are confirmed in the abstract)."
+        "30-day mortality for score 4: later papers quote the original as 97% or 94%. Check in Hemphill 2001."
       ]
     }
   },
@@ -2915,21 +2949,9 @@
       },
       {
         "min": 5,
-        "max": 7,
-        "label": "5-7",
-        "detail": "Low probability of functional independence."
-      },
-      {
-        "min": 8,
-        "max": 8,
-        "label": "8",
-        "detail": "Intermediate probability."
-      },
-      {
-        "min": 9,
         "max": 10,
-        "label": "9-10",
-        "detail": "Moderate to high probability."
+        "label": "5-10",
+        "detail": "The chance of functional independence rises with the score."
       },
       {
         "min": 11,
@@ -2938,7 +2960,7 @@
         "detail": "More than 80% achieved functional independence."
       }
     ],
-    "notes": "Higher score = better prognosis (opposite direction to the ICH score). Derived from 629 patients at MGH. For primary ICH only; not for traumatic ICH, haemorrhagic transformation of infarct, or coagulopathy-associated ICH.",
+    "notes": "Higher score = better prognosis (opposite direction to the ICH score). Derived from 629 patients at MGH. For primary ICH only.",
     "tags": [
       "ich",
       "outcome",
@@ -2950,15 +2972,18 @@
         "pmid": "18556582",
         "doi": "10.1161/STROKEAHA.107.512202",
         "role": "original"
+      },
+      {
+        "citation": "Mattishent K, Kwok CS, Ashkir L, et al. Prognostic tools for early mortality in hemorrhagic stroke: systematic review and meta-analysis. J Clin Neurol. 2015;11(4):339-348.",
+        "pmid": "26256658",
+        "doi": "10.3988/jcn.2015.11.4.339",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Item point values from memory (consistent with stated 0-11 range); verify against Rost 2008 Table.",
-        "Percentages for bands 5-7, 8, 9-10 not included; add from original if desired."
-      ]
+      "flags": []
     }
   },
   {
@@ -3003,7 +3028,7 @@
     "interpretation": [
       {
         "min": 0,
-        "max": 29.99,
+        "max": 29.999999,
         "label": "< 30 mL",
         "detail": "Below the ICH score volume threshold."
       },
@@ -3014,13 +3039,19 @@
         "detail": "Counts 1 point in the ICH score (>= 30 mL)."
       },
       {
-        "min": 60.01,
-        "max": 4000,
+        "min": 60.000001,
+        "max": 500,
         "label": "> 60 mL",
         "detail": "Large haematoma; scores 0 in the FUNC volume item."
+      },
+      {
+        "min": 500.000001,
+        "max": 4000,
+        "label": "> 500 mL: these measurements can't be right",
+        "detail": "Check the three diameters and that they are in cm. The 500 mL limit is our own judgement, not from a paper."
       }
     ],
-    "notes": "For C, Kothari counted slices with haematoma area >= 75% of the largest slice as 1, 25-75% as 0.5 and < 25% as 0, then multiplied by slice thickness. Overestimates irregular, lobar and anticoagulation-associated haematomas; use planimetry for those when precision matters.",
+    "notes": "For C, Kothari counted slices with haematoma area > 75% of the largest slice as 1, 25-75% as 0.5 and < 25% as 0, then multiplied by slice thickness. Overestimates irregular, lobar and anticoagulation-associated haematomas; use planimetry for those when precision matters.",
     "tags": [
       "ich",
       "volume",
@@ -3032,14 +3063,24 @@
         "pmid": "8711791",
         "doi": "10.1161/01.str.27.8.1304",
         "role": "original"
+      },
+      {
+        "citation": "Hillal A, Ullberg T, Ramgren B, et al. Computed tomography in acute intracerebral hemorrhage: neuroimaging predictors of hematoma expansion and outcome. Insights Imaging. 2022;13(1):180.",
+        "pmid": "36417131",
+        "doi": "10.1186/s13244-022-01309-1",
+        "role": "review"
+      },
+      {
+        "citation": "Yan P, Yan L, Hu T, et al. Assessment of the accuracy of ABC/2 variations in traumatic epidural hematoma volume estimation: a retrospective study. PeerJ. 2016;4:e1921.",
+        "pmid": "27077012",
+        "doi": "10.7717/peerj.1921",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Slice-weighting rule (75%/25%) recalled from the paper; abstract only says \"approximate number of CT slices with hemorrhage multiplied by the slice thickness\". Verify."
-      ]
+      "flags": []
     }
   },
   {
@@ -3147,21 +3188,9 @@
     "interpretation": [
       {
         "min": 0,
-        "max": 4,
-        "label": "0-4",
-        "detail": "Mild IVH."
-      },
-      {
-        "min": 5,
-        "max": 8,
-        "label": "5-8",
-        "detail": "Moderate IVH."
-      },
-      {
-        "min": 9,
         "max": 12,
-        "label": "9-12",
-        "detail": "Severe IVH."
+        "label": "Total out of 12",
+        "detail": "Higher totals mean more intraventricular blood."
       }
     ],
     "notes": "The Modified Graeb Score (Morgan 2013, 0-32) scores each lateral ventricle's occipital and temporal horns and body separately, plus third and fourth ventricles, and adds points for expansion; it correlates better with IVH volume and outcome and is preferred for research.",
@@ -3183,15 +3212,18 @@
         "pmid": "23370203",
         "doi": "10.1161/STROKEAHA.112.670653",
         "role": "modification"
+      },
+      {
+        "citation": "Biburger L, Mers L, Bogdanova A, et al. Imaging scores in subarachnoid hemorrhage: performance on prediction of functional outcome, mortality, and complications. Brain Sci. 2025;16(1):28.",
+        "pmid": "41594749",
+        "doi": "10.3390/brainsci16010028",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Item wording paraphrased from secondary sources; verify against Graeb 1982.",
-        "Severity bands (0-4/5-8/9-12) are descriptive conventions, not from the original paper."
-      ]
+      "flags": []
     }
   },
   {
@@ -3449,21 +3481,15 @@
     "interpretation": [
       {
         "min": 0,
-        "max": 5,
-        "label": "0-5",
-        "detail": "Large established infarct core."
-      },
-      {
-        "min": 6,
         "max": 7,
-        "label": "6-7",
-        "detail": "Moderate early ischaemic change."
+        "label": "7 or less",
+        "detail": "Predicted dependence and symptomatic ICH after thrombolysis in the original study."
       },
       {
         "min": 8,
         "max": 10,
         "label": "8-10",
-        "detail": "Small or no early ischaemic change."
+        "detail": "Above the original cut-off."
       }
     ],
     "notes": "One point is subtracted from 10 for each region with early ischaemic change (focal swelling or parenchymal hypoattenuation). In the original study, ASPECTS <= 7 predicted dependence and symptomatic ICH after thrombolysis. Thrombectomy trials have used thresholds such as >= 6; large-core trials have included ASPECTS 3-5. M1-M3 are at the basal ganglia level, M4-M6 at the ventricular level just above.",
@@ -3478,14 +3504,18 @@
         "pmid": "10905241",
         "doi": "10.1016/s0140-6736(00)02237-6",
         "role": "original"
+      },
+      {
+        "citation": "Schröder J, Thomalla G. A critical review of Alberta Stroke Program Early CT Score for evaluation of acute stroke imaging. Front Neurol. 2016;7:245.",
+        "pmid": "28127292",
+        "doi": "10.3389/fneur.2016.00245",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Interpretation bands are descriptive conventions; the only original cut-off is <=7."
-      ]
+      "flags": []
     }
   },
   {
@@ -3618,16 +3648,16 @@
         "min": 0,
         "max": 7,
         "label": "< 8",
-        "detail": "Associated with poor functional outcome in basilar artery occlusion in the derivation study."
+        "detail": "Favourable outcome (mRS 0-3) in 4% (1 of 23) of patients with basilar artery occlusion."
       },
       {
         "min": 8,
         "max": 10,
         "label": "8-10",
-        "detail": "Limited hypoattenuation."
+        "detail": "Favourable outcome (mRS 0-3) in 52% (12 of 23) of patients with basilar artery occlusion."
       }
     ],
-    "notes": "Originally applied to CTA source images in basilar artery occlusion.",
+    "notes": "The outcome rates come from CT angiography source images in only 46 patients with basilar artery occlusion.",
     "tags": [
       "ischaemic stroke",
       "posterior circulation",
@@ -3645,9 +3675,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Prognostic cut-off (<8) recalled from Puetz 2008; verify."
-      ]
+      "flags": []
     }
   },
   {
@@ -3734,12 +3762,12 @@
       },
       {
         "value": "2a",
-        "label": "< 50% of territory",
+        "label": "Less than half of territory",
         "description": "Antegrade reperfusion of less than half of the occluded target artery ischaemic territory."
       },
       {
         "value": "2b",
-        "label": ">= 50% of territory",
+        "label": "More than half of territory",
         "description": "Antegrade reperfusion of more than half of the occluded target artery ischaemic territory.",
         "detail": "Successful reperfusion threshold (2b-3)."
       },
@@ -3749,7 +3777,7 @@
         "description": "Complete antegrade reperfusion of the occluded target artery ischaemic territory, with absence of visualised occlusion in all distal branches."
       }
     ],
-    "notes": "A TICI 2c grade (near-complete reperfusion except slow flow or a few distal cortical emboli) was proposed separately and is incorporated in eTICI.",
+    "notes": "A TICI 2c grade (near-complete reperfusion except slow flow or a few distal cortical emboli) was proposed separately (Goyal 2014) and is incorporated in eTICI.",
     "tags": [
       "ischaemic stroke",
       "thrombectomy",
@@ -3761,14 +3789,24 @@
         "pmid": "23920012",
         "doi": "10.1161/STROKEAHA.113.001972",
         "role": "original"
+      },
+      {
+        "citation": "Goyal M, Fargen KM, Turk AS, et al. 2C or not 2C: defining an improved revascularization grading scale and the need for standardization of angiography outcomes in stroke trials. J Neurointerv Surg. 2014;6(2):83-86.",
+        "pmid": "23390038",
+        "doi": "10.1136/neurintsurg-2013-010665",
+        "role": "modification"
+      },
+      {
+        "citation": "De Muynck E, Huybrechts V, Hemelsoet D, et al. CT perfusion as a selection tool for mechanical thrombectomy, a single-centre study. J Belg Soc Radiol. 2020;104(1):3.",
+        "pmid": "31998861",
+        "doi": "10.5334/jbsr.1944",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "TICI 2c mentioned without its own citation (proposed by Goyal/Almekhlafi et al.)."
-      ]
+      "flags": []
     }
   },
   {
@@ -3791,8 +3829,8 @@
       },
       {
         "value": "1",
-        "label": "Thinning of thrombus",
-        "description": "Thinning of the thrombus without any reperfusion of the downstream territory."
+        "label": "Thrombus reduction",
+        "description": "Thrombus reduction without any reperfusion of distal arteries."
       },
       {
         "value": "2a",
@@ -3820,7 +3858,7 @@
         "description": "Complete reperfusion of the territory."
       }
     ],
-    "notes": "Developed using HERMES/THRACE data; finer grades correlate stepwise with outcome. eTICI 2b50 and above corresponds to mTICI 2b-3.",
+    "notes": "Developed using HERMES data; finer grades correlate stepwise with outcome. eTICI 2b50 and above corresponds to mTICI 2b-3.",
     "tags": [
       "ischaemic stroke",
       "thrombectomy",
@@ -3832,14 +3870,18 @@
         "pmid": "30194109",
         "doi": "10.1136/neurintsurg-2018-014127",
         "role": "original"
+      },
+      {
+        "citation": "Kurmann CC, Mujanovic A, Piechowiak EI, et al. Heterogeneity of the relative benefits of TICI 2c/3 over TICI 2b50/2b67: are there patients who are less likely to benefit? Clin Neuroradiol. 2022;32(3):817-827.",
+        "pmid": "34989817",
+        "doi": "10.1007/s00062-021-01131-0",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Confirm derivation dataset statement (HERMES/THRACE) and grade 1 wording against Liebeskind 2019."
-      ]
+      "flags": []
     }
   },
   {
@@ -3870,33 +3912,33 @@
         "max": 15
       }
     ],
-    "formula": "(1 - n / d) * 100",
+    "formula": "max(0, (1 - n / d) * 100)",
     "unit": "%",
     "decimals": 0,
     "interpretation": [
       {
-        "min": -100,
-        "max": 29.99,
-        "label": "< 30%",
-        "detail": "Mild stenosis."
+        "min": 0,
+        "max": 0,
+        "label": "No stenosis by NASCET",
+        "detail": "Plaque may still be present."
       },
       {
-        "min": 30,
-        "max": 49.99,
-        "label": "30-49%",
-        "detail": "Moderate (NASCET lower stratum begins at 30%)."
+        "min": 0,
+        "max": 49.999999,
+        "label": "< 50%",
+        "detail": "In patients with symptoms: no benefit from endarterectomy."
       },
       {
         "min": 50,
-        "max": 69.99,
+        "max": 69.999999,
         "label": "50-69%",
-        "detail": "Moderate stenosis; endarterectomy benefit in symptomatic patients is smaller."
+        "detail": "In patients with symptoms: moderate benefit from endarterectomy."
       },
       {
         "min": 70,
-        "max": 99.99,
+        "max": 99.999999,
         "label": "70-99%",
-        "detail": "Severe stenosis; clear benefit of endarterectomy in symptomatic patients (NASCET 1991)."
+        "detail": "In patients with symptoms: lasting benefit from endarterectomy."
       },
       {
         "min": 100,
@@ -3905,7 +3947,7 @@
         "detail": "Not measurable by formula; endarterectomy not indicated."
       }
     ],
-    "notes": "Not valid in near-occlusion, where the distal ICA is collapsed and the ratio underestimates severity. The ECST method uses the estimated original bulb diameter as denominator and gives higher percentages for the same lesion. Duplex criteria are calibrated to NASCET-equivalent values.",
+    "notes": "Measure the normal artery well beyond the bulb, where the walls are parallel. A negative result is shown as 0%. Not valid in near-occlusion, where the distal ICA is collapsed and the ratio underestimates severity. The ECST method uses the estimated original bulb diameter as denominator and gives higher percentages for the same lesion. Duplex criteria are calibrated to NASCET-equivalent values.",
     "tags": [
       "carotid",
       "stenosis",
@@ -3917,14 +3959,24 @@
         "pmid": "1852179",
         "doi": "10.1056/NEJM199108153250701",
         "role": "original"
+      },
+      {
+        "citation": "Barnett HJM, Taylor DW, Eliasziw M, et al. Benefit of carotid endarterectomy in patients with symptomatic moderate or severe stenosis. N Engl J Med. 1998;339(20):1415-1425.",
+        "pmid": "9811916",
+        "doi": "10.1056/NEJM199811123392002",
+        "role": "validation"
+      },
+      {
+        "citation": "Saba L, Scicolone R, Johansson E, et al. Quantifying carotid stenosis: history, current applications, limitations, and potential: how imaging is changing the scenario. Life (Basel). 2024;14(1):73.",
+        "pmid": "38255688",
+        "doi": "10.3390/life14010073",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Measurement method details come from NASCET methods publications, not the cited 1991 results paper; consider adding the NASCET methods reference."
-      ]
+      "flags": []
     }
   },
   {
@@ -3979,7 +4031,7 @@
         "detail": "Severe vasospasm."
       }
     ],
-    "notes": "Interpret together with absolute MCA velocity (e.g. > 120 cm/s raised, > 200 cm/s severe). For the basilar artery, the Soustiel ratio (basilar / extracranial vertebral velocity) is used. TCD is operator dependent and insensitive to distal vasospasm.",
+    "notes": "The cut-offs of 3 and 6 are commonly used, not from the abstract of the original paper. Interpret together with absolute MCA velocity (e.g. > 120 cm/s raised, > 200 cm/s severe). For the basilar artery, the Soustiel ratio (basilar / extracranial vertebral velocity) is used. TCD is operator dependent and insensitive to distal vasospasm.",
     "tags": [
       "sah",
       "vasospasm",
@@ -3991,15 +4043,24 @@
         "pmid": "2683600",
         "doi": "10.1007/BF01405268",
         "role": "original"
+      },
+      {
+        "citation": "Samagh N, Bhagat H, Jangra K. Monitoring cerebral vasospasm: how much can we rely on transcranial Doppler. J Anaesthesiol Clin Pharmacol. 2019;35(1):12-18.",
+        "pmid": "31057233",
+        "doi": "10.4103/joacp.JOACP_192_17",
+        "role": "review"
+      },
+      {
+        "citation": "Marques IP, Albuquerque CRC, Souza NVO, et al. Delayed cerebral ischemia after aneurysmal subarachnoid hemorrhage: a narrative review. Arq Neuropsiquiatr. 2025;83(6):1-14.",
+        "pmid": "40562372",
+        "doi": "10.1055/s-0045-1809885",
+        "role": "review"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Thresholds 3 and 6 are the widely used convention; the 1989 paper reports agreement of the VMCA/VICA index with angiographic spasm. Confirm cut-offs against Lindegaard 1988 (Acta Neurochir Suppl 42:81-84, not cited) or a guideline.",
-        "Absolute velocity thresholds in notes are conventions, not from the cited paper."
-      ]
+      "flags": []
     }
   }
 ]

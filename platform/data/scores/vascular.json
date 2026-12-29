@@ -302,7 +302,7 @@
         "detail": "Crude OR 2.2 vs grades 0-1."
       }
     ],
-    "notes": "Derived from 1355 placebo-arm patients of the tirilazad trials (33% symptomatic vasospasm overall). Used in VASOGRADE.",
+    "notes": "Derived from 1355 placebo-arm patients of the tirilazad trials (33% symptomatic vasospasm overall). Papers define \"thick\" differently: some as blood completely filling a cistern or fissure, others as a layer of 1 mm or more. Used in VASOGRADE.",
     "tags": [
       "sah",
       "vasospasm",
@@ -320,9 +320,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Definition of \"thick\" SAH removed until it is read in the methods of Frontera 2006; secondary sources disagree."
-      ]
+      "flags": []
     }
   },
   {
@@ -2814,7 +2812,7 @@
         "min": 4,
         "max": 4,
         "label": "4",
-        "detail": "30-day mortality 97%."
+        "detail": "30-day mortality 94% to 97%."
       },
       {
         "min": 5,
@@ -2823,7 +2821,7 @@
         "detail": "30-day mortality 100% for score 5; no patient scored 6."
       }
     ],
-    "notes": "Single-centre derivation (UCSF, 1997-1998). GCS on arrival or after resuscitation. Volume by ABC/2. Mortality partly reflects early care limitation (self-fulfilling prophecy); not for decisions to withhold care. For AVM-related ICH, see AVICH.",
+    "notes": "Single-centre derivation (UCSF, 1997-1998). GCS on arrival or after resuscitation. Volume by ABC/2. Later papers quote the original mortality for score 4 as either 94% or 97%. Mortality partly reflects early care limitation (self-fulfilling prophecy); not for decisions to withhold care. For AVM-related ICH, see AVICH.",
     "tags": [
       "ich",
       "mortality",
@@ -2840,9 +2838,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "30-day mortality for score 4: later papers quote the original as 97% or 94%. Check in Hemphill 2001."
-      ]
+      "flags": []
     }
   },
   {

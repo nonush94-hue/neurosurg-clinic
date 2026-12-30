@@ -12,7 +12,7 @@
       "cpp",
       "adult"
     ],
-    "summary": "Evidence-based recommendations for adult severe TBI covering treatments (craniectomy, hypothermia, osmotherapy, CSF drainage, ventilation, sedation, steroids, nutrition, prophylaxis), monitoring and thresholds.",
+    "summary": "Evidence-based recommendations for adult severe TBI covering treatments (craniectomy, hypothermia, osmotherapy, CSF drainage, ventilation, sedation, steroids, nutrition, prophylaxis), monitoring and thresholds. The decompressive craniectomy chapter was replaced by the 2020 update.",
     "keyPoints": [
       "Treat ICP above about 22 mmHg, as higher values are linked to higher mortality.",
       "Aim for a CPP of roughly 60-70 mmHg; the best target may depend on autoregulatory status.",
@@ -20,7 +20,7 @@
       "Using ICP monitoring data to guide care is advised to lower in-hospital and 2-week mortality.",
       "Corticosteroids are contraindicated; prophylactic hypothermia and prolonged prophylactic hyperventilation (PaCO2 25 mmHg or below) are not advised."
     ],
-    "url": "https://braintrauma.org/s/Management_of_Severe_TBI_4th_Edition.pdf",
+    "url": "https://braintrauma.org/coma/guidelines/severe-tbi",
     "pmid": "27654000",
     "doi": "10.1227/NEU.0000000000001432",
     "status": "current",
@@ -28,11 +28,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Decompressive craniectomy chapter replaced by the 2020 living update (btf-dc-update-2020).",
-        "A 5th edition was announced as in development; none found as of Dec 2026. Recheck braintrauma.org.",
-        "Official URL found by web search but not opened (network blocked page fetch); confirm the link works."
-      ]
+      "flags": []
     }
   },
   {
@@ -111,7 +107,7 @@
       "tiered algorithm",
       "consensus"
     ],
-    "summary": "Delphi consensus algorithm for adult severe TBI managed with an ICP monitor alone, filling the gap left by the evidence-only BTF guidelines.",
+    "summary": "Delphi consensus algorithm for adult severe TBI managed with an ICP monitor alone, filling the gap left by the evidence-only BTF guidelines. A companion algorithm covers combined brain oxygen and ICP monitoring (PMID 31965267).",
     "keyPoints": [
       "Lists fundamental baseline interventions for all monitored patients and a set of treatments that should not be used.",
       "Elevated ICP is treated in three tiers of escalating risk; options within a tier are considered equivalent.",
@@ -127,9 +123,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Companion SIBICC algorithm for combined PbtO2 and ICP monitoring: PMID 31965267 (Chesnut 2020)."
-      ]
+      "flags": []
     }
   },
   {
@@ -160,9 +154,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Expert consensus without systematic review; Italian-led meeting, region set to IT."
-      ]
+      "flags": []
     }
   },
   {
@@ -179,13 +171,15 @@
       "cervical spine",
       "tranexamic acid"
     ],
-    "summary": "UK guideline on pre-hospital and emergency department assessment, imaging, transfer and discharge of adults and children with head injury. Replaces CG176 (2014).",
+    "summary": "UK guideline on pre-hospital and emergency department assessment, imaging, transfer and discharge of adults and children with head injury. Replaces CG176 (2014). Summarised in the BMJ (PMID 37253484).",
     "keyPoints": [
-      "Adults with defined risk factors (for example focal deficit, more than one vomit, low GCS) need a CT head scan within 1 hour of the risk factor being identified.",
-      "Other risk profiles lead to CT within 8 hours of injury rather than within 1 hour.",
-      "Children have separate criteria; a combination of risk factors or certain single findings triggers CT within 1 hour.",
+      "Adults, CT within 1 hour: GCS 12 or less on first assessment, GCS below 15 at 2 hours, suspected open or depressed fracture, sign of basal skull fracture, post-traumatic seizure, focal deficit, or more than one vomit.",
+      "Adults, CT within 8 hours after loss of consciousness or amnesia with: age 65 or over, bleeding or clotting disorder, dangerous mechanism, or more than 30 minutes of retrograde amnesia.",
+      "On anticoagulants or antiplatelets (except aspirin alone) with no other indication: consider CT within 8 hours of the injury, or within 1 hour if they present later.",
+      "Children with more than one of these need CT: witnessed loss of consciousness over 5 minutes, abnormal drowsiness, 3 or more vomits, dangerous mechanism, amnesia over 5 minutes, bleeding or clotting disorder. Certain single findings also trigger CT within 1 hour.",
       "A provisional written radiology report should be available within 1 hour of the scan.",
       "Tranexamic acid (2 g IV within 2 hours of injury) may be considered for people aged 16 and over with moderate or severe TBI.",
+      "Tranexamic acid in children: 15-30 mg/kg, up to 2 g.",
       "Separate algorithms cover cervical spine imaging (CT or radiographs depending on age)."
     ],
     "url": "https://www.nice.org.uk/guidance/ng232",
@@ -197,9 +191,8 @@
       "status": "draft",
       "pmidVerified": false,
       "flags": [
-        "Key points taken from web search summaries of the NICE algorithms; check exact risk-factor lists against the guideline.",
-        "Official URL found by web search but not opened (network blocked page fetch); confirm the link works.",
-        "No PMID: published on the organisation's website, not indexed in PubMed."
+        "CT risk factors taken from published papers that print them (PMC11334224, PMC12599852, PMC12317874).",
+        "Still to check on nice.org.uk: the link, the 1-hour radiology report, the adult tranexamic acid dose and the cervical spine point."
       ]
     }
   },
@@ -231,9 +224,38 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Region: Scandinavia (Nordic countries, not all EU); a paediatric Scandinavian guideline (2016) also exists but its PMID was not verified, so it is not included."
-      ]
+      "flags": []
+    }
+  },
+  {
+    "id": "scandinavian-peds-tbi-2016",
+    "title": "Scandinavian guidelines for initial management of minor and moderate head trauma in children",
+    "org": "Scandinavian Neurotrauma Committee (SNC)",
+    "year": 2016,
+    "region": "EU",
+    "category": "trauma",
+    "topics": [
+      "mild tbi",
+      "moderate tbi",
+      "children",
+      "ct decision rule"
+    ],
+    "summary": "Evidence and consensus-based guideline that sorts children into moderate, mild (high, medium, low risk) and minimal head trauma to decide on CT, observation or discharge.",
+    "keyPoints": [
+      "CT for all children with GCS 13 or below on admission.",
+      "Mild, low-risk children are observed rather than scanned.",
+      "Observation after the injury: at least 24 hours for moderate and mild high-risk, 12 hours for mild medium-risk, 6 hours for mild low-risk.",
+      "Repeat CT if the child deteriorates; routine repeat CT is not recommended for all admitted children."
+    ],
+    "url": "https://doi.org/10.1186/s12916-016-0574-x",
+    "pmid": "26888597",
+    "doi": "10.1186/s12916-016-0574-x",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
     }
   },
   {
@@ -282,9 +304,9 @@
     "summary": "International consensus on recognition, assessment and return to learn and sport after sport-related concussion; introduces SCAT6 and SCOAT6.",
     "keyPoints": [
       "Use SCAT6 for acute assessment and SCOAT6 for office follow-up.",
-      "Relative rest for the first day or two, then early light aerobic activity, is encouraged.",
+      "Relative rest for 24-48 hours with light activity as tolerated, then aerobic exercise from days 2 to 10.",
       "Return to learning should come before full return to sport, following a graded strategy.",
-      "Persisting symptoms (beyond about 4 weeks) merit multidisciplinary evaluation."
+      "Persisting symptoms are those lasting more than 4 weeks at any age; they merit multidisciplinary evaluation."
     ],
     "url": "https://doi.org/10.1136/bjsports-2023-106898",
     "pmid": "37316210",
@@ -294,9 +316,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Check exact timeframes against the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -315,9 +335,10 @@
     "summary": "Delphi consensus (16 recommendations) on balancing brain and extracranial priorities in severe TBI with polytrauma during the first 24 hours.",
     "keyPoints": [
       "Life-threatening haemorrhage is controlled first, with neurosurgery as soon as possible when needed.",
-      "Targets include systolic BP above about 100 mmHg (or MAP 80 mmHg or more) and avoidance of hypoxaemia and hypocapnia.",
-      "Gives haemoglobin, platelet and coagulation thresholds, with stricter platelet targets when neurosurgery is needed.",
-      "ICP monitoring is advised after emergency extracranial surgery in patients with abnormal CT who cannot be examined."
+      "During emergency surgery keep systolic BP above 100 mmHg or MAP above 80 mmHg, PaO2 60-100 mmHg and PaCO2 35-40 mmHg.",
+      "Transfuse red cells below Hb 7 g/dL (higher threshold in patients at risk); keep platelets above 50,000/mm3, higher for neurosurgery, and PT/aPTT below 1.5 times normal.",
+      "ICP monitoring is required in patients in coma with radiological signs of intracranial hypertension, whether or not they need emergency extracranial surgery.",
+      "Keep CPP at 60 mmHg or more once ICP is monitored, then adjust to the patient."
     ],
     "url": "https://doi.org/10.1186/s13017-019-0270-1",
     "pmid": "31798673",
@@ -327,9 +348,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Numeric thresholds written from memory; check against the 16 published recommendations."
-      ]
+      "flags": []
     }
   },
   {
@@ -345,7 +364,7 @@
       "decompressive craniectomy",
       "italy"
     ],
-    "summary": "Italian intersociety best-practice document on ICP monitoring and decompressive craniectomy in severe TBI, surveyed among SINch and SIAARTI members.",
+    "summary": "Italian intersociety best-practice document on ICP monitoring and decompressive craniectomy in severe TBI, surveyed among SINch and SIAARTI members. Key points come from the abstract.",
     "keyPoints": [
       "Proposes national best practice for ICP monitoring and decompressive craniectomy where trial evidence is limited.",
       "Recommendations reflect recent consensus conferences attended by both societies.",
@@ -360,9 +379,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Key points summarise the abstract scope; editor to add the specific recommendations from the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -380,10 +397,12 @@
     ],
     "summary": "First multidisciplinary guideline for chronic subdural haematoma, with 67 recommendations covering the whole pathway from diagnosis to rehabilitation.",
     "keyPoints": [
-      "Covers presentation and diagnosis, neurosurgical triage and shared decision-making, and non-operative care.",
-      "Gives perioperative advice including management of anticoagulants and antiplatelets.",
-      "RCT evidence informs recommendations on surgical technique and on corticosteroids.",
-      "Promotes collaborative care between referring hospitals and neurosurgical centres, including rehabilitation."
+      "Operate for symptomatic haematomas; consider surgery with few or no symptoms if the haematoma is large with mass effect (for example midline shift over 5 mm).",
+      "Burr hole drainage with a temporary subdural or subgaleal drain is first line; the drain normally comes out at 24-48 hours. Craniotomy is an option in selected cases.",
+      "Do not use corticosteroids, with or without surgery. Tranexamic acid is not for routine use.",
+      "Middle meningeal artery embolisation only within research; the 2026 SNIS guideline has since recommended it as an adjunct to surgery.",
+      "Decide on stopping, reversing and restarting antithrombotics case by case; evidence is lacking.",
+      "After surgery: no bed rest and no routine imaging; consider drugs against VTE at 24-48 hours and 6 hours after the drain is removed."
     ],
     "url": "https://doi.org/10.1080/02688697.2024.2413445",
     "pmid": "39523882",
@@ -393,10 +412,35 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Published online 2024, print issue Br J Neurosurg 2026;40:94-103.",
-        "Key points from the abstract; add specific recommendations (e.g. drain use, steroids) from the full text."
-      ]
+      "flags": []
+    }
+  },
+  {
+    "id": "snis-mmae-csdh-2026",
+    "title": "Middle meningeal artery embolization in chronic subdural hematoma: Report of the SNIS Standards and Guidelines Committee",
+    "org": "Society of NeuroInterventional Surgery (SNIS), endorsed by ANZSNR and ESMINT",
+    "year": 2026,
+    "region": "US",
+    "category": "trauma",
+    "topics": [
+      "chronic subdural haematoma",
+      "middle meningeal artery embolisation"
+    ],
+    "summary": "Society recommendations on embolisation of the middle meningeal artery for chronic subdural haematoma.",
+    "keyPoints": [
+      "Embolisation is recommended as an adjunct to surgical drainage to lower the risk of recurrence needing another intervention, balanced against procedural risk (class I, level A).",
+      "Embolisation alone is reasonable in special cases, such as high surgical risk, bleeding tendency or older age (class IIa, level B-NR).",
+      "Look for dangerous collaterals before embolising (class I, level C-EO)."
+    ],
+    "url": "https://doi.org/10.1136/jnis-2026-024979",
+    "pmid": "42055825",
+    "doi": "10.1136/jnis-2026-024979",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
     }
   },
   {
@@ -412,7 +456,7 @@
       "delayed cerebral ischaemia",
       "nimodipine"
     ],
-    "summary": "Comprehensive AHA/ASA guideline on aSAH from systems of care to rehabilitation. Replaces the 2012 guideline.",
+    "summary": "Comprehensive AHA/ASA guideline on aSAH from systems of care to rehabilitation. Replaces the 2012 guideline. A correction was published in December 2023 (PMID 38011240).",
     "keyPoints": [
       "Treat aSAH in high-volume centres with neurocritical care and both endovascular and surgical expertise.",
       "Secure the ruptured aneurysm as early as feasible, preferably within 24 hours.",
@@ -428,9 +472,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Supersedes the 2012 AHA/ASA guideline (PMID 22556195, not listed separately)."
-      ]
+      "flags": []
     }
   },
   {
@@ -447,7 +489,7 @@
       "nimodipine",
       "neurocritical care"
     ],
-    "summary": "GRADE-based European guideline on aSAH with recommendations and 37 expert consensus statements. Replaces the ESO 2013 guideline.",
+    "summary": "GRADE-based European guideline on aSAH with recommendations and 37 expert consensus statements. Replaces the ESO 2013 guideline. A letter disputes how ISAT data were used (PMID 43111234); the authors replied and kept the recommendation (PMID 43111236).",
     "keyPoints": [
       "Give oral nimodipine.",
       "In good-grade patients whose aneurysm suits both, coiling is preferred over clipping.",
@@ -463,9 +505,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Very recent (May 2026); a published letter (PMID 43111234) disputes how ISAT data were handled, with an author reply (PMID 43111236)."
-      ]
+      "flags": []
     }
   },
   {
@@ -510,12 +550,13 @@
       "italy",
       "consensus"
     ],
-    "summary": "Two-part Delphi consensus from a multidisciplinary Italian panel on managing aSAH in referral centres, before (Part 1) and after (Part 2) aneurysm securing.",
+    "summary": "Two-part Delphi consensus from a multidisciplinary Italian panel on managing aSAH in referral centres, before (Part 1) and after (Part 2) aneurysm securing. Part 2 is a separate paper (PMID 37386571, doi 10.1186/s44158-022-00049-4).",
     "keyPoints": [
-      "Part 1: 18 strong recommendations for care from admission to aneurysm securing.",
-      "Part 2: 30 recommendations for care after aneurysm treatment.",
-      "Panel combined anaesthesia and intensive care, neurosurgery and interventional neuroradiology.",
-      "Intended to support, not mandate, clinical decisions."
+      "Before securing (Part 1, 18 strong recommendations): systolic BP 120-160 mmHg, platelets above 100,000/mm3, PT/aPTT below 1.5 times normal, and reversal of anticoagulants.",
+      "In coma with acute hydrocephalus, place an external ventricular drain before treating the aneurysm; with ICP monitoring keep CPP at 70 mmHg.",
+      "No seizure prophylaxis in patients without seizures.",
+      "After securing (Part 2, 30 recommendations): MAP 80-100 mmHg, euvolaemia, and oral nimodipine 60 mg every 4 hours for 21 days.",
+      "Symptomatic vasospasm: raise blood pressure first (MAP up to 120 mmHg), then intra-arterial treatment if refractory."
     ],
     "url": "https://doi.org/10.1186/s44158-022-00042-x",
     "pmid": "37386557",
@@ -525,10 +566,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Part 2 is a separate paper: PMID 37386571, doi 10.1186/s44158-022-00049-4.",
-        "Key points summarise the abstract scope; add specific recommendations from the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -546,9 +584,12 @@
     ],
     "summary": "Delphi consensus on initial stabilisation and transfer of aSAH patients presenting to hospitals without neurosurgery.",
     "keyPoints": [
-      "Addresses immediate management in non-specialist hospitals and early transfer to a specialist centre.",
-      "13 recommendations (11 strong, 2 weak) agreed by a 19-member multidisciplinary panel.",
-      "Fills a gap not well covered by international guidelines."
+      "Transfer all salvageable patients rapidly to a hub centre once breathing and circulation are stable; send the images by telemedicine.",
+      "Sedate, intubate and ventilate patients with GCS 8 or less, unprotected airway or respiratory failure.",
+      "Keep systolic BP 120-160 mmHg, platelets above 100,000/mm3 and PT/aPTT below 1.5 times normal.",
+      "Reverse anticoagulants early.",
+      "Routine short-term tranexamic acid is not recommended (weak).",
+      "13 recommendations (11 strong, 2 weak) from a 19-member multidisciplinary panel."
     ],
     "url": "https://doi.org/10.1186/s44158-021-00012-9",
     "pmid": "37386668",
@@ -558,9 +599,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Key points summarise the abstract scope; add specific recommendations from the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -591,9 +630,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "No newer AHA guideline on UIA found (Dec 2026); confirm still current."
-      ]
+      "flags": []
     }
   },
   {
@@ -639,7 +676,7 @@
       "anticoagulant reversal",
       "surgery"
     ],
-    "summary": "AHA/ASA guideline on spontaneous ICH from diagnosis to recovery. Replaces the 2015 guideline (PMID 26022637).",
+    "summary": "AHA/ASA guideline on spontaneous ICH from diagnosis to recovery. Replaces the 2015 guideline (PMID 26022637). Replaced by the 2026 guideline.",
     "keyPoints": [
       "In mild to moderate ICH with SBP 150-220 mmHg, lowering to about 140 mmHg is reasonable; avoid dropping below 130 mmHg.",
       "Reverse anticoagulation quickly: 4F-PCC for warfarin, andexanet or PCC for factor Xa inhibitors, idarucizumab for dabigatran.",
@@ -651,12 +688,45 @@
     "url": "https://doi.org/10.1161/STR.0000000000000407",
     "pmid": "35579034",
     "doi": "10.1161/STR.0000000000000407",
+    "status": "superseded",
+    "supersededBy": "aha-ich-2026",
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "aha-ich-2026",
+    "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage",
+    "org": "American Heart Association / American Stroke Association",
+    "year": 2026,
+    "region": "US",
+    "category": "vascular",
+    "topics": [
+      "intracerebral haemorrhage",
+      "care bundle",
+      "minimally invasive surgery",
+      "secondary prevention"
+    ],
+    "summary": "AHA/ASA guideline on spontaneous ICH from prehospital evaluation to early secondary prevention. Replaces the 2022 guideline.",
+    "keyPoints": [
+      "New evidence on \"Code ICH\" care bundles: timed imaging, anticoagulant reversal, neurosurgical consultation and blood pressure management.",
+      "Addresses which lobar haemorrhages are eligible for minimally invasive evacuation.",
+      "Covers therapies to prevent or treat medical complications.",
+      "Secondary prevention considers major cardiovascular events as well as recurrent haemorrhage, with combination blood pressure drugs."
+    ],
+    "url": "https://doi.org/10.1161/STR.0000000000000541",
+    "pmid": "43202381",
+    "doi": "10.1161/STR.0000000000000541",
     "status": "current",
     "supersededBy": null,
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": []
+      "flags": [
+        "Key points come from the abstract; add the specific recommendations from the full text."
+      ]
     }
   },
   {
@@ -672,13 +742,14 @@
       "minimally invasive surgery",
       "care bundle"
     ],
-    "summary": "GRADE-based update of the 2014 ESO ICH guideline, developed with EANS, addressing 37 PICO questions.",
+    "summary": "GRADE-based update of the 2014 ESO ICH guideline, developed with EANS, addressing 37 PICO questions. A separate ESO update on blood pressure (PMID 42095756) gives expert consensus for lowering systolic BP below 140 mmHg in small to moderate haematomas.",
     "keyPoints": [
       "Strong support for organised stroke-unit care and for blood pressure lowering in secondary prevention.",
       "Weak support for acute BP lowering, craniotomy or minimally invasive surgery for supratentorial ICH, and a care bundle.",
       "Weak support for evacuating cerebellar ICH over 15 mL and for EVD with intraventricular thrombolysis.",
       "Weak recommendations against routine rFVIIa, platelet transfusion for antiplatelet ICH and prophylactic antiseizure drugs.",
-      "Advises against blanket limits on treatment in the first 24 hours."
+      "Advises against blanket limits on treatment in the first 24 hours.",
+      "Strong recommendation against anti-inflammatory drugs outside clinical trials."
     ],
     "url": "https://doi.org/10.1177/23969873251340815",
     "pmid": "40401775",
@@ -688,9 +759,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "A separate 2025 ESO update on blood pressure in ICH and ischaemic stroke exists (PMID 42095756)."
-      ]
+      "flags": []
     }
   },
   {
@@ -733,13 +802,13 @@
       "intracranial haemorrhage",
       "pcc"
     ],
-    "summary": "GRADE-based reversal strategies for anticoagulants, antiplatelets and thrombolytics in any intracranial haemorrhage (ICH, SAH, SDH, traumatic).",
+    "summary": "GRADE-based reversal strategies for anticoagulants, antiplatelets and thrombolytics in any intracranial haemorrhage (ICH, SAH, SDH, traumatic). Five questions were reviewed again in the 2026 focused update; the other recommendations still apply.",
     "keyPoints": [
       "Stop antithrombotics and reverse promptly.",
       "Warfarin: IV vitamin K plus 4-factor PCC, preferred over plasma.",
-      "Dabigatran: idarucizumab; factor Xa inhibitors: PCC or aPCC (activated charcoal if recent ingestion).",
+      "Dabigatran: idarucizumab; factor Xa inhibitors: 4-factor PCC or aPCC (activated charcoal if taken within 2 hours).",
       "Heparin: protamine; LMWH: protamine gives partial reversal.",
-      "Antiplatelets: desmopressin may be considered; platelet transfusion mainly for patients going to neurosurgery."
+      "Antiplatelets: see the 2026 focused update for platelets and desmopressin."
     ],
     "url": "https://doi.org/10.1007/s12028-015-0222-x",
     "pmid": "26714677",
@@ -749,9 +818,39 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Predates andexanet alfa approval; check for an NCS update."
-      ]
+      "flags": []
+    }
+  },
+  {
+    "id": "ncs-sccm-antithrombotic-update-2026",
+    "title": "Treatment of Antithrombotic-Associated Intracranial Hemorrhage in Adults: A Focused Guideline Update",
+    "org": "Neurocritical Care Society / Society of Critical Care Medicine",
+    "year": 2026,
+    "region": "US",
+    "category": "critical",
+    "topics": [
+      "anticoagulant reversal",
+      "antiplatelet",
+      "intracranial haemorrhage",
+      "pcc"
+    ],
+    "summary": "Focused GRADE update of the 2016 guideline on five questions. All recommendations are conditional; the 2016 recommendations it does not address still apply.",
+    "keyPoints": [
+      "Factor Xa inhibitors: 4-factor PCC is suggested rather than andexanet alfa, in spontaneous and traumatic haemorrhage.",
+      "Spontaneous intraparenchymal haemorrhage on antiplatelets without neurosurgery: avoid platelet transfusion.",
+      "Spontaneous intraparenchymal haemorrhage on aspirin with neurosurgery: platelet transfusion is suggested.",
+      "Traumatic haemorrhage: use viscoelastic tests, where available, to guide treatment of coagulopathy.",
+      "No recommendation could be made on desmopressin, on platelets in traumatic haemorrhage, or on reversal in small haemorrhages."
+    ],
+    "url": "https://doi.org/10.1007/s12028-026-02601-4",
+    "pmid": "42786382",
+    "doi": "10.1007/s12028-026-02601-4",
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
     }
   },
   {
@@ -783,9 +882,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Scientific statement rather than graded guideline."
-      ]
+      "flags": []
     }
   },
   {
@@ -800,25 +897,58 @@
       "cavernoma",
       "familial ccm"
     ],
-    "summary": "Consensus recommendations based on systematic review covering diagnosis, surgery, radiosurgery and genetics of cerebral cavernous malformations.",
+    "summary": "Consensus recommendations based on systematic review covering diagnosis, surgery, radiosurgery and genetics of cerebral cavernous malformations. Replaced by the 2026 guideline of the same group.",
     "keyPoints": [
       "MRI including susceptibility-weighted or gradient-echo sequences is the diagnostic test of choice.",
       "Surgery is reasonable for symptomatic, accessible lesions, especially after bleeding.",
       "Brainstem lesions may be considered for surgery after a second symptomatic bleed.",
       "Radiosurgery may be considered for symptomatic lesions with prohibitive surgical risk.",
-      "Genetic testing and counselling are advised for familial or multiple lesions."
+      "Genetic testing and counselling are advised for familial or multiple lesions.",
+      "Few data are available on the risk of antithrombotic drugs in people with a cavernoma."
     ],
     "url": "https://doi.org/10.1093/neuros/nyx091",
     "pmid": "28387823",
     "doi": "10.1093/neuros/nyx091",
+    "status": "superseded",
+    "supersededBy": "accm-ccm-2026",
+    "review": {
+      "status": "draft",
+      "pmidVerified": true,
+      "flags": []
+    }
+  },
+  {
+    "id": "accm-ccm-2026",
+    "title": "Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain and Spinal Cord: consensus recommendations",
+    "org": "Alliance to Cure Cavernous Malformation (formerly Angioma Alliance)",
+    "year": 2026,
+    "region": "INT",
+    "category": "vascular",
+    "topics": [
+      "cavernous malformation",
+      "cavernoma",
+      "familial ccm",
+      "spinal cord"
+    ],
+    "summary": "53 consensus recommendations from a systematic review of brain and spinal cord cavernous malformations. Replaces the 2017 guideline of the same group.",
+    "keyPoints": [
+      "MRI with susceptibility-weighted sequences is the test for diagnosis and follow-up; catheter angiography only if an arteriovenous malformation is suspected.",
+      "Do not operate on stable asymptomatic lesions in eloquent, deep or brainstem areas; surgery may be considered for symptomatic, easily accessible lesions.",
+      "Early resection can help control seizures when the responsible lesion is identified, especially in drug-resistant epilepsy.",
+      "Brainstem lesions: resection may be reasonable after a second symptomatic bleed, and may be considered after a single disabling bleed.",
+      "Radiosurgery may be considered for a solitary lesion that has bled in an eloquent area with unacceptable surgical risk; not for asymptomatic lesions.",
+      "The bleeding risk on antithrombotics is low, and a cavernoma should not preclude them when they are necessary (class 2a).",
+      "Oestrogen and progesterone may raise the bleeding risk; use with caution."
+    ],
+    "url": "https://doi.org/10.1227/neu.0000000000003459",
+    "pmid": "40396744",
+    "doi": "10.1227/neu.0000000000003459",
     "status": "current",
     "supersededBy": null,
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Check the statement on antithrombotic use against the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -849,9 +979,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Scientific statement rather than graded guideline."
-      ]
+      "flags": []
     }
   },
   {
@@ -866,12 +994,12 @@
       "anticoagulation",
       "decompressive surgery"
     ],
-    "summary": "GRADE-based European CVT guideline.",
+    "summary": "GRADE-based European CVT guideline. The 2024 AHA statement is newer and covers direct oral anticoagulants.",
     "keyPoints": [
-      "LMWH is preferred to unfractionated heparin in the acute phase.",
-      "Oral anticoagulation for 3-12 months; DOACs were not yet recommended at the time.",
+      "LMWH is preferred to unfractionated heparin in the acute phase; direct oral anticoagulants are not suggested in that phase.",
+      "No recommendation could be made on how long to anticoagulate after the acute phase, or on thrombolysis and thrombectomy.",
       "Decompressive surgery for parenchymal lesions with impending herniation.",
-      "Steroids are not advised; antiseizure prophylaxis is not advised without seizures; evidence for endovascular treatment is insufficient."
+      "Steroids and acetazolamide are not suggested; antiseizure drugs are suggested after an early seizure with a supratentorial lesion."
     ],
     "url": "https://doi.org/10.1111/ene.13381",
     "pmid": "28833980",
@@ -881,9 +1009,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "DOAC advice predates ACTION-CVT and RE-SPECT CVT; check for an ESO update."
-      ]
+      "flags": []
     }
   },
   {
@@ -2465,9 +2591,10 @@
     ],
     "summary": "Neurosurgery chapter of the first update of the ESAIC perioperative VTE guidelines. Replaces the 2018 chapter (PMID 29112542).",
     "keyPoints": [
-      "Mechanical prophylaxis (intermittent pneumatic compression) is the base for cranial and spinal surgery.",
-      "Postoperative pharmacological prophylaxis (LMWH or UFH) is considered for higher-risk patients once bleeding risk is acceptable.",
-      "Timing should balance VTE risk against the risk of intracranial or spinal haematoma."
+      "Use intermittent pneumatic compression from the beginning of surgery for craniotomy, moderate to high complexity spinal procedures and patients at risk of bleeding (1C).",
+      "At high risk of thrombosis, add LMWH or UFH in the first 24 hours after surgery and no later than 72 hours, once bleeding is ruled out and haemostasis is correct (2B).",
+      "The text calls 24-48 hours the best compromise after intracranial surgery, and prefers LMWH to UFH in spinal surgery without renal failure.",
+      "After nontraumatic intracerebral haemorrhage, start drugs 2-4 days after the bleed if it is not expanding and haemostasis is correct (2C)."
     ],
     "url": "https://doi.org/10.1097/EJA.0000000000002009",
     "pmid": "38957025",
@@ -2477,9 +2604,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "No abstract in PubMed; key points reflect the 2018 chapter and general principles. Check against the 2024 text."
-      ]
+      "flags": []
     }
   },
   {
@@ -2525,11 +2650,11 @@
       "death by neurologic criteria",
       "apnoea test"
     ],
-    "summary": "Unified US guideline for determining brain death in adults and children, replacing the 2010 adult and 2011 paediatric guidelines.",
+    "summary": "Unified US guideline for determining brain death in adults and children, replacing the 2010 adult and 2011 paediatric guidelines. Reaffirmed by the AAN in April 2026.",
     "keyPoints": [
-      "Prerequisites: known irreversible cause, adequate observation, confounders excluded, normothermia and adequate blood pressure.",
-      "Exam must show coma, absent brainstem reflexes and apnoea (target PaCO2 at least 60 mmHg and 20 above baseline).",
-      "One exam is enough in adults; two exams are required in infants and children.",
+      "Prerequisites: known irreversible cause, adequate observation, confounders excluded, core temperature at least 36 °C and adequate blood pressure.",
+      "Exam must show coma, absent brainstem reflexes and apnoea (PaCO2 at least 60 mmHg, at least 20 above baseline, and arterial pH below 7.30).",
+      "One exam is the minimum in adults; children (from 37 weeks corrected age) need two exams at least 12 hours apart.",
       "Ancillary tests only when the exam or apnoea test cannot be completed; blood-flow studies are preferred, not EEG."
     ],
     "url": "https://doi.org/10.1212/WNL.0000000000207740",
@@ -2540,9 +2665,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Check paediatric interval and exam details against the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -2562,7 +2685,7 @@
       "Sets minimum clinical criteria for brain death in adults and children.",
       "Addresses prerequisites, the clinical exam, apnoea testing and ancillary tests.",
       "Covers special situations such as ECMO and hypothermia.",
-      "Local law (e.g. Italian legislation) still governs practice."
+      "Local law still governs practice; for Italy see the decree of 11 April 2008."
     ],
     "url": "https://doi.org/10.1001/jama.2020.11586",
     "pmid": "32761206",
@@ -2572,9 +2695,39 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Italy follows national law (DM 11 April 2008) for death determination; an Italian-specific entry could be added after checking official sources."
-      ]
+      "flags": []
+    }
+  },
+  {
+    "id": "it-dm-brain-death-2008",
+    "title": "Decreto 11 aprile 2008: aggiornamento del decreto 22 agosto 1994, n. 582, sull'accertamento e la certificazione di morte",
+    "org": "Ministero della Salute (Italy)",
+    "year": 2008,
+    "region": "IT",
+    "category": "critical",
+    "topics": [
+      "brain death",
+      "death by neurologic criteria",
+      "italy",
+      "law"
+    ],
+    "summary": "Italian decree that sets how death is determined in patients with brain lesions on life support, under Law 578 of 1993.",
+    "keyPoints": [
+      "Requires absent wakefulness and consciousness, absent brainstem reflexes, no spontaneous breathing with PaCO2 at least 60 mmHg and pH 7.40 or less, and an EEG without cerebral electrical activity.",
+      "Observation lasts at least 6 hours; the medical board checks the conditions at least twice, at the start and the end.",
+      "After anoxic injury, observation starts no earlier than 24 hours after the insult, unless absent brain blood flow is shown.",
+      "Absent brain blood flow must be shown in children under 1 year, when depressant drugs may interfere, or when the cause is uncertain or the reflexes, apnoea test or EEG cannot be done.",
+      "In newborns, only if born after 38 weeks of gestation and after one week of life."
+    ],
+    "url": "https://www.gazzettaufficiale.it/eli/gu/2008/06/12/136/sg/pdf",
+    "pmid": null,
+    "doi": null,
+    "status": "current",
+    "supersededBy": null,
+    "review": {
+      "status": "draft",
+      "pmidVerified": false,
+      "flags": []
     }
   }
 ]

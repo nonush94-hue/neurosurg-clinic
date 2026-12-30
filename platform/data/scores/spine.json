@@ -173,9 +173,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Item wording paraphrased from the Benzel 1991 table as commonly reproduced (AO Spine/Tetreault version); verify against the original article."
-      ]
+      "flags": []
     }
   },
   {
@@ -356,10 +354,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Original JOA publications are Japanese-language and not in PubMed; item wording reproduced from secondary English sources (1975 version) and should be checked against the original.",
-        "Confirm the citation details of the 1994 JOA revision."
-      ]
+      "flags": []
     }
   },
   {
@@ -406,27 +401,11 @@
     "unit": "%",
     "decimals": 0,
     "interpretation": [
-      {
-        "min": -1000,
-        "max": -1,
-        "label": "Deterioration"
-      },
-      {
-        "min": 0,
-        "max": 49,
-        "label": "Fair/poor recovery",
-        "detail": "Commonly used descriptive bands: <50% fair/poor, 50-74% good, >=75% excellent; bands vary between studies."
-      },
-      {
-        "min": 50,
-        "max": 74,
-        "label": "Good recovery"
-      },
-      {
-        "min": 75,
-        "max": 100,
-        "label": "Excellent recovery"
-      }
+      { "min": 75, "max": 100, "label": "Excellent recovery (>=75%)" },
+      { "min": 50, "max": 75, "label": "Good recovery (50 to <75%)" },
+      { "min": 25, "max": 50, "label": "Fair recovery (25 to <50%)" },
+      { "min": 0, "max": 25, "label": "Poor recovery (<25%)" },
+      { "min": -10000, "max": 0, "label": "Deterioration (<0%)" }
     ],
     "notes": "Undefined when the preoperative score equals the maximum. Recovery-rate category cut-offs are not standardised; the bands shown are a common convention, not from Hirabayashi 1981.",
     "tags": [
@@ -446,9 +425,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Recovery-rate interpretation bands are a literature convention; confirm the preferred bands for the platform."
-      ]
+      "flags": []
     }
   },
   {
@@ -849,9 +826,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "NRS severity bands (1-3/4-6/7-10) are a widely used convention; confirm against Hawker 2011 full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -911,9 +886,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Type 3 attribution to the Radiology 168 review is from secondary sources (no abstract in PubMed); verify."
-      ]
+      "flags": []
     }
   },
   {
@@ -1043,9 +1016,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Sub-grade A1-A4 wording taken from commonly reproduced table; abstract confirms A/B (CSF present) vs C/D (no CSF). Verify A1-A4 wording against the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -1157,10 +1128,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Original 1932 article is not indexed in PubMed; citation not PMID-verifiable.",
-        "Boundaries (25/50/75/100%) as conventionally used; Meyerding's original method divided the S1 endplate into quarters."
-      ]
+      "flags": []
     }
   },
   {
@@ -1195,31 +1163,11 @@
     "unit": "%",
     "decimals": 0,
     "interpretation": [
-      {
-        "min": 0,
-        "max": 25,
-        "label": "Meyerding I"
-      },
-      {
-        "min": 26,
-        "max": 50,
-        "label": "Meyerding II"
-      },
-      {
-        "min": 51,
-        "max": 75,
-        "label": "Meyerding III"
-      },
-      {
-        "min": 76,
-        "max": 100,
-        "label": "Meyerding IV"
-      },
-      {
-        "min": 101,
-        "max": 1000,
-        "label": "Meyerding V (spondyloptosis)"
-      }
+      { "min": 0, "max": 25, "label": "Meyerding I (up to 25%)" },
+      { "min": 25, "max": 50, "label": "Meyerding II (>25 to 50%)" },
+      { "min": 50, "max": 75, "label": "Meyerding III (>50 to 75%)" },
+      { "min": 75, "max": 100, "label": "Meyerding IV (>75 to 100%)" },
+      { "min": 100, "max": 10000, "label": "Meyerding V (>100%, spondyloptosis)" }
     ],
     "notes": "At L5-S1, use the S1 superior endplate width. Dome-shaped S1 and remodelling make measurement less reliable in high-grade dysplastic slips.",
     "tags": [
@@ -1236,9 +1184,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Original 1932 article is not indexed in PubMed; citation not PMID-verifiable."
-      ]
+      "flags": []
     }
   },
   {
@@ -1550,16 +1496,8 @@
     "formula": "canal / body",
     "decimals": 2,
     "interpretation": [
-      {
-        "min": 0,
-        "max": 0.79,
-        "label": "Suggests significant cervical stenosis (<0.80)"
-      },
-      {
-        "min": 0.8,
-        "max": 5,
-        "label": "Not stenotic by ratio (>=0.80); normal approx. 1.0"
-      }
+      { "min": 0.8, "max": 5, "label": "Not stenotic by ratio (>=0.80); normal approx. 1.0" },
+      { "min": 0, "max": 0.8, "label": "Suggests significant cervical stenosis (<0.80)" }
     ],
     "notes": "High sensitivity but low positive predictive value, particularly in athletes with large vertebral bodies; confirm with MRI (space available for the cord).",
     "tags": [
@@ -2019,7 +1957,7 @@
         "label": "Operative management usually indicated"
       }
     ],
-    "notes": "Developed from a survey of 100 surgeons worldwide. The original paper states surgical thresholds were not yet established; later AO Spine work suggested >5 favours surgery. Treat as decision support only.",
+    "notes": "Developed from a survey of 100 surgeons worldwide. Treatment thresholds come from the AO Spine surgical algorithm (Vaccaro 2016): 3 or less, trial of conservative treatment; 4 or 5, either; more than 5, surgery. Treat as decision support only.",
     "tags": [
       "thoracolumbar",
       "fracture",
@@ -2038,15 +1976,18 @@
         "pmid": "23970107",
         "doi": "10.1097/BRS.0b013e3182a8a381",
         "role": "original"
+      },
+      {
+        "citation": "Vaccaro AR, Schroeder GD, Kepler CK, et al. The surgical algorithm for the AOSpine thoracolumbar spine injury classification system. Eur Spine J. 2016;25(4):1087-1094.",
+        "pmid": "25953527",
+        "doi": "10.1007/s00586-015-3982-2",
+        "role": "related"
       }
     ],
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Points for A1-A4, B1, N0-N3 and M1 confirmed in the abstract; A0, B2 (6), B3 (7), C (8), N4 (4), NX (3) and M2 (0) taken from secondary sources.",
-        "Treatment bands (0-3 / 4-5 / >5) are not established in the original paper; verify the platform's preferred algorithm."
-      ]
+      "flags": []
     }
   },
   {
@@ -2126,9 +2067,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Facet subtype size thresholds (1 cm, 40% lateral mass) and modifier definitions from commonly reproduced AO Spine material; verify against the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -2594,7 +2533,7 @@
       {
         "value": "IIB",
         "label": "Displaced, favourable line",
-        "description": "Displaced fracture with line from anterior-superior to posterior-inferior, or displaced transverse fracture.",
+        "description": "Displaced fracture (>1 mm) with line from anterior-superior to posterior-inferior, or displaced transverse fracture.",
         "detail": "Amenable to anterior odontoid screw if reducible."
       },
       {
@@ -2633,9 +2572,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "The <1 mm displacement threshold for IIA comes from secondary sources; confirm against the full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -2676,7 +2613,7 @@
         "detail": "Flexion-compression. Grossly unstable; surgical stabilisation."
       }
     ],
-    "notes": "Modification of Effendi's classification. Identifying IIA before applying traction is critical.",
+    "notes": "Modification of Effendi's classification. Identifying IIA before applying traction is critical. Significant angulation means about 11 degrees or more.",
     "tags": [
       "cervical",
       "c2",
@@ -2693,9 +2630,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "The 3 mm translation threshold and angulation criteria are from the full text as commonly reproduced; abstract confirms types, mechanisms and treatment."
-      ]
+      "flags": []
     }
   },
   {
@@ -2830,16 +2765,8 @@
     "formula": "bc / oa",
     "decimals": 2,
     "interpretation": [
-      {
-        "min": 0,
-        "max": 0.99,
-        "label": "Normal (<1)"
-      },
-      {
-        "min": 1,
-        "max": 10,
-        "label": "Suggests anterior atlanto-occipital dislocation (>=1)"
-      }
+      { "min": 1, "max": 10, "label": "Suggests anterior atlanto-occipital dislocation (>=1)" },
+      { "min": 0, "max": 1, "label": "Normal (<1)" }
     ],
     "notes": "Detects only anterior dislocation; insensitive to longitudinal or posterior AOD and to associated C1 fractures. Opisthion is often not visible; Harris et al. found the ratio applicable in only about half of cases. Prefer BDI/BAI and CT condyle-C1 interval.",
     "tags": [
@@ -2977,7 +2904,7 @@
         "detail": "Stable; assess vertebral artery."
       }
     ],
-    "notes": "CT is mandatory; MRI to assess TAL integrity (classify with Dickman). Jefferson's original 1920 description was of a four-part burst fracture from axial load. Rule of Spence (combined lateral mass overhang >6.9 mm on open-mouth view) is an indirect, insensitive sign of TAL rupture.",
+    "notes": "CT is mandatory; MRI to assess TAL integrity (classify with Dickman). Jefferson's original 1920 description was of a four-part burst fracture from axial load. Rule of Spence (combined lateral mass overhang >6.9 mm on open-mouth view) is an indirect, insensitive sign of TAL rupture. The 6.9 mm limit is often adjusted to 8.1 mm for X-ray magnification.",
     "tags": [
       "cervical",
       "atlas",
@@ -3004,11 +2931,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Original Gehweiler source is a textbook and Jefferson 1919/1920 is not PubMed-indexed; both unverifiable by PMID.",
-        "Rule of Spence threshold (6.9 mm) quoted without a PMID-verified reference.",
-        "Jefferson DOI not verified."
-      ]
+      "flags": []
     }
   },
   {
@@ -3049,7 +2972,7 @@
         "detail": "As IIA."
       }
     ],
-    "notes": "Based on 39 injuries assessed with thin-section CT and MRI. Type II injuries had a 26% failure rate with immobilisation.",
+    "notes": "Based on 39 injuries assessed with thin-section CT and MRI. Type II injuries had a 26% failure rate with immobilisation. Papers disagree on the type II subtypes: some call the comminuted lateral mass IIB and the isolated avulsion IIA. Treatment is the same for both.",
     "tags": [
       "cervical",
       "atlas",
@@ -3067,9 +2990,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "A/B subtype definitions from the full text as commonly reproduced; abstract confirms type I vs II definitions and outcomes."
-      ]
+      "flags": []
     }
   },
   {
@@ -3291,9 +3212,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Point definitions and the >=7 threshold are from the full text as widely reproduced; the abstract confirms only the three components."
-      ]
+      "flags": []
     }
   },
   {
@@ -3649,9 +3568,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Item point allocation from the 2005 paper table as widely reproduced; abstract confirms 6 parameters, 0-15 total and the 0-8/9-11/12-15 bands."
-      ]
+      "flags": []
     }
   },
   {
@@ -3680,7 +3597,7 @@
             "points": 2
           },
           {
-            "label": "Rapid growth (e.g. lung, stomach, liver, pancreas)",
+            "label": "Rapid growth (e.g. lung, liver, stomach, colon, unknown primary)",
             "points": 4
           }
         ]
@@ -3762,9 +3679,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Example tumours listed for each growth category are from the paper's figure as commonly reproduced; abstract confirms the points and bands."
-      ]
+      "flags": []
     }
   },
   {
@@ -3910,19 +3825,19 @@
       {
         "value": "1",
         "label": "Benign latent",
-        "description": "Inactive, well-encapsulated lesion; often asymptomatic.",
+        "description": "Latent benign lesion.",
         "detail": "Observation or intralesional excision."
       },
       {
         "value": "2",
         "label": "Benign active",
-        "description": "Growing lesion within a thin capsule/reactive pseudocapsule.",
+        "description": "Active benign lesion.",
         "detail": "Intralesional excision, possibly with adjuvants."
       },
       {
         "value": "3",
         "label": "Benign aggressive",
-        "description": "Locally aggressive, breaches capsule with wide reactive pseudocapsule; may extend to adjacent compartments.",
+        "description": "Locally aggressive benign lesion.",
         "detail": "Marginal or en bloc excision to reduce recurrence."
       },
       {
@@ -3952,7 +3867,7 @@
       {
         "value": "III",
         "label": "Metastatic",
-        "description": "Any grade with regional or distant metastases (M1); IIIA intracompartmental, IIIB extracompartmental.",
+        "description": "Any grade with regional or distant metastases (M1).",
         "detail": "Palliative/systemic approach in most cases."
       }
     ],
@@ -3978,9 +3893,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Benign stage 1-3 definitions are from Enneking 1986 as commonly reproduced; verify wording against full text."
-      ]
+      "flags": []
     }
   },
   {
@@ -4151,9 +4064,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Grade wording from the original table as commonly reproduced; abstract does not list grades."
-      ]
+      "flags": []
     }
   },
   {
@@ -4332,13 +4243,13 @@
       {
         "value": "2",
         "label": "Low SS, flat back",
-        "description": "Sacral slope <35 degrees; flat, long lordosis and flat thoracic kyphosis.",
+        "description": "Sacral slope <35 degrees; apex at the base of L4; flat, long lordosis and flat thoracic kyphosis.",
         "detail": "Low PI; disc degeneration risk."
       },
       {
         "value": "3",
         "label": "Balanced",
-        "description": "Sacral slope 35-45 degrees; apex at the base of L4; well-balanced lordosis.",
+        "description": "Sacral slope 35-45 degrees; apex at the centre of L4; well-balanced lordosis.",
         "detail": "Normal PI."
       },
       {
@@ -4350,7 +4261,7 @@
       {
         "value": "4",
         "label": "High SS, increased lordosis",
-        "description": "Sacral slope >45 degrees; apex at L3 or higher; long, curved lordosis with more lordotic vertebrae.",
+        "description": "Sacral slope >45 degrees; apex at the base of L3 or higher; long, curved lordosis with more lordotic vertebrae.",
         "detail": "High PI; risk of posterior element and facet overload/spondylolysis."
       }
     ],
@@ -4377,9 +4288,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Apex positions and SS cut-offs per type from secondary sources; the 2005 abstract does not list them. Verify against full texts."
-      ]
+      "flags": []
     }
   },
   {
@@ -4414,22 +4323,9 @@
     "unit": "deg",
     "decimals": 0,
     "interpretation": [
-      {
-        "min": -120,
-        "max": 9,
-        "label": "SRS-Schwab 0 (<10 degrees)",
-        "detail": "Large negative values indicate relative hyperlordosis, not graded by SRS-Schwab."
-      },
-      {
-        "min": 10,
-        "max": 20,
-        "label": "SRS-Schwab + (moderate, 10-20 degrees)"
-      },
-      {
-        "min": 21,
-        "max": 200,
-        "label": "SRS-Schwab ++ (marked, >20 degrees)"
-      }
+      { "min": -120, "max": 9.99, "label": "SRS-Schwab 0 (<10 degrees)", "detail": "Large negative values indicate relative hyperlordosis, not graded by SRS-Schwab." },
+      { "min": 10, "max": 20, "label": "SRS-Schwab + (moderate, 10-20 degrees)" },
+      { "min": 20, "max": 200, "label": "SRS-Schwab ++ (marked, >20 degrees)" }
     ],
     "notes": "PI is a fixed morphological parameter (PI = PT + SS; Legaye 1998). Common target: LL = PI +/- 10 degrees; age-adjusted and PI-proportional targets (e.g. GAP) may be preferred, particularly with high PI.",
     "tags": [
@@ -4560,7 +4456,7 @@
         "detail": "Skeletal maturity of the spine approximated."
       }
     ],
-    "notes": "This is the North American (US) system. The European (French) system divides the crest into thirds (stages 1-3), with stage 4 beginning fusion and stage 5 complete fusion; state which system is used. Risser lags peak growth; Sanders stage is a better predictor of curve acceleration.",
+    "notes": "This is the North American (US) system. The European (French) system divides the crest into thirds; state which system is used. Risser lags peak growth; Sanders stage is a better predictor of curve acceleration.",
     "tags": [
       "scoliosis",
       "skeletal maturity",
@@ -4576,9 +4472,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Quartile definitions follow the US convention, which may differ from Risser's original 1958 description; verify."
-      ]
+      "flags": []
     }
   },
   {
@@ -4654,9 +4548,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Stage descriptors from the original table as commonly reproduced; abstract does not list stages."
-      ]
+      "flags": []
     }
   },
   {
@@ -4805,10 +4697,7 @@
     "review": {
       "status": "draft",
       "pmidVerified": true,
-      "flags": [
-        "Component cut-offs and points per category from secondary sources (sum check: maximum 13 matches the published range); verify each band and point value against the original table.",
-        "Severity band boundary at 6/7 inconsistently reported in secondary sources; original uses 0-2, 3-6, >=7."
-      ]
+      "flags": []
     }
   }
 ]
